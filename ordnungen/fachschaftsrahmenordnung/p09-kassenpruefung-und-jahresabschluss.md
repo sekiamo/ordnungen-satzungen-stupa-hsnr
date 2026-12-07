@@ -1,9 +1,5 @@
-### § 11 Kassenprüfung und Rechenschaftsbericht <a id="p9"></a>
+### § 11 Rechenschaftsbericht und Kassenprüfung  <a id="p9"></a>
 
-1) <a id="p9-1"></a>Am Ende des Haushaltsjahres erstellt die Fachschaft einen Rechenschaftsbericht und legt ihn dem Haushaltsausschuss des StuPa vor.
+1) <a id="p9-1"></a>Nach Ende des Haushaltsjahres legt der FSR dem Haushaltsausschuss des StuPa einen Rechenschaftsbericht vor. Er stellt ihn in der FSVV vor oder veröffentlicht ihn in der Fachschaft.
 
-2) <a id="p9-2"></a>Der Rechenschaftsbericht wird in der FSVV bekannt gegeben. Ist das nicht möglich, wird er über die gängigen Informationskanäle der Fachschaft veröffentlicht.
-
-3) <a id="p9-3"></a>Das StuPa hat jederzeit das Recht, Personen zur Einsichtnahme und Kassenprüfung bei den Fachschaften zu beauftragen.
-
-4) <a id="p9-4"></a>Werden gravierende Mängel in der Kassenführung festgestellt, kann das StuPa beschließen, die Auszahlung weiterer Mittel an die Fachschaft vorläufig zu sperren.
+2) <a id="p9-3"></a>Das StuPa kann jederzeit Personen mit einer Kassenprüfung bei der Fachschaft beauftragen. Stellen sie schwere Mängel fest, kann das StuPa weitere Auszahlungen vorläufig sperren.

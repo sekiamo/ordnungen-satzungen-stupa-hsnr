@@ -1,7 +1,7 @@
-### § 10 Das Finanzreferat der Fachschaft <a id="p8"></a>
+### § 10 Finanzreferat der Fachschaft  <a id="p8"></a>
 
-1) <a id="p8-1"></a>Die Leitung des Finanzreferats ist für die ordnungsgemäße Kassenführung, das Führen des Kassenbuchs und die Aufbewahrung aller Belege wie Rechnungen und Quittungen verantwortlich. Es gilt der Grundsatz: Keine Buchung ohne Beleg.
+1) <a id="p8-1"></a>Die Leitung des Finanzreferats verwaltet das Geld der Fachschaft nach den Regeln der HWVO NRW ([§ 28 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p20a-2) der Satzung). Sie führt ein Kassenbuch und bewahrt alle Belege auf. Es gilt: keine Buchung ohne Beleg.
 
-2) <a id="p8-2"></a>Auszahlungen der Mittel der Fachschaft durch den AStA an die Fachschaft als Selbstbewirtschaftungsmittel setzen voraus, dass die Leitung des Finanzreferats der Fachschaft eine Erklärung an den AStA übermittelt, in welcher bestätigt wird, dass die verantwortlichen Personen sich mit der HWVO NRW beschäftigt haben und sich der Aufgaben nach Absatz 1 bewusst sind.
+2) <a id="p8-3"></a>Jede Zahlungsanweisung (Kassenanordnung) unterschreiben 2 berechtigte Mitglieder des FSR (Vier-Augen-Prinzip).
 
-3) <a id="p8-3"></a>Jede Kassenanordnung der Fachschaft muss von mindestens 2 berechtigten Mitgliedern des FSR unterzeichnet werden (Vier-Augen-Prinzip).
+3) <a id="p8-2"></a>Bevor der AStA Geld an die Fachschaft auszahlt, bestätigt die Leitung des Finanzreferats dem AStA in Textform, dass die Verantwortlichen die HWVO NRW und ihre Pflichten nach Absatz 1 kennen.

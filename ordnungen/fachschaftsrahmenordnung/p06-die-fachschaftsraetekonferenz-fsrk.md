@@ -1,9 +1,7 @@
-### § 8 Die Fachschaftsrätekonferenz (FSRK) <a id="p6"></a>
+### § 8 Fachschaftsrätekonferenz (FSRK)  <a id="p6"></a>
 
-1) <a id="p6-1"></a>Zur Förderung der Kommunikation, des Informationsaustausches und der Koordination fachbereichsübergreifender Projekte wird eine Fachschaftsrätekonferenz (FSRK) gebildet.
+1) <a id="p6-1"></a>In der Fachschaftsrätekonferenz (FSRK) tauschen sich die Fachschaftsräte aus und stimmen gemeinsame Projekte ab. Sie kann dem AStA und dem StuPa Empfehlungen geben, besonders zur Verteilung des Geldes an die Fachschaften.
 
-2) <a id="p6-2"></a>Mitglieder der FSRK sind der Vorsitz jedes Fachschaftsrats oder ein von ihm benanntes Mitglied des Fachschaftsrats sowie mit beratender Stimme der AStA-Vorstand und das Präsidium des StuPa.
+2) <a id="p6-2"></a>Jeder FSR entsendet seinen Vorsitz oder ein anderes Mitglied. Der AStA-Vorstand und das Präsidium des StuPa nehmen beratend teil.
 
-3) <a id="p6-3"></a>Die FSRK tagt regelmäßig und gibt bei Bedarf Empfehlungen an den AStA oder das StuPa ab, insbesondere wenn es um die gerechte Verteilung der Mittel der Fachschaften geht.
-
-4) <a id="p6-4"></a>Das Präsidium des StuPa beruft die FSRK mindestens einmal im Jahr ein. Verlangen mindestens 3 Fachschaftsräte eine Sitzung, beruft es sie innerhalb von 14 Tagen ein.
+3) <a id="p6-4"></a>Das Präsidium des StuPa lädt mindestens einmal im Jahr zur FSRK ein. Verlangen mindestens 3 Fachschaftsräte eine Sitzung, lädt es innerhalb von 14 Tagen ein.
