@@ -8,4 +8,4 @@
 
 2) <a id="p3-2"></a>Das Beitragsaufkommen wird im Haushaltsplan der Studierendenschaft ungekürzt ausgewiesen.
 
-3) <a id="p3-3"></a>Die Erstattung des Semesterticketbeitrags regelt die [Semesterticket-Ordnung](../semesterticketordnung.md).
+3) <a id="p3-3"></a>Die Erstattung des Semesterticketbeitrags regelt Abschnitt 2.

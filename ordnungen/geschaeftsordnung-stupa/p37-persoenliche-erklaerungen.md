@@ -1,4 +1,4 @@
-### § 39 Persönliche Erklärungen  <a id="p37"></a>
+### § 40 Persönliche Erklärungen  <a id="p37"></a>
 
 1) <a id="p37-1"></a>Am Ende jedes Tagesordnungspunkts und am Ende der Sitzung können Mitglieder des StuPa eine persönliche Erklärung abgeben. Sie ist während des betreffenden Tagesordnungspunkts anzukündigen.
 

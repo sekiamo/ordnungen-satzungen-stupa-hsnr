@@ -6,7 +6,7 @@
 
 3) <a id="p6b-3"></a>Kooptiert werden kann nur, wer für das Gremium wählbar ist. Die Wahl erfolgt durch einfache Mehrheit.
 
-4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der nächsten Sitzung nach der das Mitglied ausgeschieden ist keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
+4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der Sitzung, die auf das Ausscheiden des Mitglieds folgt, keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
 
 5) <a id="p6b-6"></a>Die Amtszeit des kooptierten Mitglieds bestimmt sich so, als wäre es nachgerückt.
 

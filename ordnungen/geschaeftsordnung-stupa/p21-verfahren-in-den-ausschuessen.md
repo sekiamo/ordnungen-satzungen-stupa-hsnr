@@ -4,4 +4,4 @@
 
 2) <a id="p21-2"></a>Ausschusssitzungen sind auch in der vorlesungsfreien Zeit sowie an Sonn- und Feiertagen zulässig.
 
-3) <a id="p21-3"></a>Die Sitzungen der Ausschüsse sind öffentlich, außer bei der Beratung von Personalangelegenheiten, soweit nichts anderes bestimmt ist. Die Öffentlichkeit kann mit Zweidrittelmehrheit ausgeschlossen werden.
+3) <a id="p21-3"></a>Die Sitzungen der Ausschüsse sind nicht öffentlich, soweit nichts anderes bestimmt ist. Eingeladen werden die Mitglieder und die stellvertretenden Mitglieder des Ausschusses. Der Vorsitz kann Gäste einladen und zulassen; über Personalangelegenheiten und personenbezogene Daten Dritter wird ohne Gäste beraten.

@@ -2,7 +2,7 @@
 
 1) <a id="p32f-1"></a>Die Urnenwahl findet an mindestens 2 und höchstens 5 aufeinanderfolgenden Vorlesungstagen statt. Die Wahlurne ist zu den in der Einladung genannten Zeiten an den genannten Orten zugänglich.
 
-2) <a id="p32f-2"></a>Während der Öffnungszeiten sind mindestens 2 Personen anwesend, die nicht kandidieren. Sie prüfen die Mitgliedschaft in der Studierendenschaft nach [§ 30 Absatz 3](p32a-wahlberechtigung-und-waehlbarkeit.md#p32a-3) und vermerken die Stimmabgabe in einer Liste, damit niemand mehrfach wählt. Für die Sicherung der Wahlurne gilt [§ 22](p22-wahlsicherung-bei-urnenwahl.md#p22) entsprechend.
+2) <a id="p32f-2"></a>Während der Öffnungszeiten sind mindestens 2 Personen anwesend, die nicht kandidieren. Sie prüfen die Mitgliedschaft in der Studierendenschaft nach [§ 30 Absatz 3](p32a-wahlberechtigung-und-waehlbarkeit.md#p32a-3) und vermerken die Stimmabgabe nur mit der Matrikelnummer in einer Liste, damit niemand mehrfach wählt. Für die Sicherung der Wahlurne gilt [§ 22](p22-wahlsicherung-bei-urnenwahl.md#p22) entsprechend.
 
 3) <a id="p32f-3"></a>Die zugelassenen Kandidaturen werden am Wahlort ausgehängt. Für die Stimmzettel, die Zahl der Stimmen und die Ermittlung des Ergebnisses gilt [§ 33 Absatz 2](p32d-wahlhandlung-und-wahlergebnis.md#p32d-2) und 3.
 

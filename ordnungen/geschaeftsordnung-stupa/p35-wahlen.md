@@ -1,4 +1,4 @@
-### § 37 Wahlen  <a id="p35"></a>
+### § 38 Wahlen  <a id="p35"></a>
 
 1) <a id="p35-1"></a>Wahlen, insbesondere des Präsidiums, des AStA-Vorstands und der Leitung des Finanzreferats, werden mit Stimmzetteln und geheim durchgeführt ([§ 17 Absatz 5](../../satzung/satzung-der-studierendenschaft.md#p10b-5) der Satzung).
 

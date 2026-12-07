@@ -1,4 +1,4 @@
-### § 43 Ausfertigung und Genehmigung des Protokolls  <a id="p41"></a>
+### § 44 Ausfertigung und Genehmigung des Protokolls  <a id="p41"></a>
 
 1) <a id="p41-1"></a>Für die Ausfertigung des Protokolls ist das Präsidium gemeinsam verantwortlich. Die Protokollführung unterzeichnet das Protokoll.
 

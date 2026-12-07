@@ -1,4 +1,4 @@
-### § 28 Feststellung der Beschlussfähigkeit  <a id="p26"></a>
+### § 29 Feststellung der Beschlussfähigkeit  <a id="p26"></a>
 
 1) <a id="p26-1"></a>Zu Beginn der Sitzung stellt das Präsidium die Beschlussfähigkeit nach [§ 5 Absatz 4](../../satzung/satzung-der-studierendenschaft.md#p4a-4) der Satzung fest.
 

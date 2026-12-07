@@ -1,4 +1,4 @@
-### § 42 Inhalt des Protokolls  <a id="p40"></a>
+### § 43 Inhalt des Protokolls  <a id="p40"></a>
 
 1) <a id="p40-1"></a>Über jede Sitzung wird ein Protokoll geführt. Es enthält mindestens
 
