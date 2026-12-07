@@ -1,4 +1,4 @@
-### § 18 Störungen der Elektronischen Wahl  <a id="p18"></a>
+### § 18 Störungen der elektronischen Wahl  <a id="p18"></a>
 
 1) <a id="p18-1"></a>Ist die elektronische Stimmabgabe während der Wahlfrist aus von der Hochschule Niederrhein zu vertretenden technischen Gründen den Wahlberechtigten nicht möglich, kann die Wahlleitung im Einvernehmen mit dem Wahlausschuss die Wahlfrist verlängern. Die Verlängerung muss allgemein bekannt gegeben werden.
 

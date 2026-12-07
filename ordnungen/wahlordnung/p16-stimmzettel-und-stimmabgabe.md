@@ -12,8 +12,8 @@
 
 4) <a id="p16-4"></a>Ungültig sind insbesondere Stimmzettel:
 
-   - aus denen sich der Wille der Wählerin oder des Wählers nicht zweifelsfrei ergibt;
+   1. aus denen sich der Wille der Wählerin oder des Wählers nicht zweifelsfrei ergibt,
 
-   - die besondere Zusätze, oder einen Vorbehalt, enthalten oder
+   2. die einen besonderen Zusatz oder einen Vorbehalt enthalten oder
 
-   - auf denen mehr Stimmen als zulässig abgegeben worden sind.
+   3. auf denen mehr Stimmen als zulässig abgegeben worden sind.

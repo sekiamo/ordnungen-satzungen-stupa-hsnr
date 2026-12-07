@@ -1,6 +1,6 @@
 ### § 9 Kooptation  <a id="p6b"></a>
 
-1) <a id="p6b-1"></a>Scheidet ein Mitglied eines Gremiums der Studierendenschaft vor Ablauf der Wahlzeit aus, ohne dass jemand aufgrund einer Stellvertretungsregelung nachrückt, können die verbleibenden Mitglieder des Gremiums nach § 53 Absatz 5 HG ein Mitglied der Studierendenschaft wählen, das an die Stelle des ausgeschiedenen Mitglieds tritt (Kooptation). Stellvertretungsregelung ist insbesondere das Nachrücken über die Wahlliste.
+1) <a id="p6b-1"></a>Scheidet ein Mitglied eines Gremiums der Studierendenschaft vor Ablauf der Wahlzeit aus, ohne dass jemand aufgrund einer Stellvertretungsregelung nachrückt, können die verbleibenden Mitglieder des Gremiums nach § 53 Absatz 5 HG ein Mitglied der Studierendenschaft wählen, das an die Stelle des ausgeschiedenen Mitglieds tritt (Kooptation). Stellvertretungsregelung ist insbesondere das Nachrücken über die Liste.
 
 2) <a id="p6b-2"></a>Absatz 1 gilt für alle Gremien der Studierendenschaft, insbesondere für das StuPa, die Ausschüsse des StuPa und die Fachschaftsräte. Bei Ausschüssen des StuPa geht das Benennungsrecht der Fraktionen nach [§ 16 Absatz 3](p10a-ausschuesse.md#p10a-2) der Kooptation vor.
 

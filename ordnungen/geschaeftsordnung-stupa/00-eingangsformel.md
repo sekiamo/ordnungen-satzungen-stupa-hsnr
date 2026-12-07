@@ -1,1 +1,1 @@
-Aufgrund des [§ 11 Absatz 3](../../satzung/satzung-der-studierendenschaft.md#p7-3) der Satzung der Studierendenschaft der Hochschule Niederrhein hat das Studierendenparlament der Hochschule Niederrhein am … die folgende Geschäftsordnung beschlossen:
+Aufgrund des [§ 11 Absatz 3](../../satzung/satzung-der-studierendenschaft.md#p7-3) der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein am … die folgende Geschäftsordnung beschlossen:
