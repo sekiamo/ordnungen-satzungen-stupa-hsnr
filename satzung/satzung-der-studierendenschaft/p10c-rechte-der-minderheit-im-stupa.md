@@ -1,6 +1,6 @@
 ### § 18 Rechte der Minderheit im StuPa  <a id="p10c"></a>
 
-1) <a id="p10c-1"></a>Mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa kann verlangen, dass Mitglieder des AStA zu einer Sitzung des StuPa erscheinen und zu einem benannten Thema Auskunft geben. Das Verlangen ist dem Präsidium des StuPa spätestens 3 Tage vor der Sitzung in Textform mitzuteilen.
+1) <a id="p10c-1"></a>Auf Antrag von mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa kann verlangt werden, dass Mitglieder des AStA zu einer Sitzung des StuPa erscheinen und zu einem benannten Thema Auskunft geben. Das Verlangen ist dem Präsidium des StuPa spätestens 3 Tage vor der Sitzung in Textform mitzuteilen.
 
 2) <a id="p10c-2"></a>Verlangt mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa einen Untersuchungsausschuss, muss das StuPa ihn einsetzen. Das Verlangen bezeichnet den Gegenstand der Untersuchung. Für die Besetzung gilt [§ 16 Ausschüsse](p10a-ausschuesse.md) entsprechend über die Benennung durch die Fraktionen.
 
