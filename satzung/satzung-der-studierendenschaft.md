@@ -177,7 +177,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p06d-amtsuebergabe.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p06d-amtsuebergabe.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p6d-1"></a>Wer ein Amt in einem Gremium der Studierendenschaft innehat, übergibt es am Ende der Amtszeit in Textform an die Nachfolge.
+1) <a id="p6d-1"></a>Wer ein Amt in einem Gremium der Studierendenschaft innehat, übergibt es in Textform an die Nachfolge.
 
 2) <a id="p6d-2"></a>Die Übergabe enthält mindestens
 
