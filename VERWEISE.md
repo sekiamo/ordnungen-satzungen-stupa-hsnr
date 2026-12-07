@@ -2,13 +2,21 @@
 
 > **Automatisch erzeugt – bitte nicht bearbeiten.** Die Liste entsteht bei jedem Push aus `tools/check_verweise.py --write-liste`. Sie zeigt, wer auf welchen Paragraphen/Absatz verweist. Wird ein hier gelistetes Ziel geändert, schlägt die Prüfung Alarm (siehe TECHNIK.md, Abschnitt „Querverweise prüfen“).
 
-10 Verweise mit Link, 6 Verweise im Fließtext.
+23 Verweise mit Link, 7 Verweise im Fließtext.
 
 ## Verweise mit Link, nach Ziel
 
 | Ziel | Textauszug | Verwiesen von |
 |---|---|---|
 | fachschaftsrahmenordnung § 8 Abs. 1 (`p8-1`) | Das Finanzreferat ist für die ordnungsgemäße Kassenführung, das Führen | fachschaftsrahmenordnung § 8 Abs. 2 |
+| geschaeftsordnung-stupa § 12 Abs. 2 (`p12-2`) | Die Mitglieder des Präsidiums üben ihr Amt unparteiisch aus. Während i | geschaeftsordnung-stupa § 21 Abs. 1 |
+| geschaeftsordnung-stupa § 14 (`p14`) | ### § # Einspruch gegen Ermessensentscheidungen Gegen eine Ermessensen | geschaeftsordnung-stupa § 15 Abs. 4<br>geschaeftsordnung-stupa § 18 Abs. 2<br>geschaeftsordnung-stupa § 29<br>geschaeftsordnung-stupa § 34 Abs. 3 |
+| geschaeftsordnung-stupa § 27 Abs. 2 (`p27-2`) | Ein Dringlichkeitsantrag wird zugelassen, wenn ein Drittel der Mitglie | geschaeftsordnung-stupa § 31 Abs. 4 |
+| geschaeftsordnung-stupa § 30 Abs. 1 (`p30-1`) | Rederecht hat jedes Mitglied der Studierendenschaft. Das Präsidium kan | geschaeftsordnung-stupa § 39 Abs. 1 |
+| geschaeftsordnung-stupa § 30 Abs. 5 (`p30-5`) | Ein Redebeitrag soll nicht länger als 2 Minuten dauern. Das Präsidium  | geschaeftsordnung-stupa § 39 Abs. 10 |
+| geschaeftsordnung-stupa § 31 Abs. 2 (`p31-2`) | Anträge bedürfen der Textform und sind dem Präsidium spätestens 7 Tage | geschaeftsordnung-stupa § 32 Abs. 1 |
+| geschaeftsordnung-stupa § 39 Abs. 1 (`p39-1`) | Anträge zur Geschäftsordnung sind insbesondere 1. der Antrag auf Schlu | geschaeftsordnung-stupa § 30 Abs. 1<br>geschaeftsordnung-stupa § 30 Abs. 5<br>geschaeftsordnung-stupa § 38 Abs. 5 |
+| geschaeftsordnung-stupa § 40 (`p40`) | ### § # Inhalt des Protokolls 1) Über jede Sitzung wird ein Protokoll  | geschaeftsordnung-stupa § 8 |
 | satzung-der-studierendenschaft § 6 Abs. 9 (`p5-6`) | Mitglieder, bei denen ein Grund nach § # Absatz 1 vorliegt, können ver | satzung-der-studierendenschaft § 10 |
 | satzung-der-studierendenschaft § 7 (`p6`) | ### § # Bekanntgaben 1) Satzungen und Ordnungen der Studierendenschaft | satzung-der-studierendenschaft § 6 |
 | satzung-der-studierendenschaft § 8 Abs. 1 (`p6a-1`) | Mitglieder der Gremien der Studierendenschaft können ihr Mandat oder A | satzung-der-studierendenschaft § 6 Abs. 9 |
@@ -31,3 +39,4 @@ Diese Verweise sind nur Text („§ 5 Abs. 2“). Sie werden nur als Hinweis gep
 | satzung-der-studierendenschaft § 30 Abs. 4 | § 7 | satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md:9 |
 | fachschaftsrahmenordnung (00-eingangsformel.md) | § 56 Absatz 1 | ordnungen/fachschaftsrahmenordnung/00-eingangsformel.md:1 |
 | finanzordnung (00-eingangsformel.md) | § 57 | ordnungen/finanzordnung/00-eingangsformel.md:1 |
+| geschaeftsordnung-stupa § 7 Abs. 4 | § 2 Absatz 5 | ordnungen/geschaeftsordnung-stupa/p07-amtsuebergabe.md:15 |
