@@ -50,14 +50,23 @@
 
 - [§ 29 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
 
-## Abschnitt 6 Wahlen zu den Fachschaftsräten
+## Abschnitt 6 Wahl der Referierenden der Autonomen Referate
 
-- [§ 30 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 30 Wahlberechtigung und Wählbarkeit](p32a-wahlberechtigung-und-waehlbarkeit.md)
+- [§ 31 Einberufung, Form und Leitung der Wahl](p32b-einberufung-und-leitung-der-versammlung.md)
+- [§ 32 Kandidatur](p32c-kandidatur.md)
+- [§ 33 Versammlungswahl](p32d-wahlhandlung-und-wahlergebnis.md)
+- [§ 34 Urnenwahl](p32d2-urnenwahl.md)
+- [§ 35 Einspruch, Bestätigung und Abwahl](p32e-einspruch-bestaetigung-und-abwahl.md)
 
-## Abschnitt 7 Urabstimmung
+## Abschnitt 7 Wahlen zu den Fachschaftsräten
 
-- [§ 31 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+- [§ 36 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
-## Abschnitt 8 Schlussbestimmungen
+## Abschnitt 8 Urabstimmung
 
-- [§ 32 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
+- [§ 37 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+
+## Abschnitt 9 Schlussbestimmungen
+
+- [§ 38 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)

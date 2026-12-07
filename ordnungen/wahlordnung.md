@@ -10,7 +10,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p01-geltungsbereich-grundsaetze-der-wahl-und-art-der-stimmab.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p01-geltungsbereich-grundsaetze-der-wahl-und-art-der-stimmab.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p1-1"></a>Diese Wahlordnung gilt für die Wahl zum Studierendenparlament, die Wahl des Präsidiums des Studierendenparlaments, die Wahl des Vorstands des Allgemeinen Studierendenausschusses (AStA-Vorstand) und der Leitung des Finanzreferats, die Wahlen zu den Fachschaftsräten der Studierendenschaft der Hochschule Niederrhein sowie für Urabstimmungen nach [§ 24](../satzung/satzung-der-studierendenschaft.md#p16) der Satzung.
+1) <a id="p1-1"></a>Diese Wahlordnung gilt für die Wahl zum Studierendenparlament, die Wahl des Präsidiums des Studierendenparlaments, die Wahl des Vorstands des Allgemeinen Studierendenausschusses (AStA-Vorstand) und der Leitung des Finanzreferats, die Wahl der Referierenden der Autonomen Referate, die Wahlen zu den Fachschaftsräten der Studierendenschaft der Hochschule Niederrhein sowie für Urabstimmungen nach [§ 24](../satzung/satzung-der-studierendenschaft.md#p16) der Satzung.
 
 2) <a id="p1-2"></a>Das Studierendenparlament wird von den Mitgliedern der Studierendenschaft, die Fachschaftsräte werden von den Mitgliedern der jeweiligen Fachschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt. Die Wahlen zum Studierendenparlament und zu den Fachschaftsräten richten sich nach den Grundsätzen der Verhältniswahl.
 
@@ -381,17 +381,115 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p32-2"></a>Gewählt ist, wer die Stimmen der absoluten Mehrheit der stimmberechtigten Mitglieder des Studierendenparlaments erhält ([§ 21 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p13-1) und [§ 23](../satzung/satzung-der-studierendenschaft.md#p15) der Satzung). Erreicht niemand diese Mehrheit, können weitere Wahlgänge durchgeführt werden; auch in ihnen gilt die Mehrheit nach Satz 1.
 
-## Abschnitt 6 Wahlen zu den Fachschaftsräten
+## Abschnitt 6 Wahl der Referierenden der Autonomen Referate
 
-### § 30 Wahl der Fachschaftsräte  <a id="p33"></a>
+### § 30 Wahlberechtigung und Wählbarkeit  <a id="p32a"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p32a-wahlberechtigung-und-waehlbarkeit.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32a-wahlberechtigung-und-waehlbarkeit.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p32a-1"></a>Die Referierenden eines Autonomen Referats werden nach [§ 26 Absatz 4](../satzung/satzung-der-studierendenschaft.md#p18-4) der Satzung in einer Versammlung (Versammlungswahl) oder durch Stimmabgabe an einer Wahlurne über mehrere Tage (Urnenwahl) gewählt. Ihre Amtszeit richtet sich nach der des AStA ([§ 19 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p11-2) der Satzung).
+
+2) <a id="p32a-2"></a>Wahlberechtigt und wählbar sind die Mitglieder der Studierendenschaft, die sich dem Personenkreis zuordnen, den das Referat vertritt. Die Zuordnung beruht auf Selbstzuordnung; Nachweise und Angaben zur Person über die Zuordnung werden nicht verlangt.
+
+3) <a id="p32a-3"></a>Die Mitgliedschaft in der Studierendenschaft wird beim Eintrag in die Anwesenheitsliste anhand des Studierendenausweises oder eines gleichwertigen Nachweises geprüft.
+
+4) <a id="p32a-4"></a>Wie viele Referierende zu wählen sind, ergibt sich aus dem Beschluss des StuPa über die Einrichtung des Referats.
+
+### § 31 Einberufung, Form und Leitung der Wahl  <a id="p32b"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p32b-einberufung-und-leitung-der-versammlung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32b-einberufung-und-leitung-der-versammlung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p32b-1"></a>Die Referierenden des Autonomen Referats laden zur Wahl ein, und zwar spätestens 4 Wochen vor dem Ende ihrer Amtszeit und nach dem Ausscheiden einer referierenden Person unverzüglich. Ist das Referat nicht besetzt oder laden die Referierenden nicht rechtzeitig ein, lädt die Wahlleitung ein.
+
+2) <a id="p32b-6"></a>Wer einlädt, legt fest, ob als Versammlungswahl oder als Urnenwahl gewählt wird. Bei jeder Form der Wahl muss die Stimmabgabe in Präsenz möglich sein.
+
+3) <a id="p32b-2"></a>Die Einladung erfolgt mindestens 14 Tage vor der Versammlung oder dem 1. Wahltag hochschulöffentlich und über die Informationskanäle des Referats und des AStA. Sie nennt die Form der Wahl, Ort und Zeit der Versammlung oder die Wahltage, Wahlorte und Öffnungszeiten der Wahlurne, das zu besetzende Referat, die Zahl der zu wählenden Referierenden und die Frist für Kandidaturen. Eine Kopie geht an die Wahlleitung.
+
+4) <a id="p32b-3"></a>Die Wahl leitet, wer eingeladen hat (Leitung). Wer selbst kandidiert, darf die Wahl nicht leiten. Kandidieren alle Referierenden, wählen bei einer Versammlungswahl die anwesenden Stimmberechtigten zu Beginn der Versammlung aus ihrer Mitte eine Leitung, die nicht kandidiert. Bei einer Urnenwahl oder wenn keine Leitung gewählt wird, leitet die Wahlleitung oder eine ihrer Stellvertretungen die Wahl.
+
+5) <a id="p32b-4"></a>Die Leitung bestimmt eine Person für das Protokoll und mindestens 2 Personen für die Auszählung, die nicht kandidieren. Die Wahlleitung kann bei der Wahl anwesend sein.
+
+6) <a id="p32b-5"></a>Eine Versammlungswahl findet in Präsenz statt. Nehmen Personen in elektronischer Kommunikation teil, gilt für die Wahl [§ 10](geschaeftsordnung-stupa.md#p8b) der Geschäftsordnung des StuPa.
+
+### § 32 Kandidatur  <a id="p32c"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p32c-kandidatur.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32c-kandidatur.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p32c-1"></a>Wer kandidiert, reicht die Kandidatur bis zu der in der Einladung genannten Frist bei der Leitung in Textform ein. Bei einer Versammlungswahl endet die Frist spätestens mit der Eröffnung des Wahlgangs, bei einer Urnenwahl spätestens 7 Tage vor dem 1. Wahltag.
+
+2) <a id="p32c-2"></a>Die Kandidatur enthält
+
+   1. Name, Fachbereich und E-Mail-Adresse der Hochschule der kandidierenden Person,
+
+   2. ihre Erklärung, dem Personenkreis anzugehören, den das Referat vertritt, und
+
+   3. Erklärungen von mindestens 5 weiteren Mitgliedern der Studierendenschaft, dem Personenkreis anzugehören und die Kandidatur zu unterstützen, jeweils mit Name und E-Mail-Adresse der Hochschule.
+
+3) <a id="p32c-3"></a>Jede Person kann je Wahl nur so viele Kandidaturen unterstützen, wie Referierende zu wählen sind. Erklärungen, die gegen Satz 1 verstoßen, sind ungültig.
+
+4) <a id="p32c-4"></a>Die Leitung prüft die Kandidaturen und gibt die zugelassenen Kandidaturen bekannt, bei einer Urnenwahl spätestens 3 Tage vor dem 1. Wahltag über die Kanäle nach [§ 31 Absatz 3](#p32b-2). Eine Zurückweisung ist zu begründen und im Protokoll zu vermerken.
+
+### § 33 Versammlungswahl  <a id="p32d"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p32d-wahlhandlung-und-wahlergebnis.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32d-wahlhandlung-und-wahlergebnis.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p32d-1"></a>Vor dem Wahlgang stellt die Leitung anhand der Anwesenheitsliste die Zahl der Stimmberechtigten fest. Die Kandidierenden erhalten Gelegenheit, sich vorzustellen.
+
+2) <a id="p32d-2"></a>Gewählt wird geheim mit Stimmzetteln. Jede stimmberechtigte Person hat so viele Stimmen, wie Referierende zu wählen sind, und kann jeder kandidierenden Person höchstens 1 Stimme geben.
+
+3) <a id="p32d-3"></a>Gewählt sind die Kandidierenden mit den meisten gültigen Stimmen in der Reihenfolge der Stimmenzahl. Bei Stimmengleichheit um den letzten zu vergebenden Sitz findet eine Stichwahl statt; ergibt auch sie Gleichheit, entscheidet das Los. Gibt es nur eine Kandidatur für einen Sitz, wird mit „Ja“, „Nein“ oder „Enthaltung“ abgestimmt; gewählt ist die Person, wenn sie mehr Ja- als Nein-Stimmen erhält.
+
+4) <a id="p32d-4"></a>Die Stimmen werden unmittelbar nach dem Wahlgang in der Versammlung öffentlich ausgezählt. Die Leitung gibt das Ergebnis bekannt und fragt die Gewählten, ob sie die Wahl annehmen.
+
+5) <a id="p32d-5"></a>Über die Versammlung wird ein Protokoll angefertigt, das die Versammlungsleitung und die protokollführende Person unterzeichnen. Es enthält
+
+   1. Ort, Zeit und Leitung der Versammlung,
+
+   2. die Zahl der Stimmberechtigten,
+
+   3. die zugelassenen und die zurückgewiesenen Kandidaturen,
+
+   4. die Zahl der abgegebenen, gültigen und ungültigen Stimmen und die Stimmen je kandidierender Person und
+
+   5. die Gewählten und ihre Erklärung über die Annahme der Wahl.
+
+6) <a id="p32d-6"></a>Die Leitung übermittelt das Protokoll unverzüglich der Wahlleitung und dem Präsidium des StuPa. Die Anwesenheitsliste, die Kandidaturen und die Stimmzettel erhält die Wahlleitung; sie bewahrt sie bis zur Unanfechtbarkeit der Wahl auf und vernichtet sie danach.
+
+### § 34 Urnenwahl  <a id="p32f"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p32d2-urnenwahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32d2-urnenwahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p32f-1"></a>Die Urnenwahl findet an mindestens 2 und höchstens 5 aufeinanderfolgenden Vorlesungstagen statt. Die Wahlurne ist zu den in der Einladung genannten Zeiten an den genannten Orten zugänglich.
+
+2) <a id="p32f-2"></a>Während der Öffnungszeiten sind mindestens 2 Personen anwesend, die nicht kandidieren. Sie prüfen die Mitgliedschaft in der Studierendenschaft nach [§ 30 Absatz 3](#p32a-3) und vermerken die Stimmabgabe in einer Liste, damit niemand mehrfach wählt. Für die Sicherung der Wahlurne gilt [§ 22](#p22) entsprechend.
+
+3) <a id="p32f-3"></a>Die zugelassenen Kandidaturen werden am Wahlort ausgehängt. Für die Stimmzettel, die Zahl der Stimmen und die Ermittlung des Ergebnisses gilt [§ 33 Absatz 2](#p32d-2) und 3.
+
+4) <a id="p32f-4"></a>Nach dem Ende der Stimmabgabe werden die Stimmen unverzüglich öffentlich ausgezählt. Ort und Zeit der Auszählung stehen in der Einladung. Die Leitung gibt das Ergebnis über die Kanäle nach [§ 31 Absatz 3](#p32b-2) bekannt und fragt die Gewählten, ob sie die Wahl annehmen.
+
+5) <a id="p32f-5"></a>Für das Protokoll und die Unterlagen gilt [§ 33 Absatz 5](#p32d-5) und 6 entsprechend; das Protokoll nennt zusätzlich die Wahltage und die Zahl der Personen, die gewählt haben.
+
+### § 35 Einspruch, Bestätigung und Abwahl  <a id="p32e"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p32e-einspruch-bestaetigung-und-abwahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32e-einspruch-bestaetigung-und-abwahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p32e-1"></a>Gegen die Wahl kann jede Person, die an der Wahl teilgenommen hat, innerhalb von 1 Woche bei der Wahlleitung in Textform Einspruch einlegen. Der Wahlausschuss entscheidet innerhalb von 1 Woche. Ist der Einspruch begründet und konnte der Fehler das Ergebnis beeinflussen, wird die Wahl wiederholt; dazu lädt die Wahlleitung ein und leitet die Wahl.
+
+2) <a id="p32e-2"></a>Mit dem Zugang des Protokolls beim Präsidium beginnt die Frist für den Widerspruch des StuPa nach [§ 26 Absatz 4](../satzung/satzung-der-studierendenschaft.md#p18-4) der Satzung. Ist ein Einspruch eingelegt, beginnt die Frist erst mit der Entscheidung des Wahlausschusses.
+
+3) <a id="p32e-3"></a>Eine falsche Erklärung nach [§ 32 Absatz 2](#p32c-2) Nummer 2 ist ein Grund für die Abwahl. Auf Verlangen von mindestens 5 Mitgliedern der Studierendenschaft, die sich dem Personenkreis zuordnen, lädt die Wahlleitung mit der Frist und auf den Wegen nach [§ 31 Absatz 3](#p32b-2) zu einer Versammlung ein, die über die Abwahl entscheidet, und leitet sie. Die Abwahl bedarf der Mehrheit der abgegebenen gültigen Stimmen; in derselben Versammlung kann eine Nachfolge nach [§ 32](#p32c) und [§ 33](#p32d) gewählt werden.
+
+## Abschnitt 7 Wahlen zu den Fachschaftsräten
+
+### § 36 Wahl der Fachschaftsräte  <a id="p33"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p33-wahl-der-fachschaftsraete.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p33-wahl-der-fachschaftsraete.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p33-1"></a>Für die Wahl und Sitzverteilung der Fachschaftsräte gelten die Vorschriften über die Wahl und Sitzverteilung des Studierendenparlaments entsprechend. Die Wahl des Vorsitzes, der Stellvertretung und der Leitung des Finanzreferats durch den Fachschaftsrat und dessen konstituierende Sitzung regelt [§ 6](fachschaftsrahmenordnung.md#p5a) der Fachschaftsrahmenordnung. Die Zahl der zu wählenden Mitglieder ergibt sich aus [§ 27 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p20-3) der Satzung.
 
-## Abschnitt 7 Urabstimmung
+## Abschnitt 8 Urabstimmung
 
-### § 31 Durchführung der Urabstimmung  <a id="p33a"></a>
+### § 37 Durchführung der Urabstimmung  <a id="p33a"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p33a-urabstimmung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p33a-urabstimmung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -407,9 +505,9 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 6) <a id="p33a-5"></a>Der Wahlausschuss stellt fest, wie viele Mitglieder der Studierendenschaft mit „Ja“ und mit „Nein“ gestimmt haben und ob die Zustimmung nach [§ 24 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p16-5) der Satzung erreicht ist. Die Wahlleitung gibt das Ergebnis unverzüglich hochschulöffentlich bekannt.
 
-## Abschnitt 8 Schlussbestimmungen
+## Abschnitt 9 Schlussbestimmungen
 
-### § 32 Inkrafttreten, Außerkrafttreten  <a id="p34"></a>
+### § 38 Inkrafttreten, Außerkrafttreten  <a id="p34"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p34-inkrafttreten-ausserkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p34-inkrafttreten-ausserkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 

@@ -6,6 +6,6 @@
 
 3) <a id="p10-3"></a>Mitglieder des Präsidiums des StuPa dürfen nicht dem AStA angehören.
 
-4) <a id="p10-4"></a>Eine vorzeitige Abwahl von Mitgliedern des Präsidiums des StuPa ist nur durch die gleichzeitige Wahl einer Nachfolge (konstruktives Misstrauensvotum) mit der Zweidrittelmehrheit der Mitglieder des StuPa möglich.
+4) <a id="p10-4"></a>Eine vorzeitige Abwahl von Mitgliedern des Präsidiums des StuPa ist nur durch die gleichzeitige Wahl einer Nachfolge mit der Zweidrittelmehrheit der Mitglieder des StuPa möglich.
 
 5) <a id="p10-5"></a>Das Präsidium des StuPa bleibt nach Ablauf der Wahlperiode geschäftsführend im Amt, bis das neu gewählte StuPa ein Präsidium gewählt hat.
