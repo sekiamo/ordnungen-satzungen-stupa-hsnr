@@ -1,0 +1,1 @@
+Aufgrund des § 54 Abs. 3 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Gesetz vom 21. Juli 2026 (GV. NRW. S. 552), hat das Studierendenparlament der Hochschule Niederrhein die folgende Ordnung erlassen:

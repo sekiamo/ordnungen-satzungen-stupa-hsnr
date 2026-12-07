@@ -1,0 +1,3 @@
+### § 15 Reihenfolge und Bekanntgabe der Wahlvorschläge  <a id="p15"></a>
+
+<a id="p15-1"></a>Sind die Einspruchsfristen abgelaufen und ist über alle erhobenen Einsprüche entschieden, wird die Reihenfolge der zugelassenen Wahlvorschläge auf dem Stimmzettel in einer Sitzung des Wahlausschusses durch Los bestimmt. Die Wahlleiterin oder der Wahlleiter gibt die zugelassenen Wahlvorschläge vor Beginn der Stimmabgabe innerhalb der Studierendenschaft bekannt. Die Bekanntgabe nennt die Wahlvorschläge in der durch Los bestimmten Reihenfolge und enthält die Angaben nach [§ 16 Absatz 2](p16-stimmzettel-und-stimmabgabe.md#p16-2).
