@@ -53,20 +53,21 @@
 
 ## Teil 6 Fachschaften
 
-- [§ 29 Gliederung und Organe](p20-gliederung-und-organe.md)
+- [§ 29 Gliederung und Organe der Fachschaften](p20-gliederung-und-organe.md)
+- [§ 30 Mittel der Fachschaften](p20a-mittel-der-fachschaften.md)
 
 ## Teil 7 Rechtsprechung und Schlichtung
 
-- [§ 30 Schlichtungsrat](p21-schlichtungsrat.md)
+- [§ 31 Schlichtungsrat](p21-schlichtungsrat.md)
 
 ## Teil 8 Haushalts- und Kassenwesen
 
-- [§ 31 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
+- [§ 32 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
+- [§ 33 Aufstellung und Ausführung des Haushaltsplans](p22a-haushaltsplan.md)
 
 ## Teil 9 Schlussbestimmungen
 
-- [§ 32 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
-- [§ 33 Satzungsänderung](p24-satzungsaenderung.md)
-- [§ 34 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
-- [§ 35 Überprüfung](p24b-ueberpruefung.md)
-- [§ 36 Inkrafttreten und Außerkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
+- [§ 34 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
+- [§ 35 Satzungsänderung](p24-satzungsaenderung.md)
+- [§ 36 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
+- [§ 37 Inkrafttreten und Außerkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
