@@ -449,9 +449,55 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 7) <a id="p18-5"></a>Den Autonomen Referaten werden im Haushaltsplan eigene Haushaltstitel in angemessener Höhe zugewiesen. Über die Verwendung entscheidet das jeweilige Referat; die Bewirtschaftung richtet sich nach § 7 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW) vom 6. Oktober 2005 (GV. NRW. S. 824) in der jeweils geltenden Fassung.
 
+### § 27 Hochschulgruppen und Initiativen  <a id="p18a"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p18a-hochschulgruppen-und-initiativen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p18a-hochschulgruppen-und-initiativen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p18a-1"></a>Hochschulgruppen sind Zusammenschlüsse von mindestens 5 Mitgliedern der Studierendenschaft, die sich auf Dauer für fachliche, soziale, kulturelle, sportliche, politische oder weltanschauliche Belange von Studierenden der Hochschule Niederrhein einsetzen. Die Mehrheit ihrer Mitglieder und alle Personen, die die Hochschulgruppe vertreten, müssen der Studierendenschaft angehören. Initiativen sind Zusammenschlüsse von Mitgliedern der Studierendenschaft für ein einzelnes, zeitlich begrenztes Vorhaben.
+
+2) <a id="p18a-2"></a>Das StuPa erkennt eine Hochschulgruppe auf Antrag an, wenn
+
+   1. sie allen Studierenden offensteht,
+
+   2. ihre innere Ordnung demokratischen Grundsätzen entspricht,
+
+   3. ihre Ziele und ihre Tätigkeit mit der freiheitlichen demokratischen Grundordnung und mit [§ 2 Absatz 2](#p2-2) vereinbar sind und
+
+   4. sie keine wirtschaftlichen Zwecke verfolgt.
+
+   Für die Anerkennung einer Initiative für ihr Vorhaben gilt Satz 1 entsprechend.
+
+3) <a id="p18a-3"></a>Der Antrag auf Anerkennung wird beim Präsidium des StuPa in Textform gestellt. Er enthält
+
+   1. den Namen und die Ziele der Hochschulgruppe oder das Vorhaben der Initiative,
+
+   2. die Satzung der Hochschulgruppe oder eine Beschreibung ihrer inneren Ordnung,
+  
+   3. das Gründungsprotokoll,
+
+   4. die Zahl ihrer Mitglieder, die der Studierendenschaft angehören, und
+
+   5. Namen und E-Mail-Adressen der Hochschule von mindestens 2 Personen, die die Hochschulgruppe oder Initiative vertreten.
+
+   Das StuPa entscheidet in seiner nächsten ordentlichen Sitzung nach Eingang des vollständigen Antrags. Eine Ablehnung ist zu begründen.
+
+4) <a id="p18a-4"></a>Anerkannte Hochschulgruppen legen dem StuPa jährlich einen Bericht über ihre Tätigkeit vor. Änderungen ihrer vertretungsberechtigten Personen teilen sie dem Präsidium des StuPa unverzüglich mit.
+
+5) <a id="p18a-5"></a>Das StuPa widerruft die Anerkennung nach Anhörung, wenn
+
+   1. eine Voraussetzung nach Absatz 2 nicht mehr vorliegt,
+
+   2. der Bericht nach Absatz 4 oder der Verwendungsnachweis nach der Finanzordnung auch 4 Wochen nach einer Aufforderung in Textform nicht vorliegt oder
+
+   3. Mittel der Studierendenschaft zweckwidrig verwendet wurden.
+
+   Der Widerruf bedarf der Mehrheit der Mitglieder des StuPa und ist zu begründen.
+
+6) <a id="p18a-6"></a>Die Förderung anerkannter Hochschulgruppen und Initiativen regelt [§ 16](../ordnungen/finanzordnung.md#p15) der Finanzordnung.
+
 ## Abschnitt 6 Fachschaften
 
-### § 27 Organe der Fachschaften  <a id="p20"></a>
+### § 28 Organe der Fachschaften  <a id="p20"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p20-gliederung-und-organe.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p20-gliederung-und-organe.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -465,7 +511,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 5) <a id="p20-4"></a>Alles Weitere regelt die vom StuPa zu beschließende [Fachschaftsrahmenordnung](../ordnungen/fachschaftsrahmenordnung.md).
 
-### § 28 Mittel der Fachschaften  <a id="p20a"></a>
+### § 29 Mittel der Fachschaften  <a id="p20a"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p20a-mittel-der-fachschaften.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -479,13 +525,13 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 ## Abschnitt 7 Haushalts- und Kassenwesen
 
-### § 29 Finanzen und Beiträge  <a id="p22"></a>
+### § 30 Finanzen und Beiträge  <a id="p22"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p22-finanzen-und-beitraege.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p22-finanzen-und-beitraege.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p22-1"></a>Die Studierendenschaft hat ein eigenes Vermögen und erhebt von ihren Mitgliedern Beiträge (Semesterbeitrag), die über eine Beitragsordnung festgelegt werden.
 
-### § 30 Aufstellung des Haushaltsplans  <a id="p22a"></a>
+### § 31 Aufstellung des Haushaltsplans  <a id="p22a"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p22a-haushaltsplan.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p22a-haushaltsplan.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -497,7 +543,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 ## Abschnitt 8 Schlussbestimmungen
 
-### § 31 Ergänzende Ordnungen  <a id="p23"></a>
+### § 32 Ergänzende Ordnungen  <a id="p23"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p23-ergaenzende-ordnungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p23-ergaenzende-ordnungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -519,13 +565,13 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 4) <a id="p23-2"></a>Darüber hinaus kann das StuPa Musterordnungen erlassen, insbesondere für Autonome Referate und Hochschulgruppen.
 
-### § 32 Satzungsänderung  <a id="p24"></a>
+### § 33 Satzungsänderung  <a id="p24"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p24-satzungsaenderung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p24-satzungsaenderung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p24-1"></a>Änderungen dieser Satzung bedürfen eines Beschlusses mit einer Mehrheit der Mitglieder des StuPa.
 
-### § 33 Übergangsbestimmungen  <a id="p24a"></a>
+### § 34 Übergangsbestimmungen  <a id="p24a"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p24a-uebergangsbestimmungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p24a-uebergangsbestimmungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -535,7 +581,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p24a-3"></a>Die Zahl der Mitglieder der Fachschaftsräte nach dieser Satzung gilt ab Inkrafttreten dieser Satzung.
 
-### § 34 Inkrafttreten, Außerkrafttreten  <a id="p25"></a>
+### § 35 Inkrafttreten, Außerkrafttreten  <a id="p25"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p25-inkrafttreten-und-ausserkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p25-inkrafttreten-und-ausserkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 

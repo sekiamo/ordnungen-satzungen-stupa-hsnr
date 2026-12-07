@@ -2,7 +2,7 @@
 
 > **Automatisch erzeugt – bitte nicht bearbeiten.** Die Liste entsteht bei jedem Push aus `tools/check_verweise.py --write-liste`. Sie zeigt, wer auf welchen Paragraphen/Absatz verweist. Wird ein hier gelistetes Ziel geändert, schlägt die Prüfung Alarm (siehe TECHNIK.md, Abschnitt „Querverweise prüfen“).
 
-150 Verweise mit Link, 13 Verweise im Fließtext.
+153 Verweise mit Link, 13 Verweise im Fließtext.
 
 ## Verweise mit Link, nach Ziel
 
@@ -19,6 +19,7 @@
 | finanzordnung § 7 (`p7`) | ### § # Kassenanordnungen 1) Keine Buchung erfolgt ohne Beleg und gült | semesterticketordnung § 6 Abs. 3<br>semesterticketordnung § 7 Abs. 5 |
 | finanzordnung § 12 (`p12`) | ### § # Aufwandsentschädigungen 1) Mitgliedern der Studierendenschaft, | fachschaftsrahmenordnung § 9 Abs. 4 |
 | finanzordnung § 15 (`p14`) | ### § # Mittel der Fachschaften 1) Vom Haushaltsansatz für die Zuweisu | fachschaftsrahmenordnung § 9 Abs. 1<br>fachschaftsrahmenordnung § 9 Abs. 4 |
+| finanzordnung § 16 (`p15`) | ### § # Förderung von Hochschulgruppen und Initiativen 1) Hochschulgru | satzung-der-studierendenschaft § 27 Abs. 6 |
 | geschaeftsordnung-stupa § 7 (`p7`) | ### § # Amtsübergabe 1) Wer ein Amt in einem Gremium der Studierendens | fachschaftsrahmenordnung § 6 Abs. 4 |
 | geschaeftsordnung-stupa § 10 (`p8b`) | ### § # Geheime Abstimmungen in elektronischer Kommunikation 1) Nehmen | wahlordnung § 31 Abs. 6 |
 | geschaeftsordnung-stupa § 13 Abs. 2 (`p11-2`) | Das Präsidium besteht aus einem vorsitzenden Mitglied, einem 1. und ei | wahlordnung § 28 Abs. 1 |
@@ -31,6 +32,7 @@
 | geschaeftsordnung-stupa § 33 Abs. 2 (`p31-2`) | Anträge bedürfen der Textform und sind dem Präsidium spätestens 6 Tage | geschaeftsordnung-stupa § 25 Abs. 2<br>geschaeftsordnung-stupa § 34 Abs. 1 |
 | geschaeftsordnung-stupa § 41 Abs. 1 (`p39-1`) | Anträge zur Geschäftsordnung sind insbesondere 1. der Antrag auf Schlu | geschaeftsordnung-stupa § 32 Abs. 1<br>geschaeftsordnung-stupa § 32 Abs. 5<br>geschaeftsordnung-stupa § 40 Abs. 5 |
 | geschaeftsordnung-stupa § 42 (`p40`) | ### § # Inhalt des Protokolls 1) Über jede Sitzung wird ein Protokoll  | geschaeftsordnung-stupa § 8 |
+| satzung-der-studierendenschaft § 2 Abs. 2 (`p2-2`) | Die Studierendenschaft tritt aktiv für Gleichstellung und gegen Diskri | satzung-der-studierendenschaft § 27 Abs. 2 |
 | satzung-der-studierendenschaft § 5 (`p4a`) | ### § # Mehrheiten 1) Die Gremien der Studierendenschaft beschließen m | fachschaftsrahmenordnung § 7 Abs. 3 |
 | satzung-der-studierendenschaft § 5 Abs. 2 (`p4a-2`) | In dieser Satzung und in den Ordnungen der Studierendenschaft bedeutet | geschaeftsordnung-stupa § 35 Abs. 2 |
 | satzung-der-studierendenschaft § 5 Abs. 4 (`p4a-4`) | Soweit nichts anderes bestimmt ist, ist ein Gremium beschlussfähig, we | geschaeftsordnung-stupa § 28 Abs. 1 |
@@ -67,14 +69,15 @@
 | satzung-der-studierendenschaft § 24 Abs. 3 (`p16-5`) | Beschlüsse der Urabstimmung sind für das StuPa und den AStA bindend, w | wahlordnung § 37 Abs. 6 |
 | satzung-der-studierendenschaft § 25 Abs. 2 (`p17-2`) | Sie wird einberufen: 1. auf Beschluss des StuPa, 2. auf Antrag von 5 P | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
 | satzung-der-studierendenschaft § 26 Abs. 4 (`p18-4`) | Die Referierenden eines Autonomen Referats wählen die Studierenden, di | wahlordnung § 30 Abs. 1<br>wahlordnung § 35 Abs. 2 |
-| satzung-der-studierendenschaft § 27 Abs. 3 (`p20-3`) | Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weitere | wahlordnung § 36 |
-| satzung-der-studierendenschaft § 27 Abs. 2 (`p20-5`) | Die FSVV ist das höchste beschlussfassende Organ der Fachschaft. Ihr g | fachschaftsrahmenordnung § 4 Abs. 3 |
-| satzung-der-studierendenschaft § 28 Abs. 1 (`p20a-1`) | Der Haushaltsplan der Studierendenschaft weist für jede Fachschaft ein | finanzordnung § 15 Abs. 1 |
-| satzung-der-studierendenschaft § 28 Abs. 2 (`p20a-2`) | Die Zuweisungen werden den Fachschaften nach § # Absatz 2 HG als Selbs | fachschaftsrahmenordnung § 10 Abs. 1 |
-| satzung-der-studierendenschaft § 28 Abs. 3 (`p20a-5`) | Im Rahmen ihrer Mittel kann die Fachschaft für die Studierendenschaft  | fachschaftsrahmenordnung § 9 Abs. 3 |
-| satzung-der-studierendenschaft § 29 (`p22`) | ### § # Finanzen und Beiträge Die Studierendenschaft hat ein eigenes V | beitragsordnung § 1 |
-| satzung-der-studierendenschaft § 30 Abs. 1 (`p22a-1`) | Der AStA stellt den Entwurf des Haushaltsplans und seiner Nachträge au | finanzordnung § 5 Abs. 1 |
-| satzung-der-studierendenschaft § 31 Abs. 3 (`p23-4`) | Abschnitt 2 der Geschäftsordnung des StuPa gilt für alle Gremien der S | geschaeftsordnung-stupa § 1 Abs. 2 |
+| satzung-der-studierendenschaft § 27 (`p18a`) | ### § # Hochschulgruppen und Initiativen 1) Hochschulgruppen sind Zusa | finanzordnung § 16 Abs. 1 |
+| satzung-der-studierendenschaft § 28 Abs. 3 (`p20-3`) | Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weitere | wahlordnung § 36 |
+| satzung-der-studierendenschaft § 28 Abs. 2 (`p20-5`) | Die FSVV ist das höchste beschlussfassende Organ der Fachschaft. Ihr g | fachschaftsrahmenordnung § 4 Abs. 3 |
+| satzung-der-studierendenschaft § 29 Abs. 1 (`p20a-1`) | Der Haushaltsplan der Studierendenschaft weist für jede Fachschaft ein | finanzordnung § 15 Abs. 1 |
+| satzung-der-studierendenschaft § 29 Abs. 2 (`p20a-2`) | Die Zuweisungen werden den Fachschaften nach § # Absatz 2 HG als Selbs | fachschaftsrahmenordnung § 10 Abs. 1 |
+| satzung-der-studierendenschaft § 29 Abs. 3 (`p20a-5`) | Im Rahmen ihrer Mittel kann die Fachschaft für die Studierendenschaft  | fachschaftsrahmenordnung § 9 Abs. 3 |
+| satzung-der-studierendenschaft § 30 (`p22`) | ### § # Finanzen und Beiträge Die Studierendenschaft hat ein eigenes V | beitragsordnung § 1 |
+| satzung-der-studierendenschaft § 31 Abs. 1 (`p22a-1`) | Der AStA stellt den Entwurf des Haushaltsplans und seiner Nachträge au | finanzordnung § 5 Abs. 1 |
+| satzung-der-studierendenschaft § 32 Abs. 3 (`p23-4`) | Abschnitt 2 der Geschäftsordnung des StuPa gilt für alle Gremien der S | geschaeftsordnung-stupa § 1 Abs. 2 |
 | semesterticketordnung § 2 Abs. 1 (`p2-1`) | **[Klären: mit dem Vertrag zum Deutschlandsemesterticket abgleichen]** | semesterticketordnung § 11 Abs. 3<br>semesterticketordnung § 3 Abs. 2<br>semesterticketordnung § 5 Abs. 1 |
 | semesterticketordnung § 6 Abs. 3 (`p6-3`) | Die Erstattung wird unverzüglich nach der Bewilligung überwiesen. Für  | semesterticketordnung § 9 Abs. 2 |
 | semesterticketordnung § 7 (`p7`) | ### § # Soziale Härte 1) Eine soziale Härte liegt vor, wenn die antrag | semesterticketordnung § 2 Abs. 1 |
@@ -110,7 +113,7 @@ Diese Verweise sind nur Text („§ 5 Abs. 2“). Sie werden nur als Hinweis gep
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 53 Absatz 4 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 56 Absatz 1 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
 | satzung-der-studierendenschaft § 26 Abs. 7 | § 7 | satzung/satzung-der-studierendenschaft/p18-autonome-referate.md:21 |
-| satzung-der-studierendenschaft § 28 Abs. 2 | § 7 | satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md:5 |
+| satzung-der-studierendenschaft § 29 Abs. 2 | § 7 | satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md:5 |
 | beitragsordnung (00-eingangsformel.md) | § 57 Absatz 1 | ordnungen/beitragsordnung/00-eingangsformel.md:1 |
 | fachschaftsrahmenordnung (00-eingangsformel.md) | § 56 Absatz 1 | ordnungen/fachschaftsrahmenordnung/00-eingangsformel.md:1 |
 | finanzordnung (00-eingangsformel.md) | § 57 | ordnungen/finanzordnung/00-eingangsformel.md:1 |

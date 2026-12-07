@@ -40,7 +40,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p4-4"></a>Der FSR lädt spätestens 14 Tage vorher fachschaftsöffentlich zur FSVV ein. Er muss einladen, wenn mindestens 10 Prozent der Mitglieder der Fachschaft oder die Hälfte der Mitglieder des FSR es in Textform unter Angabe der Tagesordnung verlangen.
 
-3) <a id="p4-6"></a>Beschlüsse der FSVV binden den FSR, wenn mindestens 20 Prozent der Mitglieder der Fachschaft an der Abstimmung teilgenommen haben. Sonst gelten sie als Empfehlung ([§ 27 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20-5) der Satzung).
+3) <a id="p4-6"></a>Beschlüsse der FSVV binden den FSR, wenn mindestens 20 Prozent der Mitglieder der Fachschaft an der Abstimmung teilgenommen haben. Sonst gelten sie als Empfehlung ([§ 28 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20-5) der Satzung).
 
 ### § 5 Fachschaftsrat (FSR)  <a id="p5"></a>
 
@@ -102,7 +102,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p7-3"></a>Der FSR beschließt für jedes Haushaltsjahr (1. September bis 31. August) einen Haushaltsplan der Fachschaft. Das Geld darf nur für Aufgaben der Fachschaft und sparsam ausgegeben werden.
 
-3) <a id="p7-6"></a>Verträge im Namen der Studierendenschaft schließt die Fachschaft nur im Rahmen ihres Geldes, schriftlich und mit der Unterschrift von 2 Mitgliedern des FSR ([§ 28 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p20a-5) der Satzung).
+3) <a id="p7-6"></a>Verträge im Namen der Studierendenschaft schließt die Fachschaft nur im Rahmen ihres Geldes, schriftlich und mit der Unterschrift von 2 Mitgliedern des FSR ([§ 29 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p20a-5) der Satzung).
 
 4) <a id="p7-4"></a>Was mit Geld geschieht, das am Ende des Haushaltsjahres übrig ist, regelt [§ 15](finanzordnung.md#p14) der Finanzordnung. Die Aufwandsentschädigung des FSR-Vorstands regelt [§ 12](finanzordnung.md#p12) der Finanzordnung; sie wird nicht aus dem Geld der Fachschaft gezahlt.
 
@@ -110,7 +110,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p08-das-finanzreferat-der-fachschaft.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p08-das-finanzreferat-der-fachschaft.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p8-1"></a>Die Leitung des Finanzreferats verwaltet das Geld der Fachschaft nach den Regeln der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW) vom 6. Oktober 2005 (GV. NRW. S. 824) in der jeweils geltenden Fassung ([§ 28 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20a-2) der Satzung). Sie führt ein Kassenbuch und bewahrt alle Belege auf. Es gilt: keine Buchung ohne Beleg.
+1) <a id="p8-1"></a>Die Leitung des Finanzreferats verwaltet das Geld der Fachschaft nach den Regeln der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW) vom 6. Oktober 2005 (GV. NRW. S. 824) in der jeweils geltenden Fassung ([§ 29 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20a-2) der Satzung). Sie führt ein Kassenbuch und bewahrt alle Belege auf. Es gilt: keine Buchung ohne Beleg.
 
 2) <a id="p8-3"></a>Jede Zahlungsanweisung (Kassenanordnung) unterschreiben 2 berechtigte Mitglieder des FSR (Vier-Augen-Prinzip).
 

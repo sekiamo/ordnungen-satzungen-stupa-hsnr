@@ -8,7 +8,7 @@ Aufgrund des § 57 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/beitragsordnung/p01-beitragserhebung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/beitragsordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p01-beitragserhebung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-<a id="p1-1"></a>Die Studierendenschaft der Hochschule Niederrhein erhebt von ihren Mitgliedern für jedes Semester einen Beitrag (Semesterbeitrag), um ihre Aufgaben nach der Satzung zu finanzieren ([§ 29](../satzung/satzung-der-studierendenschaft.md#p22) der Satzung).
+<a id="p1-1"></a>Die Studierendenschaft der Hochschule Niederrhein erhebt von ihren Mitgliedern für jedes Semester einen Beitrag (Semesterbeitrag), um ihre Aufgaben nach der Satzung zu finanzieren ([§ 30](../satzung/satzung-der-studierendenschaft.md#p22) der Satzung).
 
 ### § 2 Beitragspflicht  <a id="p2"></a>
 

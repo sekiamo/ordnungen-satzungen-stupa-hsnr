@@ -46,7 +46,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p05-verabschiedung-und-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p05-verabschiedung-und-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans, den der Allgemeine Studierendenausschuss (AStA) nach [§ 30 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p22a-1) der Satzung aufstellt, ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
+1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans, den der Allgemeine Studierendenausschuss (AStA) nach [§ 31 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p22a-1) der Satzung aufstellt, ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
 
 2) <a id="p5-3"></a>Dem Beschluss über den Haushaltsplan geht mindestens eine Lesung im StuPa voraus.
 
@@ -172,7 +172,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 28 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
+1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 29 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
 
 2) <a id="p14-3"></a>Die Berechnung dieser Summe wird den Fachschaften transparent vom Finanzreferat übermittelt.
 
@@ -180,19 +180,17 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 4) <a id="p14-8"></a>Für die Kassenführung und den Rechenschaftsbericht der Fachschaften gelten [§ 10](fachschaftsrahmenordnung.md#p8) und [§ 11](fachschaftsrahmenordnung.md#p9) der Fachschaftsrahmenordnung.
 
-### § 16 Studentische Hochschulgruppen und Initiativen <a id="p15"></a>
+### § 16 Förderung von Hochschulgruppen und Initiativen  <a id="p15"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p15-foerderung-studentischer-initiativen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p15-foerderung-studentischer-initiativen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p15-1"></a>Die Studierendenschaft fördert ehrenamtliches Engagement in studentischen Initiativen und Hochschulgruppen, die zur politischen, fachlichen, sozialen oder kulturellen Willensbildung beitragen.
+1) <a id="p15-3"></a>Hochschulgruppen und Initiativen, die nach [§ 27](../satzung/satzung-der-studierendenschaft.md#p18a) der Satzung anerkannt sind, können Projektmittel aus einem gesonderten Haushaltstitel beantragen und Räume der Studierendenschaft nutzen.
 
-2) <a id="p15-2"></a>Das StuPa kann Hochschulgruppen durch Beschluss anerkennen. Voraussetzung ist, dass ihre innere Ordnung demokratischen Grundsätzen entspricht und sie allen Studierenden offensteht.
+2) <a id="p15-7"></a>Gefördert werden nur Vorhaben, die den Aufgaben der Studierendenschaft nach § 53 Absatz 2 HG entsprechen. Dem Antrag ist ein Finanzierungsplan beizufügen. Über die Vergabe entscheidet das StuPa.
 
-3) <a id="p15-3"></a>Anerkannte Hochschulgruppen und vom StuPa anerkannte Initiativen können Projektmittel aus einem gesonderten Haushaltstitel beantragen und Räumlichkeiten der Studierendenschaft nutzen. Über die Vergabe entscheidet das StuPa nach Vorlage eines Finanzierungsplans. Für die Abrechnung gilt die Belegpflicht.
+3) <a id="p15-4"></a>Für die Abrechnung gilt die Belegpflicht. Anerkannte Hochschulgruppen legen dem StuPa jährlich mit ihrem Tätigkeitsbericht einen Nachweis über die Verwendung der erhaltenen Mittel vor; Initiativen legen ihn nach Abschluss des Vorhabens vor.
 
-4) <a id="p15-4"></a>Anerkannte Hochschulgruppen legen dem StuPa jährlich einen Rechenschaftsbericht über ihre Tätigkeit und die Verwendung erhaltener Mittel vor.
-
-5) <a id="p15-5"></a>Das StuPa kann die Anerkennung nach Anhörung widerrufen, wenn die Voraussetzungen nicht mehr vorliegen, kein Rechenschaftsbericht vorgelegt wurde oder Mittel zweckwidrig verwendet wurden.
+4) <a id="p15-5"></a>Zweckwidrig verwendete Mittel sind zurückzuzahlen.
 
 ## Abschnitt 7 Jahresabschluss und Rechnungsprüfung
 
