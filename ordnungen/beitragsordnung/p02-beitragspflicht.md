@@ -1,7 +1,7 @@
 ### § 2 Beitragspflicht  <a id="p2"></a>
 
-1) <a id="p2-1"></a>Der Beitragspflicht unterliegen alle Mitglieder der Studierendenschaft. Studierende, die von der Beitragspflicht ausgenommen sind, ergeben sich im Einzelnen aus den entsprechenden Bestimmungen der Einschreibungsordnung der Hochschule Niederrhein.
+1) <a id="p2-1"></a>Beitragspflichtig sind alle Mitglieder der Studierendenschaft. Wer von der Beitragspflicht befreit ist, ergibt sich aus der Einschreibungsordnung der Hochschule Niederrhein.
 
-2) <a id="p2-2"></a>Die Beitragspflicht, und damit verbunden die Beitragsfälligkeit, entsteht mit jeder Einschreibung und mit jeder Rückmeldung.
+2) <a id="p2-2"></a>Die Beitragspflicht entsteht mit jeder Einschreibung und jeder Rückmeldung. Der Semesterbeitrag ist zu diesem Zeitpunkt fällig.
 
-3) <a id="p2-3"></a>Die Beiträge werden von der Hochschule Niederrhein kostenfrei für die Studierendenschaft erhoben.
+3) <a id="p2-3"></a>Die Hochschule Niederrhein zieht die Beiträge für die Studierendenschaft kostenfrei ein.

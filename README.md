@@ -25,8 +25,8 @@ jeden Paragraphen als eigene Datei (rechte Spalte, siehe
 | Finanzordnung | [ordnungen/finanzordnung.md](ordnungen/finanzordnung.md) | [ordnungen/finanzordnung/](ordnungen/finanzordnung/aufbau.md) |
 | Geschäftsordnung des Studierendenparlaments (GO) | [ordnungen/geschaeftsordnung-stupa.md](ordnungen/geschaeftsordnung-stupa.md) | [ordnungen/geschaeftsordnung-stupa/](ordnungen/geschaeftsordnung-stupa/aufbau.md) |
 | Wahlordnung (Entwurf, an die neue Satzung angepasst) | [ordnungen/wahlordnung.md](ordnungen/wahlordnung.md) | [ordnungen/wahlordnung/](ordnungen/wahlordnung/aufbau.md) |
-| Beitragsordnung (geltende Fassung, Stand 19. November 2025) | [ordnungen/beitragsordnung.md](ordnungen/beitragsordnung.md) | [ordnungen/beitragsordnung/](ordnungen/beitragsordnung/aufbau.md) |
-| Semesterticket-Ordnung (geltende Fassung vom 6. Juli 2015) | [ordnungen/semesterticketordnung.md](ordnungen/semesterticketordnung.md) | [ordnungen/semesterticketordnung/](ordnungen/semesterticketordnung/aufbau.md) |
+| Beitragsordnung (Entwurf Neufassung) | [ordnungen/beitragsordnung.md](ordnungen/beitragsordnung.md) | [ordnungen/beitragsordnung/](ordnungen/beitragsordnung/aufbau.md) |
+| Semesterticket-Ordnung (Entwurf Neufassung) | [ordnungen/semesterticketordnung.md](ordnungen/semesterticketordnung.md) | [ordnungen/semesterticketordnung/](ordnungen/semesterticketordnung/aufbau.md) |
 | Leitfaden für Fachschaftsräte (Arbeitshilfe, keine Ordnung) | [ordnungen/leitfaden-fachschaftsraete.md](ordnungen/leitfaden-fachschaftsraete.md) | – |
 | Muster: Erklärung zur pflichtbewussten Verwaltung der Finanzen des Fachschaftsrats | [vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md](vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md) | – |
 
