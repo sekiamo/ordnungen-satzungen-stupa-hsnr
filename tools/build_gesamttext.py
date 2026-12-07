@@ -28,7 +28,9 @@ Skript nicht sicher zuordnen; es listet sie nach einer Umnummerierung auf.
 Verweise zwischen Paragraphen desselben Dokuments werden in den Einzeldateien
 als Dateilinks geschrieben, z.B. [§ 14](p14-redeliste.md), und beim Bauen in
 Anker-Links auf den Gesamttext umgewandelt ([§ 14](#p14)). Verweise in ein
-anderes Dokument: [§ 7 Finanzordnung](../ordnungen/finanzordnung.md#p7).
+anderes Dokument zeigen in den Einzeldateien auf dessen Gesamttext, z.B.
+[§ 7](../../ordnungen/finanzordnung.md#p7) der Finanzordnung; beim Bauen wird der
+Pfad für den Gesamttext angepasst. Die §-Nummer im Linktext wird mitgeführt.
 
 Neue Paragraphen: Der Link "Neuen Paragraphen danach einfügen" im Gesamttext
 öffnet den GitHub-Editor mit einer Vorlage, die in der ersten Zeile
@@ -273,7 +275,13 @@ def finish(doc, all_docs):
     # Rewrite: Dateilinks -> Sprungmarken
     def rewrite(m):
         target, frag = m.group(1), m.group(2)
-        if '/' in target or target not in listed:
+        if '://' in target:
+            return m.group(0)
+        if '/' in target:
+            # Verweis in ein anderes Dokument: Pfad vom Gesamttext aus neu berechnen
+            dest = os.path.normpath(os.path.join(doc_dir, target))
+            return f']({Path(os.path.relpath(dest, doc_dir.parent)).as_posix()}{frag or ""})'
+        if target not in listed:
             return m.group(0)
         if frag:
             return f']({frag})'

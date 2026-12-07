@@ -2,7 +2,7 @@
 
 1) <a id="p33-1"></a>Stimmberechtigt sind die Mitglieder des StuPa. Jedes Mitglied hat eine Stimme; sie ist nicht übertragbar. Abgestimmt wird offen durch Handzeichen, soweit nichts anderes bestimmt ist.
 
-2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen der Satzung.
+2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen in [§ 5 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p4a-2) der Satzung.
 
 3) <a id="p33-3"></a>Sind mehr als die Hälfte der abgegebenen Stimmen Enthaltungen oder ungültig, wird die Abstimmung unverzüglich wiederholt. Tritt dies erneut ein, zählen in einem unverzüglich durchzuführenden dritten Abstimmungsgang nur die Ja- und Nein-Stimmen.
 

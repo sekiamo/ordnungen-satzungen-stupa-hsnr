@@ -6,4 +6,4 @@
 
 3) <a id="p22a-6"></a>Der AStA führt den Haushaltsplan aus. Die Leitung des Finanzreferats bewirtschaftet die Einnahmen und Ausgaben.
 
-4) <a id="p22a-9"></a>Das Nähere regelt die Finanzordnung.
+4) <a id="p22a-9"></a>Das Nähere regelt die [Finanzordnung](../../ordnungen/finanzordnung.md).

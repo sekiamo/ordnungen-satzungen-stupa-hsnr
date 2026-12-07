@@ -53,11 +53,11 @@ LINK = re.compile(r'(?<!!)\[([^\]]*)\]\(([^)\s]+)\)')
 NUM = re.compile(r'§\s*(\d+[a-z]?)')
 PLAIN = re.compile(r'§\s*(\d+[a-z]?)(?:\s*(?:Abs\.|Absatz)\s*(\d+))?')
 EXTERNAL = re.compile(r'\s*(?:Nr\.\s*\d+[\s,]*)*([A-ZÄÖÜ]{2,})\b')
-DOC_HINT = re.compile(r'\b(Satzung|Finanzordnung|Fachschaftsrahmenordnung|FSRO|Geschäftsordnung|GO)\b')
+DOC_HINT = re.compile(r'\b(Satzung|Finanzordnung|Fachschaftsrahmenordnung|FSRO|Geschäftsordnung|GO|Wahlordnung|WO)\b')
 HINT_STEM = {'satzung': 'satzung', 'finanzordnung': 'finanzordnung',
              'fachschaftsrahmenordnung': 'fachschaftsrahmenordnung',
              'fsro': 'fachschaftsrahmenordnung', 'geschäftsordnung': 'geschaeftsordnung',
-             'go': 'geschaeftsordnung'}
+             'go': 'geschaeftsordnung', 'wahlordnung': 'wahlordnung', 'wo': 'wahlordnung'}
 
 
 def norm_text(text):

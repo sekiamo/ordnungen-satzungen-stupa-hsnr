@@ -12,4 +12,4 @@
 
 6) <a id="p20-7"></a>Der FSR wählt aus seiner Mitte den Vorsitz, die Stellvertretung und die Leitung des Finanzreferats der Fachschaft.
 
-7) <a id="p20-4"></a>Alles Weitere regelt eine vom StuPa zu beschließende Fachschaftsrahmenordnung.
+7) <a id="p20-4"></a>Alles Weitere regelt die vom StuPa zu beschließende [Fachschaftsrahmenordnung](../../ordnungen/fachschaftsrahmenordnung.md).

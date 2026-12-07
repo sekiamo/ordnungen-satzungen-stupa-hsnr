@@ -12,4 +12,4 @@
 
 2) <a id="p6e-2"></a>Der Rücktritt wird in Textform gegenüber der Leitung des Gremiums erklärt, im StuPa gegenüber dem Präsidium des StuPa. Er wird mit Zugang wirksam, wenn die Erklärung keinen späteren Zeitpunkt nennt.
 
-3) <a id="p6e-3"></a>Für das Nachrücken gilt die Wahlordnung. Rückt niemand nach, gilt [§ 9](p06b-kooptation.md) über die Kooptation.
+3) <a id="p6e-3"></a>Für das Nachrücken gilt [§ 28](../../ordnungen/wahlordnung.md#p28) der Wahlordnung. Rückt niemand nach, gilt [§ 9](p06b-kooptation.md) über die Kooptation.

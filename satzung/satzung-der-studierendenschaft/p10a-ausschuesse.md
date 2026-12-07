@@ -10,7 +10,7 @@
 
    4. ein Härtefallausschuss.
 
-2) <a id="p10a-1a"></a>Das Nähere zu weiteren Ausschüssen, zur Zahl ihrer Mitglieder sowie zum Verfahren regeln die Geschäftsordnung des StuPa und die jeweiligen thematischen Ordnungen.
+2) <a id="p10a-1a"></a>Das Nähere zu weiteren Ausschüssen, zur Zahl ihrer Mitglieder sowie zum Verfahren regeln die [Geschäftsordnung des StuPa](../../ordnungen/geschaeftsordnung-stupa.md) und die jeweiligen thematischen Ordnungen.
 
 3) <a id="p10a-2"></a>Die Mitglieder der Ausschüsse werden von den Fraktionen des StuPa benannt; ihre Amtszeit entspricht der Wahlperiode des StuPa.
 

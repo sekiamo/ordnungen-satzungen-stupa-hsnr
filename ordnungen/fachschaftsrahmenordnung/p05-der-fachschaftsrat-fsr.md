@@ -2,7 +2,7 @@
 
 1) <a id="p5-1"></a>Der FSR ist das geschäftsführende (ausführende) Organ der Fachschaft. Er vertritt die Fachschaft nach innen und außen und führt die Beschlüsse der FSVV aus.
 
-2) <a id="p5-2"></a>Der FSR besteht aus Mitgliedern gemäß der Satzung der Studierendenschaft.
+2) <a id="p5-2"></a>Die Zusammensetzung des FSR richtet sich nach [§ 29 Absatz 4](../../satzung/satzung-der-studierendenschaft.md#p20-3) der Satzung der Studierendenschaft.
 
 3) <a id="p5-3"></a>Die Wahl des FSR findet in der Regel zeitgleich mit der Wahl des Studierendenparlaments (StuPa) statt.
 
