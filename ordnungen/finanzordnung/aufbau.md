@@ -20,7 +20,7 @@
 
 - [§ 6 Das Finanzreferat](p06-das-finanzreferat.md)
 - [§ 7 Kassenanordnungen](p07-kassenanordnungen-vier-augen-prinzip.md)
-- [§ 8 Zustimmungsvorbehalte des Studierendenparlaments](p08-zustimmungsvorbehalte-des-studierendenparlaments.md)
+- [§ 8 Zustimmungsvorbehalte des StuPa](p08-zustimmungsvorbehalte-des-studierendenparlaments.md)
 - [§ 9 Rücklagen](p09-ruecklagen.md)
 
 ## Teil 4 Kassenwesen und Zahlungsverkehr
@@ -32,19 +32,20 @@
 
 - [§ 12 Aufwandsentschädigungen](p12-aufwandsentschaedigungen.md)
 - [§ 13 Reisekosten und Bewirtungen](p13-reisekosten-und-bewirtungen.md)
+- [§ 14 Wahlkampfkosten](p13a-wahlkampfkosten.md)
 
 ## Teil 6 Fachschaften und Initiativen
 
-- [§ 14 Mittel der Fachschaften](p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md)
-- [§ 15 Förderung studentischer Initiativen](p15-foerderung-studentischer-initiativen.md)
+- [§ 15 Mittel der Fachschaften](p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md)
+- [§ 16 Studentische Hochschulgruppen und Initiativen](p15-foerderung-studentischer-initiativen.md)
 
 ## Teil 7 Jahresabschluss und Rechnungsprüfung
 
-- [§ 16 Rechnungsergebnis](p16-rechnungsergebnis.md)
-- [§ 17 Kassenprüfung](p17-kassenpruefung.md)
-- [§ 18 Entlastung des AStA](p18-entlastung-des-asta.md)
+- [§ 17 Jahresabschluss](p16-rechnungsergebnis.md)
+- [§ 18 Kassenprüfung](p17-kassenpruefung.md)
+- [§ 19 Entlastung des AStA](p18-entlastung-des-asta.md)
 
 ## Teil 8 Schlussbestimmungen
 
-- [§ 19 Änderung](p19-aenderung-und-inkrafttreten.md)
-- [§ 20 Inkrafttreten](p20-inkrafttreten.md)
+- [§ 20 Änderung](p19-aenderung-und-inkrafttreten.md)
+- [§ 21 Inkrafttreten](p20-inkrafttreten.md)

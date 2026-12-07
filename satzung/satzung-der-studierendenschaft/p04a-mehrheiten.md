@@ -13,3 +13,5 @@
    4. Zweidrittelmehrheit der Mitglieder: die Ja-Stimmen von mindestens zwei Dritteln der satzungsgemäßen stimmberechtigten Mitglieder des Gremiums.
 
 3) <a id="p4a-3"></a>Die Zahl der satzungsgemäßen Mitglieder ist die Zahl der Sitze, die ein Gremium nach dieser Satzung oder einer Ordnung hat. Unbesetzte Sitze und ruhende Mandate zählen mit.
+
+4) <a id="p4a-4"></a>Soweit nichts anderes bestimmt ist, ist ein Gremium beschlussfähig, wenn ordnungsgemäß eingeladen wurde und mehr als die Hälfte seiner satzungsgemäßen stimmberechtigten Mitglieder anwesend ist.

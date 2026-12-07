@@ -4,4 +4,4 @@
 
 2) <a id="p7-2"></a>Kassenanordnungen bedürfen stets der Feststellung der sachlichen und der rechnerischen Richtigkeit.
 
-3) <a id="p7-3"></a>Die Feststellung der sachlichen Richtigkeit obliegt dem Finanzreferat. Die Feststellung der rechnerischen Richtigkeit muss durch ein anderes Mitglied des AStA oder eine angestellte Person erfolgen, die nicht die Kassenverwaltung innehat. Beide Personen unterzeichnen die Kassenanordnung.
+3) <a id="p7-3"></a>Die Feststellung der sachlichen Richtigkeit obliegt der Leitung des Finanzreferats. Die Feststellung der rechnerischen Richtigkeit muss durch ein anderes Mitglied des AStA oder eine angestellte Person erfolgen, die nicht die Kassenverwaltung innehat. Beide Personen unterzeichnen die Kassenanordnung.

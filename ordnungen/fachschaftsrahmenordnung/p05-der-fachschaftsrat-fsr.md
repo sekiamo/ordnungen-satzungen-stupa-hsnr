@@ -4,22 +4,18 @@
 
 2) <a id="p5-2"></a>Der FSR besteht aus Mitgliedern gemäß der Satzung der Studierendenschaft.
 
-3) <a id="p5-3"></a>Die Mitglieder des FSR werden in der Regel einmal jährlich zeitgleich mit dem Studierendenparlament (StuPa) in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt.
+3) <a id="p5-3"></a>Die Wahl des FSR findet in der Regel zeitgleich mit der Wahl des Studierendenparlaments (StuPa) statt.
 
 4) <a id="p5-3a"></a>Die konstituierende Sitzung findet spätestens 25 Tage nach Bekanntgabe der Wahlen statt.
 
-5) <a id="p5-4"></a>Auf seiner konstituierenden Sitzung wählt der FSR aus seiner Mitte:
+5) <a id="p5-4"></a>Der FSR wählt auf seiner konstituierenden Sitzung den Vorsitz, die Stellvertretung und die Leitung des Finanzreferats der Fachschaft. Vorsitz und Stellvertretung bilden den Vorstand des FSR; die Leitung des Finanzreferats gehört ihm nicht an.
 
-    1. den Vorsitz,
-
-    2. die stellvertretende Leitung und
-
-    3. das Finanzreferat der Fachschaft.
-
-6) <a id="p5-5"></a>Der FSR bestimmt eine Person, die als Delegierte an Sitzungen des Studierendenparlaments in Form eines beratenden Mitglieds teilnimmt.
+6) <a id="p5-5"></a>Der FSR bestimmt eine Person, die als Delegierte an Sitzungen des StuPa in Form eines beratenden Mitglieds teilnimmt.
 
 7) <a id="p5-6"></a>Die Sitzungen des FSR finden regelmäßig statt und sind öffentlich für alle Studierenden des Fachbereichs.
 
 8) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
 
 9) <a id="p5-8"></a>Der Vorsitz beruft eine Sitzung ein, wenn mindestens 2 Mitglieder es in Textform verlangen.
+
+10) <a id="p5-9"></a>Hat eine Fachschaft keinen FSR, nimmt der AStA ihre Rechte bis zur Wahl eines FSR wahr. Er verwendet die Mittel der Fachschaft nur für deren Aufgaben. Der Wahlausschuss setzt innerhalb des laufenden Semesters eine Nachwahl an, wenn die FSVV oder 5 Prozent der Mitglieder der Fachschaft es verlangen.

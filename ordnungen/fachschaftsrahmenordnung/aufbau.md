@@ -24,7 +24,7 @@
 
 - [§ 7 Selbstbewirtschaftungsmittel und Haushaltsführung](p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md)
 - [§ 8 Das Finanzreferat der Fachschaft](p08-das-finanzreferat-der-fachschaft.md)
-- [§ 9 Kassenprüfung und Jahresabschluss](p09-kassenpruefung-und-jahresabschluss.md)
+- [§ 9 Kassenprüfung und Rechenschaftsbericht](p09-kassenpruefung-und-jahresabschluss.md)
 
 ## Teil 5 Schlussbestimmungen
 
