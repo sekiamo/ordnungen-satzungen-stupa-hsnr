@@ -22,7 +22,7 @@ Aufgrund des § 57 des Gesetzes über die Hochschulen des Landes Nordrhein-Westf
 
 2) <a id="p2-2"></a>Die Gelder der Studierendenschaft sind öffentliche Mittel. Sie dürfen ausschließlich zur Erfüllung der gesetzlichen und satzungsgemäßen Aufgaben der Studierendenschaft verwendet werden.
 
-3) <a id="p2-3"></a>Verletzt ein Mitglied eines Organs der Studierendenschaft oder einer Fachschaft vorsätzlich oder grob fahrlässig die ihm nach dieser Ordnung obliegenden Pflichten, so ersetzt es der Studierendenschaft den daraus entstandenen Schaden (Haftung).
+3) <a id="p2-3"></a>Für die Haftung von Mitgliedern eines Organs der Studierendenschaft oder einer Fachschaft gegenüber der Studierendenschaft gilt § 57 Absatz 5 HG.
 
 ## Abschnitt 2 Der Haushaltsplan
 
@@ -152,9 +152,9 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p13-reisekosten-und-bewirtungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p13-reisekosten-und-bewirtungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p13-1"></a>Notwendige Auslagen für Dienstreisen zur Erfüllung von Aufgaben der Studierendenschaft können nach vorheriger Genehmigung erstattet werden.
+1) <a id="p13-1"></a>Notwendige Auslagen für Dienstreisen zur Erfüllung von Aufgaben der Studierendenschaft können nach vorheriger Genehmigung durch die Leitung des Finanzreferats erstattet werden. Bei Ausgaben aus den Mitteln einer Fachschaft genehmigt der Fachschaftsrat.
 
-2) <a id="p13-2"></a>Bewirtungskosten sind nur erstattungsfähig, wenn sie im unmittelbaren Zusammenhang mit der Erfüllung gesetzlicher Aufgaben der Studierendenschaft stehen und vorher genehmigt wurden. Es ist eine Liste der bewirteten Personen beizufügen.
+2) <a id="p13-2"></a>Bewirtungskosten sind nur erstattungsfähig, wenn sie im unmittelbaren Zusammenhang mit der Erfüllung gesetzlicher Aufgaben der Studierendenschaft stehen und nach Absatz 1 vorher genehmigt wurden. Es ist eine Liste der bewirteten Personen beizufügen.
 
 ### § 14 Wahlkampfkosten  <a id="p13a"></a>
 
@@ -172,7 +172,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 29 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
+1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 29 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro im Haushaltsjahr. Der verbleibende Restbetrag wird je zur Hälfte für das Winter- und das Sommersemester im Verhältnis der Zahl der Mitglieder der Fachschaften im jeweiligen Semester aufgeteilt. Abgerechnet wird, sobald die Hochschule Niederrhein die Studierendenzahlen des Semesters mitgeteilt hat.
 
 2) <a id="p14-3"></a>Die Berechnung dieser Summe wird den Fachschaften transparent vom Finanzreferat übermittelt.
 

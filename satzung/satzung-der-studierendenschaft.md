@@ -14,7 +14,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p01-rechtsstellung-und-mitgliedschaft.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p01-rechtsstellung-und-mitgliedschaft.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p1-1"></a>Alle an der Hochschule Niederrhein eingeschriebenen Studierenden bilden die Studierendenschaft.
+1) <a id="p1-1"></a>Alle an der Hochschule Niederrhein eingeschriebenen Studierenden bilden die Studierendenschaft. Eingeschriebene Weiterbildungsstudierende werden nach § 62 Absatz 4 Satz 6 HG auf ihren Antrag in Textform beim Allgemeinen Studierendenausschuss (AStA) Mitglied der Studierendenschaft; sie haben dann die Rechte und Pflichten aller Mitglieder.
 
 2) <a id="p1-2"></a>Die Studierendenschaft ist eine rechtsfähige Gliedkörperschaft der Hochschule Niederrhein mit dem Recht auf Selbstverwaltung. Sie verwaltet ihre Angelegenheiten im Rahmen der gesetzlichen Vorschriften und dieser Satzung selbstständig.
 
@@ -63,7 +63,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 1) <a id="p3-1"></a>Jedes Mitglied der Studierendenschaft hat nach Maßgabe dieser Satzung das aktive und passive Wahlrecht zum Studierendenparlament (StuPa) und zum Fachschaftsrat der eigenen Fachschaft.
 
-2) <a id="p3-2"></a>Jedes Mitglied hat das Recht, Anfragen mündlich oder in Textform an die Gremien und Organe der Studierendenschaft zu richten. Diese sind nach bestem Wissen und Gewissen, innerhalb von 14 Kalendertagen zu beantworten, soweit keine vertraulichen, personenbezogenen und Personalangelegenheiten betroffen sind.
+2) <a id="p3-2"></a>Jedes Mitglied hat das Recht, Anfragen mündlich oder in Textform an die Gremien und Organe der Studierendenschaft zu richten. Diese sind nach bestem Wissen und Gewissen, innerhalb von 14 Kalendertagen zu beantworten, soweit keine vertraulichen oder personenbezogenen Angelegenheiten und keine Personalangelegenheiten betroffen sind.
 
 3) <a id="p3-3"></a>Jedes Mitglied der Studierendenschaft hat die Pflicht zur Beitragszahlung nach Maßgabe der Beitragsordnung.
 
@@ -75,7 +75,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
    1. das StuPa und
 
-   2. der Allgemeine Studierendenausschuss (AStA).
+   2. der AStA.
 
 ### § 5 Mehrheiten  <a id="p4a"></a>
 
@@ -157,7 +157,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 3) <a id="p6b-3"></a>Kooptiert werden kann nur, wer für das Gremium wählbar ist. Die Wahl erfolgt durch einfache Mehrheit.
 
-4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der nächsten Sitzung nach der das Mitglied ausgeschieden ist keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
+4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der Sitzung, die auf das Ausscheiden des Mitglieds folgt, keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
 
 5) <a id="p6b-6"></a>Die Amtszeit des kooptierten Mitglieds bestimmt sich so, als wäre es nachgerückt.
 
@@ -321,7 +321,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p10c-rechte-der-minderheit-im-stupa.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p10c-rechte-der-minderheit-im-stupa.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p10c-1"></a>Auf Antrag von mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa kann verlangt werden, dass Mitglieder des AStA zu einer Sitzung des StuPa erscheinen und zu einem benannten Thema Auskunft geben. Das Verlangen ist dem Präsidium des StuPa spätestens 3 Tage vor der Sitzung in Textform mitzuteilen.
+1) <a id="p10c-1"></a>Auf Antrag von mindestens einem Fünftel der stimmberechtigten Mitglieder des StuPa kann verlangt werden, dass Mitglieder des AStA zu einer Sitzung des StuPa erscheinen und zu einem benannten Thema Auskunft geben. Das Verlangen ist dem Präsidium des StuPa spätestens 3 Tage vor der Sitzung in Textform mitzuteilen.
 
 2) <a id="p10c-2"></a>Verlangt mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa einen Untersuchungsausschuss, muss das StuPa ihn einsetzen. Das Verlangen bezeichnet den Gegenstand der Untersuchung. Für die Besetzung gilt [§ 16 Ausschüsse](#p10a) entsprechend über die Benennung durch die Fraktionen.
 
@@ -345,7 +345,9 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 6) <a id="p11-7"></a>Der AStA ist beschlussfähig, wenn ordnungsgemäß eingeladen wurde.
 
-7) <a id="p11-8"></a>Das Nähere, insbesondere zur Sitzungsleitung, regelt die vom StuPa zu beschließende Geschäftsordnung des AStA.
+7) <a id="p11-9"></a>Der AStA benennt für die Studierendenschaft eine Person als Datenschutzbeauftragte nach Artikel 37 der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung) und teilt dies dem StuPa mit. Die Aufgabe kann durch Vereinbarung mit der Hochschule Niederrhein deren datenschutzbeauftragter Person übertragen werden.
+
+8) <a id="p11-8"></a>Das Nähere, insbesondere zur Sitzungsleitung, regelt die vom StuPa zu beschließende Geschäftsordnung des AStA.
 
 ### § 20 Zusammensetzung des AStA  <a id="p12"></a>
 
@@ -372,6 +374,8 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 1) <a id="p14-1"></a>Das StuPa beschließt, welche Referate dem AStA angehören sollen und welche Aufgabenbereiche diese erfüllen sollen.
 
 2) <a id="p14-2"></a>Referierende werden vom AStA-Vorstand vorgeschlagen und vom StuPa bestätigt. Das StuPa kann Referierende mit einfacher Mehrheit abwählen. Den Antrag können der AStA-Vorstand und jedes stimmberechtigte Mitglied des StuPa stellen.
+
+3) <a id="p14-3"></a>Für die Referierenden der Autonomen Referate gilt [§ 26](#p18).
 
 ### § 23 Finanzreferat  <a id="p15"></a>
 
@@ -441,7 +445,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
    3. Enthinderungsreferat.
 
-4) <a id="p18-4"></a>Die Referierenden eines Autonomen Referats wählen die Studierenden, die das Referat vertritt, in einer Versammlung oder durch Urnenwahl. Die Zugehörigkeit beruht auf Selbstzuordnung; Nachweise und Angaben zur Person werden nicht verlangt. Die gewählte Person gilt als vom StuPa bestätigt, wenn das StuPa nicht innerhalb von 2 Wochen nach Mitteilung des Wahlergebnisses widerspricht. Das StuPa darf nur widersprechen, wenn die Wahl gegen diese Satzung oder die Wahlordnung verstoßen hat oder die gewählte Person nicht wählbar ist. Das Nähere, insbesondere zu Einladung, Kandidatur, Einspruch und Abwahl, regelt die [Wahlordnung](../ordnungen/wahlordnung.md).
+4) <a id="p18-4"></a>Die Referierenden eines Autonomen Referats wählen die Studierenden, die das Referat vertritt, in einer Versammlung oder durch Urnenwahl. Die Zugehörigkeit zu diesem Personenkreis beruht auf eigener Erklärung; Nachweise werden nicht verlangt. Die gewählte Person gilt als vom StuPa bestätigt, wenn das StuPa nicht bis zum Ende seiner nächsten ordentlichen Sitzung widerspricht, die frühestens 7 Tage nach Zugang des Wahlprotokolls beim Präsidium stattfindet; das Präsidium setzt die Wahl auf die Tagesordnung dieser Sitzung. Das StuPa darf nur widersprechen, wenn die Wahl gegen diese Satzung oder die Wahlordnung verstoßen hat oder die gewählte Person nicht wählbar ist. Das Nähere, insbesondere zu Einladung, Kandidatur, Einspruch, Abwahl und zum Schutz der Angaben zur Zugehörigkeit, regelt die [Wahlordnung](../ordnungen/wahlordnung.md).
 
 5) <a id="p18-4a"></a>Kommt keine Wahl zustande, bleibt das Referat unbesetzt. In jedem Semester wird erneut zur Wahl eingeladen.
 

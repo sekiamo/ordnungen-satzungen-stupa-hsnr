@@ -84,7 +84,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p08-mindestinhalt-des-protokolls.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p08-mindestinhalt-des-protokolls.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-<a id="p8-1"></a>Das Protokoll jeder Sitzung eines Gremiums enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Für das StuPa gilt [§ 42](#p40).
+<a id="p8-1"></a>Das Protokoll jeder Sitzung eines Gremiums enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Für das StuPa gilt [§ 43](#p40).
 
 ### § 9 Mitwirkungsverbot bei persönlicher Betroffenheit  <a id="p8a"></a>
 
@@ -230,11 +230,9 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
    1. mit dem Ausscheiden aus dem Ausschuss,
 
-   2. durch Rücktritt, der dem Präsidium in Textform zu erklären ist,
+   2. durch Rücktritt, der dem Präsidium in Textform zu erklären ist, oder
 
-   3. durch Abwahl oder
-
-   4. durch Exmatrikulation.
+   3. durch Abwahl.
 
 3) <a id="p20-3"></a>Der Vorsitz oder die Stellvertretung lädt mit einer Frist von 5 Tagen per E-Mail zu den Sitzungen des Ausschusses ein, soweit nichts anderes bestimmt ist.
 
@@ -250,7 +248,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 2) <a id="p21-2"></a>Ausschusssitzungen sind auch in der vorlesungsfreien Zeit sowie an Sonn- und Feiertagen zulässig.
 
-3) <a id="p21-3"></a>Die Sitzungen der Ausschüsse sind öffentlich, außer bei der Beratung von Personalangelegenheiten, soweit nichts anderes bestimmt ist. Die Öffentlichkeit kann mit Zweidrittelmehrheit ausgeschlossen werden.
+3) <a id="p21-3"></a>Die Sitzungen der Ausschüsse sind nicht öffentlich, soweit nichts anderes bestimmt ist. Eingeladen werden die Mitglieder und die stellvertretenden Mitglieder des Ausschusses. Der Vorsitz kann Gäste einladen und zulassen; über Personalangelegenheiten und personenbezogene Daten Dritter wird ohne Gäste beraten.
 
 ### § 24 Bericht des Untersuchungsausschusses  <a id="p22"></a>
 
@@ -258,21 +256,33 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 <a id="p22-1"></a>Der Untersuchungsausschuss nach [§ 18 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p10c-2) der Satzung berichtet dem StuPa in Textform.
 
+### § 25 Rechtsausschuss  <a id="p22a"></a>
+
+<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p22a-rechtsausschuss.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p22a-rechtsausschuss.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
+
+1) <a id="p22a-1"></a>Das Präsidium leitet dem Rechtsausschuss Anträge auf Erlass oder Änderung der Satzung oder einer Ordnung zu. Der Rechtsausschuss prüft sie auf ihre Vereinbarkeit mit höherrangigem Recht und auf ihre Form und gibt vor der abschließenden Beratung im StuPa eine Stellungnahme ab. Liegt sie 14 Tage nach Zuleitung nicht vor, kann das StuPa ohne sie beschließen.
+
+2) <a id="p22a-2"></a>Auf Antrag des Präsidiums, des AStA-Vorstands, einer Fraktion oder eines Fünftels der stimmberechtigten Mitglieder des StuPa gibt der Rechtsausschuss eine Stellungnahme zu Fragen der Auslegung oder der Rechtmäßigkeit ab.
+
+3) <a id="p22a-3"></a>Bei Streit zwischen Organen oder Gremien der Studierendenschaft über ihre Rechte und Pflichten vermittelt der Rechtsausschuss auf Antrag eines beteiligten Organs oder Gremiums. Er hört die Beteiligten an und kann einen Einigungsvorschlag machen.
+
+4) <a id="p22a-4"></a>Stellungnahmen und Einigungsvorschläge des Rechtsausschusses sind nicht bindend. Er berichtet dem StuPa über sie.
+
 ## Abschnitt 7 Einberufung und Tagesordnung
 
-### § 25 Einladung  <a id="p23"></a>
+### § 26 Einladung  <a id="p23"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p23-einladung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p23-einladung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 1) <a id="p23-0"></a>Das StuPa tritt in der Vorlesungszeit mindestens einmal im Monat zu einer ordentlichen Sitzung zusammen.
 
-2) <a id="p23-1"></a>Das Präsidium beruft das StuPa unter Einhaltung der Ladungsfrist nach [§ 17 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p10b-1) der Satzung per E-Mail ein. Die Einladung enthält Ort und Zeit der Sitzung, die vorläufige Tagesordnung und die bis dahin vorliegenden Anträge. Anträge, die danach fristgerecht nach [§ 33 Absatz 2](#p31-2) eingehen, versendet das Präsidium unverzüglich nach Ablauf der Antragsfrist auf demselben Weg (Nachversand).
+2) <a id="p23-1"></a>Das Präsidium beruft das StuPa unter Einhaltung der Ladungsfrist nach [§ 17 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p10b-1) der Satzung per E-Mail ein. Die Einladung enthält Ort und Zeit der Sitzung, die vorläufige Tagesordnung und die bis dahin vorliegenden Anträge. Anträge, die danach fristgerecht nach [§ 34 Absatz 2](#p31-2) eingehen, versendet das Präsidium unverzüglich nach Ablauf der Antragsfrist auf demselben Weg (Nachversand).
 
 3) <a id="p23-2"></a>Die Einladung und die zugehörigen Unterlagen werden per E-Mail an alle Mitglieder des StuPa einschließlich der beratenden Mitglieder und an den AStA versandt. Personen, deren Anwesenheit erforderlich ist, insbesondere der Vorsitz eines Ausschusses, werden ebenfalls per E-Mail eingeladen.
 
 4) <a id="p23-4"></a>Das Präsidium soll die Einladung in weiteren geeigneten Medien veröffentlichen.
 
-### § 26 Tagesordnung  <a id="p24"></a>
+### § 27 Tagesordnung  <a id="p24"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p24-tagesordnung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p24-tagesordnung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -291,7 +301,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
    6. Sonstiges.
 
-### § 27 Beginn der Sitzung  <a id="p25"></a>
+### § 28 Beginn der Sitzung  <a id="p25"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p25-beginn-der-sitzung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p25-beginn-der-sitzung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -299,7 +309,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 2) <a id="p25-2"></a>Werden keine Einwände erhoben, gilt die Sitzung als ordnungsgemäß einberufen. Werden Einwände erhoben, entscheidet das Präsidium über die Ordnungsmäßigkeit der Einladung.
 
-### § 28 Feststellung der Beschlussfähigkeit  <a id="p26"></a>
+### § 29 Feststellung der Beschlussfähigkeit  <a id="p26"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p26-feststellung-der-beschlussfaehigkeit.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p26-feststellung-der-beschlussfaehigkeit.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -309,7 +319,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p26-3"></a>Stellt das Präsidium fest, dass das StuPa nicht beschlussfähig ist, schließt es die Sitzung oder unterbricht sie für höchstens 2 Stunden. Für die Einberufung einer weiteren Sitzung gilt [§ 17 Absatz 4](../satzung/satzung-der-studierendenschaft.md#p10b-4) der Satzung.
 
-### § 29 Genehmigung der Tagesordnung  <a id="p27"></a>
+### § 30 Genehmigung der Tagesordnung  <a id="p27"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p27-genehmigung-der-tagesordnung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p27-genehmigung-der-tagesordnung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -325,23 +335,23 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 ## Abschnitt 8 Sitzungsverlauf und Anträge
 
-### § 30 Gang der Sitzung  <a id="p28"></a>
+### § 31 Gang der Sitzung  <a id="p28"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p28-gang-der-sitzung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p28-gang-der-sitzung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p28-1"></a>Die Redeleitung ruft die Tagesordnungspunkte auf, bittet um Wortmeldungen, leitet die Debatte, schließt sie, wenn keine Wortmeldungen mehr vorliegen, führt die Abstimmungen durch und schließt den Tagesordnungspunkt.
 
-### § 31 Wiederaufnahme der Beratung  <a id="p29"></a>
+### § 32 Wiederaufnahme der Beratung  <a id="p29"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p29-wiederaufnahme-der-beratung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p29-wiederaufnahme-der-beratung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p29-1"></a>Die Beratung eines abgeschlossenen Gegenstands kann wieder eröffnet werden, wenn neue Gesichtspunkte vorliegen. Der Wunsch, neue Gesichtspunkte vorzutragen, ist nach Abschluss des laufenden Tagesordnungspunkts zu hören. Das Präsidium entscheidet mit Begründung über die Wiederaufnahme. Gegen eine Ablehnung ist der Einspruch nach [§ 16](#p14) zulässig.
 
-### § 32 Rederecht und Redeliste  <a id="p30"></a>
+### § 33 Rederecht und Redeliste  <a id="p30"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p30-rederecht-und-redeliste.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p30-rederecht-und-redeliste.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p30-1"></a>Rederecht hat jedes Mitglied der Studierendenschaft. Das Präsidium kann durch einstimmigen Beschluss oder das StuPa nach [§ 41 Absatz 1](#p39-1) Nummer 9 das Rederecht auf die Mitglieder des StuPa, seiner Ausschüsse und des AStA beschränken. Anderen Personen kann das Präsidium auf Antrag Rederecht einräumen.
+1) <a id="p30-1"></a>Rederecht hat jedes Mitglied der Studierendenschaft. Das Präsidium kann durch einstimmigen Beschluss oder das StuPa nach [§ 42 Absatz 1](#p39-1) Nummer 9 das Rederecht auf die Mitglieder des StuPa, seiner Ausschüsse und des AStA beschränken. Anderen Personen kann das Präsidium auf Antrag Rederecht einräumen.
 
 2) <a id="p30-2"></a>Die Redeleitung erteilt das Wort in der Reihenfolge der Wortmeldungen. Personen, die zu dem Tagesordnungspunkt noch nicht gesprochen haben, werden vorgezogen.
 
@@ -361,9 +371,9 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 4) <a id="p30-4"></a>Die Unterbrechung nach Absatz 3 erfolgt erst nach dem Ende des laufenden Redebeitrags und wird dem StuPa vorher angekündigt.
 
-5) <a id="p30-5"></a>Ein Redebeitrag soll nicht länger als 2 Minuten dauern. Das Präsidium kann einstimmig für einen Tagesordnungspunkt oder für die ganze Sitzung die Redezeit auf 1 Minute verkürzen; [§ 41 Absatz 1](#p39-1) Nummer 10 bleibt unberührt. Die Verkürzung gilt nicht für antragstellende, berichterstattende und kandidierende Personen.
+5) <a id="p30-5"></a>Ein Redebeitrag soll nicht länger als 2 Minuten dauern. Das Präsidium kann einstimmig für einen Tagesordnungspunkt oder für die ganze Sitzung die Redezeit auf 1 Minute verkürzen; [§ 42 Absatz 1](#p39-1) Nummer 10 bleibt unberührt. Die Verkürzung gilt nicht für antragstellende, berichterstattende und kandidierende Personen.
 
-### § 33 Einbringung von Anträgen  <a id="p31"></a>
+### § 34 Einbringung von Anträgen  <a id="p31"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p31-einbringung-von-antraegen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p31-einbringung-von-antraegen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -373,15 +383,15 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p31-3"></a>Ein Antrag nennt die antragstellende Person, einen aussagekräftigen Titel, einen Beschlussvorschlag und eine Begründung. Der Beschlussvorschlag beginnt mit den Worten „Das Studierendenparlament möge beschließen:“. Beschlussvorschlag und Begründung sind deutlich voneinander zu trennen. Anträgen mit finanziellen Auswirkungen ist eine Aufstellung der voraussichtlichen Ausgaben und Einnahmen und der vorgesehenen Finanzierung beizufügen.
 
-4) <a id="p31-4"></a>Anträge, die nach Ablauf der Frist nach Absatz 2 eingehen, sind Dringlichkeitsanträge. Sie bedürfen der Textform. Die Begründung der Dringlichkeit ist von der inhaltlichen Begründung zu trennen. Über die Zulassung entscheidet das StuPa nach [§ 29 Absatz 2](#p27-2).
+4) <a id="p31-4"></a>Anträge, die nach Ablauf der Frist nach Absatz 2 eingehen, sind Dringlichkeitsanträge. Sie bedürfen der Textform. Die Begründung der Dringlichkeit ist von der inhaltlichen Begründung zu trennen. Über die Zulassung entscheidet das StuPa nach [§ 30 Absatz 2](#p27-2).
 
 5) <a id="p31-5"></a>Anträge, die sich aus der Beratung eines Berichts ergeben, sind nur zulässig, wenn sie unmittelbar mit dem Bericht zusammenhängen. Sie können bis zum Schluss der Aussprache mündlich gestellt werden. Für die Abstimmung ist eine Fassung in Textform vorzulegen.
 
-### § 34 Anträge auf Abwahl  <a id="p32"></a>
+### § 35 Anträge auf Abwahl  <a id="p32"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p32-antraege-auf-abwahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p32-antraege-auf-abwahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p32-1"></a>Für Anträge auf Abwahl gilt [§ 33 Absatz 2](#p31-2). Als Dringlichkeitsantrag oder aus der Beratung eines Berichts heraus können sie nicht gestellt werden.
+1) <a id="p32-1"></a>Für Anträge auf Abwahl gilt [§ 34 Absatz 2](#p31-2). Als Dringlichkeitsantrag oder aus der Beratung eines Berichts heraus können sie nicht gestellt werden.
 
 2) <a id="p32-2"></a>Soll eine Person nur durch die gleichzeitige Wahl einer Nachfolge abgewählt werden können (konstruktives Misstrauensvotum, [§ 15 Absatz 4](../satzung/satzung-der-studierendenschaft.md#p10-4), [§ 21 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p13-1) und [§ 23](../satzung/satzung-der-studierendenschaft.md#p15) der Satzung), muss die Person, die als Nachfolge gewählt werden soll, dem Präsidium spätestens 48 Stunden vor der Sitzung in Textform benannt sein.
 
@@ -389,7 +399,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 ## Abschnitt 9 Abstimmungen und Wahlen
 
-### § 35 Stimmrecht und Abstimmungen  <a id="p33"></a>
+### § 36 Stimmrecht und Abstimmungen  <a id="p33"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p33-stimmrecht-und-abstimmungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p33-stimmrecht-und-abstimmungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -425,7 +435,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
    5. die Überweisung an einen Ausschuss.
 
-### § 36 Abstimmungsverfahren  <a id="p34"></a>
+### § 37 Abstimmungsverfahren  <a id="p34"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p34-abstimmungsverfahren.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p34-abstimmungsverfahren.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -443,7 +453,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 7) <a id="p34-7"></a>Im Übrigen wird über den weitergehenden Antrag zuerst abgestimmt. Im Zweifel entscheidet das Präsidium über die Reihenfolge.
 
-### § 37 Wahlen  <a id="p35"></a>
+### § 38 Wahlen  <a id="p35"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p35-wahlen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p35-wahlen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -455,7 +465,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 ## Abschnitt 10 Behandlung von Anträgen und Geschäftsordnungsanträge
 
-### § 38 Behandlung von Anträgen  <a id="p36"></a>
+### § 39 Behandlung von Anträgen  <a id="p36"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p36-behandlung-von-antraegen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p36-behandlung-von-antraegen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -465,7 +475,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p36-3"></a>Für die Beratung des Haushaltsplans und weiterer Finanzvorlagen können unter Beachtung der Grundsätze dieser Geschäftsordnung abweichende Verfahren festgelegt werden.
 
-### § 39 Persönliche Erklärungen  <a id="p37"></a>
+### § 40 Persönliche Erklärungen  <a id="p37"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p37-persoenliche-erklaerungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p37-persoenliche-erklaerungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -477,7 +487,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 4) <a id="p37-4"></a>Persönliche Erklärungen dürfen nicht Gegenstand nachfolgender Wortbeiträge sein.
 
-### § 40 Grundsätze für Anträge zur Geschäftsordnung  <a id="p38"></a>
+### § 41 Grundsätze für Anträge zur Geschäftsordnung  <a id="p38"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p38-grundsaetze-fuer-antraege-zur-geschaeftsordnung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p38-grundsaetze-fuer-antraege-zur-geschaeftsordnung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -489,9 +499,9 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 4) <a id="p38-4"></a>Wird ein Antrag zur Geschäftsordnung missbräuchlich gestellt, kann das Präsidium ihn durch einstimmigen Beschluss zurückweisen.
 
-5) <a id="p38-5"></a>Liegen mehrere Anträge zur Geschäftsordnung vor, wird über sie in der Reihenfolge der Nummern in [§ 41 Absatz 1](#p39-1) abgestimmt.
+5) <a id="p38-5"></a>Liegen mehrere Anträge zur Geschäftsordnung vor, wird über sie in der Reihenfolge der Nummern in [§ 42 Absatz 1](#p39-1) abgestimmt.
 
-### § 41 Anträge zur Geschäftsordnung  <a id="p39"></a>
+### § 42 Anträge zur Geschäftsordnung  <a id="p39"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p39-antraege-zur-geschaeftsordnung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p39-antraege-zur-geschaeftsordnung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -513,7 +523,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
    8. der Antrag auf Schluss der Redeliste,
 
-   9. der Antrag auf Beschränkung des Rederechts nach [§ 32 Absatz 1](#p30-1) und
+   9. der Antrag auf Beschränkung des Rederechts nach [§ 33 Absatz 1](#p30-1) und
 
    10. der Antrag auf Begrenzung der Redezeit auf 1 Minute oder deren Aufhebung.
 
@@ -533,11 +543,11 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 9) <a id="p39-9"></a>Wird ein Antrag nach Absatz 1 Nummer 8 angenommen, ist die Redeliste geschlossen. Bis zur Abstimmung können sich weitere Personen auf die Redeliste setzen lassen.
 
-10) <a id="p39-10"></a>Für Anträge nach Absatz 1 Nummer 10 gilt [§ 32 Absatz 5](#p30-5) Satz 3 entsprechend.
+10) <a id="p39-10"></a>Für Anträge nach Absatz 1 Nummer 10 gilt [§ 33 Absatz 5](#p30-5) Satz 3 entsprechend.
 
 ## Abschnitt 11 Protokoll
 
-### § 42 Inhalt des Protokolls  <a id="p40"></a>
+### § 43 Inhalt des Protokolls  <a id="p40"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p40-inhalt-des-protokolls.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p40-inhalt-des-protokolls.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -567,7 +577,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 2) <a id="p40-2"></a>Das Protokoll soll darüber hinaus nach Möglichkeit den wesentlichen Verlauf der Debatten wiedergeben.
 
-### § 43 Ausfertigung und Genehmigung des Protokolls  <a id="p41"></a>
+### § 44 Ausfertigung und Genehmigung des Protokolls  <a id="p41"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p41-ausfertigung-und-genehmigung-des-protokolls.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p41-ausfertigung-und-genehmigung-des-protokolls.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -581,19 +591,19 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 ## Abschnitt 12 Schlussbestimmungen
 
-### § 44 Auslegung der Geschäftsordnung  <a id="p42"></a>
+### § 45 Auslegung der Geschäftsordnung  <a id="p42"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p42-auslegung-der-geschaeftsordnung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p42-auslegung-der-geschaeftsordnung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p42-1"></a>Über die Auslegung dieser Geschäftsordnung im Einzelfall entscheidet das Präsidium mit einfacher Mehrheit.
 
-### § 45 Abweichung im Einzelfall  <a id="p43"></a>
+### § 46 Abweichung im Einzelfall  <a id="p43"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p43-abweichung-im-einzelfall.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p43-abweichung-im-einzelfall.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 <a id="p43-1"></a>Das StuPa kann im Einzelfall mit Zweidrittelmehrheit, mindestens aber mit der Mehrheit seiner Mitglieder, beschließen, von dieser Geschäftsordnung abzuweichen. Abweichungen von der Satzung sind ausgeschlossen.
 
-### § 46 Inkrafttreten, Außerkrafttreten  <a id="p46"></a>
+### § 47 Inkrafttreten, Außerkrafttreten  <a id="p46"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p46-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p46-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 

@@ -38,9 +38,11 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 1) <a id="p4-1"></a>In der FSVV können alle Studierenden der Fachschaft mitreden und abstimmen. Sie ist das höchste beschlussfassende Organ der Fachschaft.
 
-2) <a id="p4-4"></a>Der FSR lädt spätestens 14 Tage vorher fachschaftsöffentlich zur FSVV ein. Er muss einladen, wenn mindestens 10 Prozent der Mitglieder der Fachschaft oder die Hälfte der Mitglieder des FSR es in Textform unter Angabe der Tagesordnung verlangen.
+2) <a id="p4-4"></a>Der FSR lädt spätestens 14 Tage vorher fachschaftsöffentlich mit Ort, Zeit und Tagesordnung zur FSVV ein. Er muss einladen, wenn mindestens 10 Prozent der Mitglieder der Fachschaft oder die Hälfte der Mitglieder des FSR es in Textform unter Angabe der Tagesordnung verlangen.
 
-3) <a id="p4-6"></a>Beschlüsse der FSVV binden den FSR, wenn mindestens 20 Prozent der Mitglieder der Fachschaft an der Abstimmung teilgenommen haben. Sonst gelten sie als Empfehlung ([§ 28 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20-5) der Satzung).
+3) <a id="p4-7"></a>Der Vorsitz des FSR leitet die FSVV, wenn sie keine andere Leitung wählt. Die FSVV beschließt mit einfacher Mehrheit ([§ 5](../satzung/satzung-der-studierendenschaft.md#p4a) der Satzung). Über ihre Beschlüsse wird ein Protokoll angefertigt und in der Fachschaft veröffentlicht.
+
+4) <a id="p4-6"></a>Beschlüsse der FSVV binden den FSR, wenn mindestens 20 Prozent der Mitglieder der Fachschaft an der Abstimmung teilgenommen haben. Sonst gelten sie als Empfehlung ([§ 28 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20-5) der Satzung).
 
 ### § 5 Fachschaftsrat (FSR)  <a id="p5"></a>
 
@@ -62,7 +64,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p5a-2"></a>In dieser Sitzung wählt der FSR aus seiner Mitte den Vorsitz, die Stellvertretung und die Leitung des Finanzreferats, jeweils einzeln und geheim. Vorsitz und Stellvertretung bilden den Vorstand des FSR.
 
-3) <a id="p5a-3"></a>Im 1. Wahlgang ist gewählt, wer die Stimmen von mehr als der Hälfte aller Mitglieder des FSR erhält. Im 2. Wahlgang reicht die Mehrheit der abgegebenen Stimmen der Anwesenden; kandidieren mehrere Personen, ist gewählt, wer die meisten Stimmen erhält.
+3) <a id="p5a-3"></a>Im 1. Wahlgang ist gewählt, wer die Stimmen von mehr als der Hälfte aller Mitglieder des FSR erhält. Im 2. Wahlgang genügt die einfache Mehrheit; kandidieren mehrere Personen, ist gewählt, wer die meisten Stimmen erhält.
 
 4) <a id="p5a-4"></a>Scheidet jemand aus einem dieser Ämter aus, wählt der FSR in seiner nächsten Sitzung eine Nachfolge. Für die Übergabe des Amtes gilt [§ 7](geschaeftsordnung-stupa.md#p7) der Geschäftsordnung des StuPa.
 
@@ -98,7 +100,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p7-2"></a>Jede Fachschaft erhält jedes Jahr Geld aus dem Haushalt der Studierendenschaft: einen für alle gleichen Sockelbetrag und einen Anteil nach der Zahl ihrer Studierenden. Wie gerechnet wird, steht in [§ 15](finanzordnung.md#p14) der Finanzordnung; das Finanzreferat des AStA teilt jeder Fachschaft das Ergebnis mit.
+1) <a id="p7-2"></a>Jede Fachschaft erhält Geld aus dem Haushalt der Studierendenschaft: jedes Jahr einen für alle gleichen Sockelbetrag und jedes Semester einen Anteil nach der Zahl ihrer Studierenden. Wie gerechnet wird, steht in [§ 15](finanzordnung.md#p14) der Finanzordnung; das Finanzreferat des AStA teilt jeder Fachschaft das Ergebnis mit.
 
 2) <a id="p7-3"></a>Der FSR beschließt für jedes Haushaltsjahr (1. September bis 31. August) einen Haushaltsplan der Fachschaft. Das Geld darf nur für Aufgaben der Fachschaft und sparsam ausgegeben werden.
 
