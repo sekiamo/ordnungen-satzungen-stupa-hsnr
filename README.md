@@ -23,13 +23,14 @@ jeden Paragraphen als eigene Datei (rechte Spalte, siehe
 | Satzung der Studierendenschaft | [satzung/satzung-der-studierendenschaft.md](satzung/satzung-der-studierendenschaft.md) | [satzung/satzung-der-studierendenschaft/](satzung/satzung-der-studierendenschaft/aufbau.md) |
 | Fachschaftsrahmenordnung (FSRO) | [ordnungen/fachschaftsrahmenordnung.md](ordnungen/fachschaftsrahmenordnung.md) | [ordnungen/fachschaftsrahmenordnung/](ordnungen/fachschaftsrahmenordnung/aufbau.md) |
 | Finanzordnung | [ordnungen/finanzordnung.md](ordnungen/finanzordnung.md) | [ordnungen/finanzordnung/](ordnungen/finanzordnung/aufbau.md) |
+| Geschäftsordnung des Studierendenparlaments (GO) | [ordnungen/geschaeftsordnung-stupa.md](ordnungen/geschaeftsordnung-stupa.md) | [ordnungen/geschaeftsordnung-stupa/](ordnungen/geschaeftsordnung-stupa/aufbau.md) |
 | Muster: Erklärung zur pflichtbewussten Verwaltung der Finanzen des Fachschaftsrats | [vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md](vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md) | – |
 
 ## Struktur
 
 ```
 satzung/          Die Satzung der Studierendenschaft (Grundordnung)
-ordnungen/        Ergänzende Ordnungen (Fachschaftsrahmenordnung, Finanzordnung)
+ordnungen/        Ergänzende Ordnungen (Fachschaftsrahmenordnung, Finanzordnung, Geschäftsordnung StuPa)
 vorlagen/         Muster- und Beispieldokumente
 tools/            Skripte (Gesamttext bauen, Verweise prüfen) und tools/bots/
 .github/          Automatisierung (baut den Gesamttext nach jeder Änderung)
