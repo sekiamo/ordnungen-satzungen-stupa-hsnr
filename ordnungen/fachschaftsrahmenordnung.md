@@ -78,6 +78,8 @@
 
 8) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
 
+9) <a id="p5-8"></a>Eine Sitzung ist einzuberufen wenn mindestens zwei Mitglieder dies schriftlich vom Vorsitz fordern.
+
 ## Teil 3 Fachschaftsübergreifende Zusammenarbeit
 
 ### § 6 Die Fachschaftsrätekonferenz (FSRK) <a id="p6"></a>
