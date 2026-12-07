@@ -6,7 +6,9 @@
 
 3) <a id="p5-3"></a>Die Mitglieder des FSR werden in der Regel einmal jährlich zeitgleich mit dem Studierendenparlament (StuPa) in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt.
 
-4) <a id="p5-4"></a>Auf seiner konstituierenden Sitzung wählt der FSR aus seiner Mitte:
+4) <a id="p5-3a"></a>Die konstituierende Sitzung findet spätestens 25 Tage nach Bekanntgabe der Wahlen statt.
+
+5) <a id="p5-4"></a>Auf seiner konstituierenden Sitzung wählt der FSR aus seiner Mitte:
 
     1. den Vorsitz,
 
@@ -14,8 +16,8 @@
 
     3. das Finanzreferat der Fachschaft.
 
-5) <a id="p5-5"></a>Der FSR bestimmt eine Person, die als Delegierte an Sitzungen des Studierendenparlaments in Form eines beratenden Mitglieds teilnimmt.
+6) <a id="p5-5"></a>Der FSR bestimmt eine Person, die als Delegierte an Sitzungen des Studierendenparlaments in Form eines beratenden Mitglieds teilnimmt.
 
-6) <a id="p5-6"></a>Die Sitzungen des FSR sind öffentlich für alle Studierenden des Fachbereichs.
+7) <a id="p5-6"></a>Die Sitzungen des FSR sind öffentlich für alle Studierenden des Fachbereichs.
 
-7) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
+8) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
