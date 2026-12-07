@@ -1,4 +1,4 @@
-### § 16 Fraktionswechsel  <a id="p16"></a>
+### § 18 Fraktionswechsel  <a id="p16"></a>
 
 1) <a id="p16-1"></a>Ein ordentliches Mitglied des StuPa scheidet durch eigene Erklärung oder durch Beschluss der Fraktion aus einer Fraktion aus. Die Mitteilung ist dem Präsidium in Textform zuzuleiten.
 

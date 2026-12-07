@@ -1,6 +1,6 @@
 ### § 23 Auszählung der Stimmen und Wahlniederschrift  <a id="p23"></a>
 
-1) <a id="p23-1"></a>Unmittelbar im Anschluss an die Urnenwahl erfolgt durch den Wahlausschuss und unter seiner Kontrolle die Auszählung der Stimmen. Die Auszählung ist öffentlich. Bild– oder Tonaufnahmen sind nicht gestattet. Die Wahlleitung kann Personen, die die Stimmauszählung stören oder behindern von der Stimmauszählung ausschließen.
+1) <a id="p23-1"></a>Unmittelbar im Anschluss an die Urnenwahl erfolgt durch den Wahlausschuss und unter seiner Kontrolle die Auszählung der Stimmen. Die Auszählung ist öffentlich. Bild- oder Tonaufnahmen sind nicht gestattet. Die Wahlleitung kann Personen, die die Stimmauszählung stören oder behindern von der Stimmauszählung ausschließen.
 
 2) <a id="p23-2"></a>Wird die Wahl als Elektronische Wahl durchgeführt, wird die elektronische Wahlurne nach Schließung des Wahlportals durch das elektronische Wahlsystem ausgezählt. Das elektronisch bereitgestellte Ergebnis wird in einer Sitzung des Wahlausschusses eröffnet. Findet zugleich eine Briefwahl statt, zählt der Wahlausschuss die Briefwahlstimmen aus. Der Wahlausschuss stellt das Wahlergebnis aus den elektronisch und gegebenenfalls durch Briefwahl abgegebenen Stimmen fest.
 

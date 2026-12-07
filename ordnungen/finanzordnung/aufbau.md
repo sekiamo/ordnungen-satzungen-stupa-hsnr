@@ -47,5 +47,4 @@
 
 ## Teil 8 Schlussbestimmungen
 
-- [§ 20 Änderung](p19-aenderung-und-inkrafttreten.md)
-- [§ 21 Inkrafttreten](p20-inkrafttreten.md)
+- [§ 20 Inkrafttreten](p20-inkrafttreten.md)

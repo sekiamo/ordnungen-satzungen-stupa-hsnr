@@ -1,6 +1,6 @@
-### § 20 Vorsitz der Ausschüsse  <a id="p20"></a>
+### § 22 Vorsitz der Ausschüsse  <a id="p20"></a>
 
-1) <a id="p20-1"></a>Jeder Ausschuss wählt aus seiner Mitte einen Vorsitz und eine Stellvertretung. Bis zur Wahl des Vorsitzes nimmt das Präsidium dessen Aufgaben wahr.
+1) <a id="p20-1"></a>Jeder Ausschuss wählt aus seiner Mitte einen Vorsitz und eine Stellvertretung, soweit nichts anderes bestimmt ist. Bis zur Wahl des Vorsitzes nimmt das Präsidium dessen Aufgaben wahr.
 
 2) <a id="p20-2"></a>Die Amtszeit des Vorsitzes und der Stellvertretung endet
 

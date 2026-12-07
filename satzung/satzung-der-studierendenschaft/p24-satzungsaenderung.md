@@ -1,3 +1,3 @@
-### § 34 Satzungsänderung  <a id="p24"></a>
+### § 32 Satzungsänderung  <a id="p24"></a>
 
 <a id="p24-1"></a>Änderungen dieser Satzung bedürfen eines Beschlusses mit einer Mehrheit der Mitglieder des StuPa.

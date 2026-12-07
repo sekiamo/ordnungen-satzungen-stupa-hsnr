@@ -1,4 +1,4 @@
-### § 21 Rechtsstellung, Aufgaben und Beschlussfassung des AStA  <a id="p11"></a>
+### § 19 Rechtsstellung, Aufgaben und Beschlussfassung des AStA  <a id="p11"></a>
 
 1) <a id="p11-1"></a>Der AStA vertritt die Studierendenschaft. Er führt die Beschlüsse des StuPa aus und erledigt die Geschäfte der laufenden Verwaltung. Erklärungen, durch die die Studierendenschaft verpflichtet werden soll, bedürfen nach § 55 Absatz 2 HG der Schriftform und der Unterschrift von 2 Mitgliedern des AStA. Das gilt nicht für einfache Geschäfte der laufenden Verwaltung und für Geschäfte, für die eine Person schriftlich bevollmächtigt ist.
 
@@ -12,6 +12,4 @@
 
 6) <a id="p11-7"></a>Der AStA ist beschlussfähig, wenn ordnungsgemäß eingeladen wurde.
 
-7) <a id="p11-3"></a>Der AStA fasst seine Beschlüsse mit der einfachen Mehrheit der anwesenden AStA-Mitglieder. Bei Stimmengleichheit gilt ein Antrag als abgelehnt.
-
-8) <a id="p11-8"></a>Über jede Sitzung wird ein Protokoll geführt. Es enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Das Nähere, insbesondere zur Sitzungsleitung, regelt die vom StuPa zu beschließende Geschäftsordnung des AStA.
+7) <a id="p11-8"></a>Das Nähere, insbesondere zur Sitzungsleitung, regelt die vom StuPa zu beschließende Geschäftsordnung des AStA.

@@ -1,6 +1,6 @@
-### § 19 Einsetzung und Besetzung der Ausschüsse  <a id="p19"></a>
+### § 21 Einsetzung und Besetzung der Ausschüsse  <a id="p19"></a>
 
-1) <a id="p19-1"></a>Zur Vorbereitung seiner Beratungen und zur Erfüllung satzungsgemäßer Aufgaben setzt das StuPa die Ausschüsse nach [§ 18](../../satzung/satzung-der-studierendenschaft.md#p10a) der Satzung ein.
+1) <a id="p19-1"></a>Zur Vorbereitung seiner Beratungen und zur Erfüllung satzungsgemäßer Aufgaben setzt das StuPa die Ausschüsse nach [§ 16](../../satzung/satzung-der-studierendenschaft.md#p10a) der Satzung ein.
 
 2) <a id="p19-2"></a>Ein Ausschuss hat 5 Mitglieder, soweit die Satzung oder eine Ordnung nichts anderes bestimmt oder das StuPa mit der Mehrheit seiner Mitglieder keine andere Zahl festlegt. Mitglieder und stellvertretende Mitglieder müssen der Studierendenschaft angehören.
 

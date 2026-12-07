@@ -1,4 +1,4 @@
-### § 11 Wahl des Präsidiums  <a id="p11"></a>
+### § 13 Wahl des Präsidiums  <a id="p11"></a>
 
 1) <a id="p11-1"></a>Die erste Amtshandlung des StuPa ist die Wahl des Präsidiums. Zuvor können keine anderen Wahlen durchgeführt und keine Beschlüsse gefasst werden.
 

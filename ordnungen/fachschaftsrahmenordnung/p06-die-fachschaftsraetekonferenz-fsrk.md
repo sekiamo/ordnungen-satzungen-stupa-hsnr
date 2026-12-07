@@ -1,4 +1,4 @@
-### § 6 Die Fachschaftsrätekonferenz (FSRK) <a id="p6"></a>
+### § 8 Die Fachschaftsrätekonferenz (FSRK) <a id="p6"></a>
 
 1) <a id="p6-1"></a>Zur Förderung der Kommunikation, des Informationsaustausches und der Koordination fachbereichsübergreifender Projekte wird eine Fachschaftsrätekonferenz (FSRK) gebildet.
 

@@ -1,4 +1,4 @@
-### § 36 Behandlung von Anträgen  <a id="p36"></a>
+### § 38 Behandlung von Anträgen  <a id="p36"></a>
 
 1) <a id="p36-1"></a>Zu Beginn der Beratung stellt die antragstellende Person den Antrag vor und begründet ihn. In der Aussprache kann jede antragsberechtigte Person Änderungsanträge stellen. Sind alle Änderungsanträge abgestimmt und liegen keine Wortmeldungen mehr vor, verliest die Redeleitung die abstimmungsreife Fassung. Vor der Abstimmung erhält die antragstellende Person Gelegenheit zu einem Schlusswort.
 

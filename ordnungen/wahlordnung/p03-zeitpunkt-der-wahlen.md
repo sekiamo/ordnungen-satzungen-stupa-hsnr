@@ -8,4 +8,4 @@
 
 4) <a id="p3-4"></a>Das Studierendenparlament kann beschließen, die Wahlen nach Absatz 2 als Elektronische Wahl organisatorisch gemeinsam mit den Wahlen der Hochschule zu den allgemeinen Hochschulgremien durchzuführen. Über die Einzelheiten kann eine vertragliche Regelung mit der Hochschule erfolgen.
 
-5) <a id="p3-5"></a>Die Wahlen sind an mindestens vier aufeinander folgenden Vorlesungstagen durchzuführen. Die genauen Zeiträume der Stimmabgabe legt der Wahlausschuss fest.
+5) <a id="p3-5"></a>Die Wahlen sind an mindestens 4 aufeinander folgenden Vorlesungstagen durchzuführen. Die genauen Zeiträume der Stimmabgabe legt der Wahlausschuss fest.

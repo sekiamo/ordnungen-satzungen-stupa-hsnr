@@ -1,4 +1,4 @@
-### § 9 Kassenprüfung und Rechenschaftsbericht <a id="p9"></a>
+### § 11 Kassenprüfung und Rechenschaftsbericht <a id="p9"></a>
 
 1) <a id="p9-1"></a>Am Ende des Haushaltsjahres erstellt die Fachschaft einen Rechenschaftsbericht und legt ihn dem Haushaltsausschuss des StuPa vor.
 

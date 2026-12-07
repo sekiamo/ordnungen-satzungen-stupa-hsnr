@@ -39,22 +39,25 @@
 - [§ 23 Auszählung der Stimmen und Wahlniederschrift](p23-auszaehlung-der-stimmen-und-wahlniederschrift.md)
 - [§ 24 Benachrichtigung der gewählten Kandidatinnen und Kandidaten](p24-benachrichtigung-der-gewaehlten-kandidatinnen-und-kandid.md)
 - [§ 25 Aufbewahrung der Unterlagen](p25-aufbewahrung-der-unterlagen.md)
-- [§ 26 Zusammentritt des Studierendenparlaments](p26-zusammentritt-des-studierendenparlaments.md)
-- [§ 27 Wahlprüfung](p27-wahlpruefung.md)
-- [§ 28 Nachrücken](p28-nachruecken-von-kandidaten.md)
+- [§ 26 Wahlprüfung](p27-wahlpruefung.md)
+- [§ 27 Nachrücken](p28-nachruecken-von-kandidaten.md)
 
 ## IV Wahl des Präsidiums des Studierendenparlaments
 
-- [§ 29 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
+- [§ 28 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
 
 ## V Wahl des AStA-Vorstands und der Leitung des Finanzreferats
 
-- [§ 30 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
+- [§ 29 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
 
 ## VI Wahlen zu den Fachschaftsräten
 
-- [§ 31 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 30 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
-## VII Schlussbestimmung
+## VII Urabstimmung
+
+- [§ 31 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+
+## VIII Schlussbestimmung
 
 - [§ 32 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
