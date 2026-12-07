@@ -1,4 +1,4 @@
-### § 27 Organe der Fachschaften  <a id="p20"></a>
+### § 28 Organe der Fachschaften  <a id="p20"></a>
 
 1) <a id="p20-2"></a>Organe der Fachschaft sind die Fachschaftsvollversammlung (FSVV) und der Fachschaftsrat (FSR).
 

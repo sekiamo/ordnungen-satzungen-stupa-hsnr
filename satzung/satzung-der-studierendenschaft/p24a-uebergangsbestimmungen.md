@@ -1,4 +1,4 @@
-### § 33 Übergangsbestimmungen  <a id="p24a"></a>
+### § 34 Übergangsbestimmungen  <a id="p24a"></a>
 
 1) <a id="p24a-1"></a>Die Organe und Gremien der Studierendenschaft und der Fachschaften, die bei Inkrafttreten dieser Satzung im Amt sind, bleiben bis zum Ende ihrer Amtszeit im Amt. Sie nehmen ihre Aufgaben nach dieser Satzung wahr.
 

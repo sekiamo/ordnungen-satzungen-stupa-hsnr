@@ -1,6 +1,6 @@
 ### § 15 Mittel der Fachschaften <a id="p14"></a>
 
-1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 28 Absatz 1](../../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
+1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 29 Absatz 1](../../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
 
 2) <a id="p14-3"></a>Die Berechnung dieser Summe wird den Fachschaften transparent vom Finanzreferat übermittelt.
 
