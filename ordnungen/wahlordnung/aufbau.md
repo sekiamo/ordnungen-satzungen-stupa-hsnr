@@ -53,19 +53,20 @@
 ## Abschnitt 6 Wahl der Referierenden der Autonomen Referate
 
 - [§ 30 Wahlberechtigung und Wählbarkeit](p32a-wahlberechtigung-und-waehlbarkeit.md)
-- [§ 31 Einberufung und Leitung der Versammlung](p32b-einberufung-und-leitung-der-versammlung.md)
+- [§ 31 Einberufung, Form und Leitung der Wahl](p32b-einberufung-und-leitung-der-versammlung.md)
 - [§ 32 Kandidatur](p32c-kandidatur.md)
-- [§ 33 Wahlhandlung und Wahlergebnis](p32d-wahlhandlung-und-wahlergebnis.md)
-- [§ 34 Einspruch, Bestätigung und Abwahl](p32e-einspruch-bestaetigung-und-abwahl.md)
+- [§ 33 Versammlungswahl](p32d-wahlhandlung-und-wahlergebnis.md)
+- [§ 34 Urnenwahl](p32d2-urnenwahl.md)
+- [§ 35 Einspruch, Bestätigung und Abwahl](p32e-einspruch-bestaetigung-und-abwahl.md)
 
 ## Abschnitt 7 Wahlen zu den Fachschaftsräten
 
-- [§ 35 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 36 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
 ## Abschnitt 8 Urabstimmung
 
-- [§ 36 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+- [§ 37 Durchführung der Urabstimmung](p33a-urabstimmung.md)
 
 ## Abschnitt 9 Schlussbestimmungen
 
-- [§ 37 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
+- [§ 38 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)

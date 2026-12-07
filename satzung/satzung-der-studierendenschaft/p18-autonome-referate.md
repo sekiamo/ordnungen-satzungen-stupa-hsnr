@@ -12,9 +12,9 @@
 
    3. Enthinderungsreferat.
 
-4) <a id="p18-4"></a>Die Referierenden eines Autonomen Referats wählt eine Versammlung der Studierenden, die das Referat vertritt. Die Zugehörigkeit beruht auf Selbstzuordnung; Nachweise und Angaben zur Person werden nicht verlangt. Die gewählte Person gilt als vom StuPa bestätigt, wenn das StuPa nicht innerhalb von 2 Wochen nach Mitteilung des Wahlergebnisses widerspricht. Das StuPa darf nur widersprechen, wenn die Wahl gegen diese Satzung oder die Wahlordnung verstoßen hat oder die gewählte Person nicht wählbar ist. Das Nähere, insbesondere zu Einladung, Kandidatur, Einspruch und Abwahl, regelt die [Wahlordnung](../../ordnungen/wahlordnung.md).
+4) <a id="p18-4"></a>Die Referierenden eines Autonomen Referats wählen die Studierenden, die das Referat vertritt, in einer Versammlung oder durch Urnenwahl. Die Zugehörigkeit beruht auf Selbstzuordnung; Nachweise und Angaben zur Person werden nicht verlangt. Die gewählte Person gilt als vom StuPa bestätigt, wenn das StuPa nicht innerhalb von 2 Wochen nach Mitteilung des Wahlergebnisses widerspricht. Das StuPa darf nur widersprechen, wenn die Wahl gegen diese Satzung oder die Wahlordnung verstoßen hat oder die gewählte Person nicht wählbar ist. Das Nähere, insbesondere zu Einladung, Kandidatur, Einspruch und Abwahl, regelt die [Wahlordnung](../../ordnungen/wahlordnung.md).
 
-5) <a id="p18-4a"></a>Kommt in der Versammlung keine Wahl zustande, bleibt das Referat unbesetzt. In jedem Semester wird erneut zu einer Versammlung eingeladen.
+5) <a id="p18-4a"></a>Kommt keine Wahl zustande, bleibt das Referat unbesetzt. In jedem Semester wird erneut zur Wahl eingeladen.
 
 6) <a id="p18-4b"></a>Die Autonomen Referate sind nur dem Personenkreis, den sie vertreten, und dem StuPa rechenschaftspflichtig.
 

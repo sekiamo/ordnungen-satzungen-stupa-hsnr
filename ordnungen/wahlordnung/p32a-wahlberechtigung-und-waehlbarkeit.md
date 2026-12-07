@@ -1,6 +1,6 @@
 ### § 30 Wahlberechtigung und Wählbarkeit  <a id="p32a"></a>
 
-1) <a id="p32a-1"></a>Die Referierenden eines Autonomen Referats werden in einer Versammlung nach [§ 26 Absatz 4](../../satzung/satzung-der-studierendenschaft.md#p18-4) der Satzung gewählt. Ihre Amtszeit richtet sich nach der des AStA ([§ 19 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p11-2) der Satzung).
+1) <a id="p32a-1"></a>Die Referierenden eines Autonomen Referats werden nach [§ 26 Absatz 4](../../satzung/satzung-der-studierendenschaft.md#p18-4) der Satzung in einer Versammlung (Versammlungswahl) oder durch Stimmabgabe an einer Wahlurne über mehrere Tage (Urnenwahl) gewählt. Ihre Amtszeit richtet sich nach der des AStA ([§ 19 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p11-2) der Satzung).
 
 2) <a id="p32a-2"></a>Wahlberechtigt und wählbar sind die Mitglieder der Studierendenschaft, die sich dem Personenkreis zuordnen, den das Referat vertritt. Die Zuordnung beruht auf Selbstzuordnung; Nachweise und Angaben zur Person über die Zuordnung werden nicht verlangt.
 

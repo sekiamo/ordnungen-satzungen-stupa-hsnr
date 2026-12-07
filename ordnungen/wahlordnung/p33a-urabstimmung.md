@@ -1,4 +1,4 @@
-### § 36 Durchführung der Urabstimmung  <a id="p33a"></a>
+### § 37 Durchführung der Urabstimmung  <a id="p33a"></a>
 
 1) <a id="p33a-1"></a>Die Urabstimmung nach [§ 24](../../satzung/satzung-der-studierendenschaft.md#p16) der Satzung findet frühestens 10 und spätestens 30 Tage nach Eingang des gültigen Antrags oder nach dem Beschluss des Studierendenparlaments an mindestens 7, nach Möglichkeit aufeinanderfolgenden Kalendertagen statt. Der Wahlausschuss kann die Abstimmung verlängern; sie muss in dem Semester enden, in dem sie begonnen hat.
 
