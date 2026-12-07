@@ -373,6 +373,7 @@ Der AStA besteht aus dem Vorstand und den Referierenden.
 4) <a id="p13-2"></a>Er besteht aus einer vorsitzenden Person und 2 Stellvertretungen. Das StuPa kann den stellvertretenden Personen feste Aufgabenbereiche zuordnen.
 
 5) <a id="p13-3"></a>Bei der Aufstellung von Kandidaturen soll auf geschlechterparitätische Ausgewogenheit sowie auf die Berücksichtigung Studierender aller Standorte (Campus) geachtet werden.
+6) Es nimmt immer mindestens ein Vertreter des AStA-Vorstand an jeder StuPa-Sitzung teil.
 
 ### § 23 Referierende  <a id="p14"></a>
 
