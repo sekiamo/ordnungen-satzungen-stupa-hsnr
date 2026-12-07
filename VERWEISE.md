@@ -23,7 +23,7 @@
 | fachschaftsrahmenordnung § 11 (`p9`) | ### § # Rechenschaftsbericht und Kassenprüfung 1) Nach Ende des Hausha | finanzordnung § 15 Abs. 4<br>leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
 | finanzordnung § 7 (`p7`) | ### § # Kassenanordnungen 1) Keine Buchung erfolgt ohne Beleg und gült | beitragsordnung § 10 Abs. 5<br>beitragsordnung § 9 Abs. 3 |
 | finanzordnung § 12 (`p12`) | ### § # Aufwandsentschädigungen 1) Mitgliedern der Studierendenschaft, | fachschaftsrahmenordnung § 9 Abs. 4 |
-| finanzordnung § 15 (`p14`) | ### § # Mittel der Fachschaften 1) Vom Haushaltsansatz für die Zuweisu | fachschaftsrahmenordnung § 9 Abs. 1<br>fachschaftsrahmenordnung § 9 Abs. 4 |
+| finanzordnung § 15 (`p14`) | ### § # Mittel der Fachschaften 1) Der Haushaltsansatz für die Zuweisu | fachschaftsrahmenordnung § 9 Abs. 1<br>fachschaftsrahmenordnung § 9 Abs. 4 |
 | finanzordnung § 16 (`p15`) | ### § # Förderung von Hochschulgruppen und Initiativen 1) Hochschulgru | satzung-der-studierendenschaft § 27 Abs. 6 |
 | geschaeftsordnung-stupa § 7 (`p7`) | ### § # Amtsübergabe 1) Wer ein Amt in einem Gremium der Studierendens | fachschaftsrahmenordnung § 6 Abs. 4 |
 | geschaeftsordnung-stupa § 10 (`p8b`) | ### § # Geheime Abstimmungen in elektronischer Kommunikation 1) Nehmen | wahlordnung § 31 Abs. 6 |

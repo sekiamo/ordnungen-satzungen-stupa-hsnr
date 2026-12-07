@@ -100,7 +100,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p7-2"></a>Jede Fachschaft erhält Geld aus dem Haushalt der Studierendenschaft: jedes Jahr einen für alle gleichen Sockelbetrag und jedes Semester einen Anteil nach der Zahl ihrer Studierenden. Wie gerechnet wird, steht in [§ 15](finanzordnung.md#p14) der Finanzordnung; das Finanzreferat des AStA teilt jeder Fachschaft das Ergebnis mit.
+1) <a id="p7-2"></a>Jede Fachschaft erhält Geld aus dem Haushalt der Studierendenschaft: jedes Semester einen für alle gleichen Sockelbetrag und einen Anteil nach der Zahl ihrer Studierenden. Wie gerechnet wird, steht in [§ 15](finanzordnung.md#p14) der Finanzordnung; das Finanzreferat des AStA teilt jeder Fachschaft das Ergebnis mit.
 
 2) <a id="p7-3"></a>Der FSR beschließt für jedes Haushaltsjahr (1. September bis 31. August) einen Haushaltsplan der Fachschaft. Das Geld darf nur für Aufgaben der Fachschaft und sparsam ausgegeben werden.
 
