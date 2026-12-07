@@ -1,4 +1,4 @@
-### § 14 Mittel der Fachschaften <a id="p14"></a>
+### § 15 Mittel der Fachschaften <a id="p14"></a>
 
 1) <a id="p14-1"></a>Der Haushaltsplan weist Zuweisungen für die Fachschaften aus. Diese berechnen sich aus einem fixen Sockelbetrag sowie einem variablen, an die Studierendenzahl des jeweiligen Fachbereichs gekoppelten Pro-Kopf-Betrag.
 
@@ -12,4 +12,4 @@
 
 6) <a id="p14-6"></a>Nach Abschluss des Haushaltsjahres reicht jede Fachschaft dem Haushaltsausschuss einen eigenen Rechenschaftsbericht zur Prüfung ein.
 
-7) <a id="p14-7"></a>Für Mittel, die am Ende des Haushaltsjahres nicht verbraucht sind, gelten die Vorschriften der Satzung über die Mittel der Fachschaften.
+7) <a id="p14-7"></a>Mittel, die am Ende des Haushaltsjahres nicht verbraucht sind, werden nach § 16 Absatz 2 HWVO NRW im folgenden Haushaltsjahr als Einnahme gebucht.

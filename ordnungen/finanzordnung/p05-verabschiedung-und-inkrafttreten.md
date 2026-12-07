@@ -10,4 +10,6 @@
 
 5) <a id="p5-5"></a>Der Haushaltsausschuss legt dem StuPa spätestens 3 Wochen nach Vorlage des Entwurfs eine Stellungnahme vor.
 
-6) <a id="p5-6"></a>Der beschlossene Haushaltsplan ist dem Präsidium der Hochschule Niederrhein innerhalb von 2 Wochen nach dem Beschluss vorzulegen. Er wird 2 Wochen nach der Vorlage hochschulöffentlich bekannt gemacht.
+6) <a id="p5-6"></a>Der AStA legt den festgestellten Haushaltsplan mit der Stellungnahme des Haushaltsausschusses und den Sondervoten innerhalb von 2 Wochen dem Präsidium der Hochschule vor. Er macht ihn unverzüglich, frühestens 2 Wochen nach der Vorlage, hochschulöffentlich bekannt. Der Haushaltsplan tritt am Tag nach der Bekanntmachung in Kraft, frühestens mit Beginn des Haushaltsjahres.
+
+7) <a id="p5-7"></a>Für Nachträge zum Haushaltsplan gelten die Absätze 1 bis 6 entsprechend.

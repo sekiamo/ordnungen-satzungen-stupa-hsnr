@@ -1,3 +1,7 @@
-### § 15 Förderung studentischer Initiativen <a id="p15"></a>
+### § 16 Studentische Hochschulgruppen und Initiativen <a id="p15"></a>
 
-Vom StuPa anerkannte studentische Initiativen und Hochschulgruppen können Projektmittel mit einem gesonderten Haushaltstitel beantragen. Die Vergabe erfolgt auf Antrag durch das StuPa nach Vorlage eines Finanzierungsplans. Für die Abrechnung gilt die Belegpflicht.
+1) <a id="p15-1"></a>Die Studierendenschaft fördert ehrenamtliches Engagement in studentischen Initiativen und Hochschulgruppen, die zur politischen, fachlichen, sozialen oder kulturellen Willensbildung beitragen.
+
+2) <a id="p15-2"></a>Das StuPa kann Hochschulgruppen durch Beschluss anerkennen. Voraussetzung ist, dass ihre innere Ordnung demokratischen Grundsätzen entspricht und sie allen Studierenden offensteht.
+
+3) <a id="p15-3"></a>Anerkannte Hochschulgruppen und vom StuPa anerkannte Initiativen können Projektmittel aus einem gesonderten Haushaltstitel beantragen und Räumlichkeiten der Studierendenschaft nutzen. Über die Vergabe entscheidet das StuPa nach Vorlage eines Finanzierungsplans. Für die Abrechnung gilt die Belegpflicht.

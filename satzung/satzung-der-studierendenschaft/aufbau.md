@@ -49,26 +49,25 @@
 ## Teil 5 Interessenvertretung und studentisches Engagement
 
 - [§ 27 Autonome Referate](p18-autonome-referate.md)
-- [§ 28 Studentische Hochschulgruppen und Initiativen](p19-studentische-hochschulgruppen-und-initiativen.md)
 
 ## Teil 6 Fachschaften
 
-- [§ 29 Gliederung und Organe der Fachschaften](p20-gliederung-und-organe.md)
-- [§ 30 Mittel der Fachschaften](p20a-mittel-der-fachschaften.md)
+- [§ 28 Gliederung und Organe der Fachschaften](p20-gliederung-und-organe.md)
+- [§ 29 Mittel der Fachschaften](p20a-mittel-der-fachschaften.md)
 
 ## Teil 7 Rechtsprechung und Schlichtung
 
-- [§ 31 Schlichtungsrat](p21-schlichtungsrat.md)
+- [§ 30 Schlichtungsrat](p21-schlichtungsrat.md)
 
 ## Teil 8 Haushalts- und Kassenwesen
 
-- [§ 32 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
-- [§ 33 Aufstellung und Ausführung des Haushaltsplans](p22a-haushaltsplan.md)
+- [§ 31 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
+- [§ 32 Aufstellung und Ausführung des Haushaltsplans](p22a-haushaltsplan.md)
 
 ## Teil 9 Schlussbestimmungen
 
-- [§ 34 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
-- [§ 35 Satzungsänderung](p24-satzungsaenderung.md)
-- [§ 36 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
-- [§ 37 Außerkrafttreten](p24c-ausserkrafttreten.md)
-- [§ 38 Inkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
+- [§ 33 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
+- [§ 34 Satzungsänderung](p24-satzungsaenderung.md)
+- [§ 35 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
+- [§ 36 Außerkrafttreten](p24c-ausserkrafttreten.md)
+- [§ 37 Inkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
