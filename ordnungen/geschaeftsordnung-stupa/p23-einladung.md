@@ -1,6 +1,6 @@
 ### § 23 Einladung  <a id="p23"></a>
 
-1) <a id="p23-1"></a>Das Präsidium beruft das StuPa unter Einhaltung der Ladungsfrist nach der Satzung per E-Mail ein. Die Einladung enthält Ort und Zeit der Sitzung, die vorläufige Tagesordnung und die vorliegenden Anträge.
+1) <a id="p23-1"></a>Das Präsidium beruft das StuPa unter Einhaltung der Ladungsfrist nach [§ 19 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p10b-1) der Satzung per E-Mail ein. Die Einladung enthält Ort und Zeit der Sitzung, die vorläufige Tagesordnung und die vorliegenden Anträge.
 
 2) <a id="p23-2"></a>Die Einladung und die zugehörigen Unterlagen werden per E-Mail an die ordentlichen Mitglieder des StuPa und an den AStA versandt. Personen, deren Anwesenheit erforderlich ist, insbesondere der Vorsitz eines Ausschusses, werden ebenfalls per E-Mail eingeladen.
 

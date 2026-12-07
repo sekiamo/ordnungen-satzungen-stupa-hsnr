@@ -18,4 +18,4 @@
 
 9) <a id="p12-10"></a>Verträge mit Personen, die bereits für die Studierendenschaft tätig sind und zusätzlich eine Vergütung erhalten sollen, bedürfen der Zustimmung des StuPa (§ 2 Absatz 3 HWVO NRW).
 
-10) <a id="p12-7"></a>Ruht ein Amt nach der Satzung der Studierendenschaft wegen eingeschränkter Teilhabe, wird für die Dauer des Ruhens keine Aufwandsentschädigung gezahlt. Die Person, die das Amt in dieser Zeit vertritt, kann stattdessen die Aufwandsentschädigung erhalten. Beginnt oder endet das Ruhen im Laufe eines Monats, wird die Aufwandsentschädigung anteilig berechnet.
+10) <a id="p12-7"></a>Ruht ein Amt nach [§ 8](../../satzung/satzung-der-studierendenschaft.md#p6a) der Satzung der Studierendenschaft wegen eingeschränkter Teilhabe, wird für die Dauer des Ruhens keine Aufwandsentschädigung gezahlt. Die Person, die das Amt in dieser Zeit vertritt, kann stattdessen die Aufwandsentschädigung erhalten. Beginnt oder endet das Ruhen im Laufe eines Monats, wird die Aufwandsentschädigung anteilig berechnet.

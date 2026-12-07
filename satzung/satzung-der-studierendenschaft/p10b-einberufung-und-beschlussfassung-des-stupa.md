@@ -1,6 +1,6 @@
 ### § 19 Einberufung und Beschlussfassung des StuPa  <a id="p10b"></a>
 
-1) <a id="p10b-0"></a>Zur konstituierenden Sitzung lädt die Wahlleitung nach der Wahlordnung das neu gewählte StuPa spätestens am 25. Tag nach der Feststellung des Wahlergebnisses ein. Sie leitet die Sitzung bis zur Wahl des Präsidiums. Absatz 2 Satz 2 und 3 gilt entsprechend.
+1) <a id="p10b-0"></a>Zur konstituierenden Sitzung lädt die Wahlleitung nach [§ 7](../../ordnungen/wahlordnung.md#p7) der Wahlordnung das neu gewählte StuPa spätestens am 25. Tag nach der Feststellung des Wahlergebnisses ein. Sie leitet die Sitzung bis zur Wahl des Präsidiums. Absatz 2 Satz 2 und 3 gilt entsprechend.
 
 2) <a id="p10b-1"></a>Im Übrigen beruft das Präsidium des StuPa das StuPa ein. Die Einladung wird spätestens 7 Tage vor der Sitzung in Textform an alle Mitglieder des StuPa versandt und hochschulöffentlich bekannt gemacht. Sie nennt Ort, Zeit und die vorläufige Tagesordnung.
 
@@ -18,7 +18,7 @@
 
 6) <a id="p10b-5"></a>Das StuPa stimmt offen ab, wenn diese Satzung oder die Geschäftsordnung nichts anderes bestimmt. Wahlen sind geheim.
 
-7) <a id="p10b-6"></a>Über jede Sitzung wird ein Protokoll geführt. Es enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Das Nähere regelt die Geschäftsordnung des StuPa.
+7) <a id="p10b-6"></a>Über jede Sitzung wird ein Protokoll geführt. Es enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Das Nähere regelt die [Geschäftsordnung des StuPa](../../ordnungen/geschaeftsordnung-stupa.md).
 
 8) <a id="p10b-7"></a>Zu folgenden Gegenständen sind Dringlichkeitsanträge ausgeschlossen:
 

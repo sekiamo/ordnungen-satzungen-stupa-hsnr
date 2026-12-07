@@ -6,4 +6,4 @@
 
 3) <a id="p20a-5"></a>Im Rahmen ihrer Mittel kann die Fachschaft für die Studierendenschaft am Rechtsverkehr teilnehmen. § 55 Absatz 2 HG gilt entsprechend; an die Stelle der Mitglieder des AStA treten die Mitglieder des FSR.
 
-4) <a id="p20a-9"></a>Das Nähere regeln die Fachschaftsrahmenordnung und die Finanzordnung.
+4) <a id="p20a-9"></a>Das Nähere regeln die [Fachschaftsrahmenordnung](../../ordnungen/fachschaftsrahmenordnung.md) und die [Finanzordnung](../../ordnungen/finanzordnung.md).
