@@ -191,7 +191,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 2) <a id="p6e-2"></a>Der Rücktritt wird in Textform gegenüber der Leitung des Gremiums erklärt, im StuPa gegenüber dem Präsidium des StuPa. Er wird mit Zugang wirksam, wenn die Erklärung keinen späteren Zeitpunkt nennt.
 
-3) <a id="p6e-3"></a>Für das Nachrücken gilt die Wahlordnung. Rückt niemand nach, gilt [§ 9](#p6b) über die Kooptation.
+3) <a id="p6e-3"></a>Für das Nachrücken gilt [§ 28](../ordnungen/wahlordnung.md#p28) der Wahlordnung. Rückt niemand nach, gilt [§ 9](#p6b) über die Kooptation.
 
 ### § 11 Barrierefreiheit der Sitzungen  <a id="p6c"></a>
 
@@ -248,9 +248,9 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 2) <a id="p8-2"></a>Es wird von den Mitgliedern der Studierendenschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt. Die Amtszeit beträgt 1 Jahr. Das StuPa bleibt im Amt, bis das neu gewählte StuPa zu seiner konstituierenden Sitzung zusammentritt.
 
-3) <a id="p8-2a"></a>Gewählt wird nach den Grundsätzen der Verhältniswahl auf Listen; eine Einzelbewerbung gilt als Liste. Das Nähere regelt die Wahlordnung.
+3) <a id="p8-2a"></a>Gewählt wird nach den Grundsätzen der Verhältniswahl auf Listen; eine Einzelbewerbung gilt als Liste. Das Nähere regelt die [Wahlordnung](../ordnungen/wahlordnung.md).
 
-4) <a id="p8-2b"></a>Die Mitglieder des StuPa, die über dieselbe Liste gewählt wurden, bilden eine Fraktion. Mitglieder verschiedener Listen können sich zu einer Fraktion zusammenschließen; sie zeigen das dem Präsidium des StuPa in Textform an. Das Nähere regelt die Geschäftsordnung des StuPa.
+4) <a id="p8-2b"></a>Die Mitglieder des StuPa, die über dieselbe Liste gewählt wurden, bilden eine Fraktion. Mitglieder verschiedener Listen können sich zu einer Fraktion zusammenschließen; sie zeigen das dem Präsidium des StuPa in Textform an. Das Nähere regelt die [Geschäftsordnung des StuPa](../ordnungen/geschaeftsordnung-stupa.md).
 
 5) <a id="p8-3"></a>Als beratende Mitglieder gehören dem StuPa an:
 
@@ -293,7 +293,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 1) <a id="p10-1"></a>Das StuPa wählt auf seiner konstituierenden Sitzung aus seiner Mitte ein Präsidium, das die Sitzungen leitet.
 
-2) <a id="p10-2"></a>Das Präsidium des StuPa besteht in der Regel aus 3 Personen. Das Nähere regelt die Geschäftsordnung des StuPa.
+2) <a id="p10-2"></a>Das Präsidium des StuPa besteht in der Regel aus 3 Personen. Das Nähere regelt die [Geschäftsordnung des StuPa](../ordnungen/geschaeftsordnung-stupa.md).
 
 3) <a id="p10-3"></a>Mitglieder des Präsidiums des StuPa dürfen nicht dem AStA angehören.
 
@@ -315,7 +315,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
    4. ein Härtefallausschuss.
 
-2) <a id="p10a-1a"></a>Das Nähere zu weiteren Ausschüssen, zur Zahl ihrer Mitglieder sowie zum Verfahren regeln die Geschäftsordnung des StuPa und die jeweiligen thematischen Ordnungen.
+2) <a id="p10a-1a"></a>Das Nähere zu weiteren Ausschüssen, zur Zahl ihrer Mitglieder sowie zum Verfahren regeln die [Geschäftsordnung des StuPa](../ordnungen/geschaeftsordnung-stupa.md) und die jeweiligen thematischen Ordnungen.
 
 3) <a id="p10a-2"></a>Die Mitglieder der Ausschüsse werden von den Fraktionen des StuPa benannt; ihre Amtszeit entspricht der Wahlperiode des StuPa.
 
@@ -331,7 +331,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p10b-einberufung-und-beschlussfassung-des-stupa.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p10b-einberufung-und-beschlussfassung-des-stupa.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p10b-0"></a>Zur konstituierenden Sitzung lädt die Wahlleitung nach der Wahlordnung das neu gewählte StuPa spätestens am 25. Tag nach der Feststellung des Wahlergebnisses ein. Sie leitet die Sitzung bis zur Wahl des Präsidiums. Absatz 2 Satz 2 und 3 gilt entsprechend.
+1) <a id="p10b-0"></a>Zur konstituierenden Sitzung lädt die Wahlleitung nach [§ 7](../ordnungen/wahlordnung.md#p7) der Wahlordnung das neu gewählte StuPa spätestens am 25. Tag nach der Feststellung des Wahlergebnisses ein. Sie leitet die Sitzung bis zur Wahl des Präsidiums. Absatz 2 Satz 2 und 3 gilt entsprechend.
 
 2) <a id="p10b-1"></a>Im Übrigen beruft das Präsidium des StuPa das StuPa ein. Die Einladung wird spätestens 7 Tage vor der Sitzung in Textform an alle Mitglieder des StuPa versandt und hochschulöffentlich bekannt gemacht. Sie nennt Ort, Zeit und die vorläufige Tagesordnung.
 
@@ -349,7 +349,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 6) <a id="p10b-5"></a>Das StuPa stimmt offen ab, wenn diese Satzung oder die Geschäftsordnung nichts anderes bestimmt. Wahlen sind geheim.
 
-7) <a id="p10b-6"></a>Über jede Sitzung wird ein Protokoll geführt. Es enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Das Nähere regelt die Geschäftsordnung des StuPa.
+7) <a id="p10b-6"></a>Über jede Sitzung wird ein Protokoll geführt. Es enthält mindestens die Beschlüsse im Wortlaut und die Abstimmungsergebnisse. Das Nähere regelt die [Geschäftsordnung des StuPa](../ordnungen/geschaeftsordnung-stupa.md).
 
 8) <a id="p10b-7"></a>Zu folgenden Gegenständen sind Dringlichkeitsanträge ausgeschlossen:
 
@@ -409,7 +409,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 2) <a id="p13-1"></a>Der AStA-Vorstand wird vom StuPa mit der absoluten Mehrheit seiner stimmberechtigten Mitglieder gewählt. Eine vorzeitige Abwahl von Vorstandsmitgliedern ist nur durch die gleichzeitige Wahl einer Nachfolge (konstruktives Misstrauensvotum) mit der Zweidrittelmehrheit der Mitglieder des StuPa möglich.
 
-3) <a id="p13-4"></a>Ein Antrag auf Abwahl kann nur als ordentlicher Antrag gestellt werden; für ihn gelten die Fristen und das Verfahren für ordentliche Anträge nach der Geschäftsordnung des StuPa. Die Person, die als Nachfolge gewählt werden soll, muss dem Präsidium des StuPa spätestens 48 Stunden vor der Sitzung in Textform benannt sein. Als Dringlichkeitsantrag oder aus einem Bericht heraus kann der Antrag nicht gestellt werden.
+3) <a id="p13-4"></a>Ein Antrag auf Abwahl kann nur als ordentlicher Antrag gestellt werden; für ihn gelten die Fristen und das Verfahren für ordentliche Anträge nach [§ 31 Absatz 2](../ordnungen/geschaeftsordnung-stupa.md#p31-2) der Geschäftsordnung des StuPa. Die Person, die als Nachfolge gewählt werden soll, muss dem Präsidium des StuPa spätestens 48 Stunden vor der Sitzung in Textform benannt sein. Als Dringlichkeitsantrag oder aus einem Bericht heraus kann der Antrag nicht gestellt werden.
 
 4) <a id="p13-5"></a>Der Antrag auf Abwahl ist zu begründen. Die betroffene Person erhält vor der Abstimmung Gelegenheit zur Stellungnahme. Die Abstimmung ist geheim.
 
@@ -449,7 +449,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p16-3"></a>Der Wahlausschuss leitet die Urabstimmung. Sie findet frühestens 10 und spätestens 30 Tage nach Eingang des gültigen Antrags an mindestens 7, nach Möglichkeit aufeinanderfolgenden Kalendertagen statt. Der Wahlausschuss kann die Abstimmung verlängern; sie muss in dem Semester enden, in dem sie begonnen hat.
 
-4) <a id="p16-4"></a>Die Stimmabgabe kann analog oder digital nach den Vorgaben der Wahlordnung stattfinden. Für die digitale Stimmabgabe gelten § 54 Absatz 3 HG und die dazu erlassene Rechtsverordnung.
+4) <a id="p16-4"></a>Die Stimmabgabe kann analog oder digital nach den Vorgaben der [Wahlordnung](../ordnungen/wahlordnung.md) stattfinden. Für die digitale Stimmabgabe gelten § 54 Absatz 3 HG und die dazu erlassene Rechtsverordnung.
 
 5) <a id="p16-5"></a>Beschlüsse der Urabstimmung sind für das StuPa und den AStA bindend, wenn mindestens 20 Prozent der Mitglieder der Studierendenschaft zustimmen, ansonsten gilt das Ergebnis als Empfehlung.
 
@@ -518,7 +518,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 6) <a id="p20-7"></a>Der FSR wählt aus seiner Mitte den Vorsitz, die Stellvertretung und die Leitung des Finanzreferats der Fachschaft.
 
-7) <a id="p20-4"></a>Alles Weitere regelt eine vom StuPa zu beschließende Fachschaftsrahmenordnung.
+7) <a id="p20-4"></a>Alles Weitere regelt die vom StuPa zu beschließende [Fachschaftsrahmenordnung](../ordnungen/fachschaftsrahmenordnung.md).
 
 ### § 30 Mittel der Fachschaften  <a id="p20a"></a>
 
@@ -530,7 +530,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p20a-5"></a>Im Rahmen ihrer Mittel kann die Fachschaft für die Studierendenschaft am Rechtsverkehr teilnehmen. § 55 Absatz 2 HG gilt entsprechend; an die Stelle der Mitglieder des AStA treten die Mitglieder des FSR.
 
-4) <a id="p20a-9"></a>Das Nähere regeln die Fachschaftsrahmenordnung und die Finanzordnung.
+4) <a id="p20a-9"></a>Das Nähere regeln die [Fachschaftsrahmenordnung](../ordnungen/fachschaftsrahmenordnung.md) und die [Finanzordnung](../ordnungen/finanzordnung.md).
 
 ## Teil 7 Haushalts- und Kassenwesen
 
@@ -554,7 +554,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p22a-6"></a>Der AStA führt den Haushaltsplan aus. Die Leitung des Finanzreferats bewirtschaftet die Einnahmen und Ausgaben.
 
-4) <a id="p22a-9"></a>Das Nähere regelt die Finanzordnung.
+4) <a id="p22a-9"></a>Das Nähere regelt die [Finanzordnung](../ordnungen/finanzordnung.md).
 
 ## Teil 8 Schlussbestimmungen
 

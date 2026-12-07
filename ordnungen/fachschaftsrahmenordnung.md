@@ -62,7 +62,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 1) <a id="p5-1"></a>Der FSR ist das geschäftsführende (ausführende) Organ der Fachschaft. Er vertritt die Fachschaft nach innen und außen und führt die Beschlüsse der FSVV aus.
 
-2) <a id="p5-2"></a>Der FSR besteht aus Mitgliedern gemäß der Satzung der Studierendenschaft.
+2) <a id="p5-2"></a>Die Zusammensetzung des FSR richtet sich nach [§ 29 Absatz 4](../satzung/satzung-der-studierendenschaft.md#p20-3) der Satzung der Studierendenschaft.
 
 3) <a id="p5-3"></a>Die Wahl des FSR findet in der Regel zeitgleich mit der Wahl des Studierendenparlaments (StuPa) statt.
 
@@ -100,11 +100,11 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p7-2"></a>Die Höhe der Zuweisung ergibt sich aus der Finanzordnung der Studierendenschaft und setzt sich in der Regel aus einem Sockelbetrag und einem variablen, studierendenzahlabhängigen Pro-Kopf-Betrag zusammen.
+1) <a id="p7-2"></a>Die Höhe der Zuweisung ergibt sich aus [§ 15](finanzordnung.md#p14) der Finanzordnung und setzt sich in der Regel aus einem Sockelbetrag und einem variablen, studierendenzahlabhängigen Pro-Kopf-Betrag zusammen.
 
 2) <a id="p7-3"></a>Der FSR beschließt für jedes Haushaltsjahr einen Haushaltsplan der Fachschaft. Die Mittel dürfen nur zweckgebunden für Aufgaben der Fachschaft und unter Beachtung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit ausgegeben werden.
 
-3) <a id="p7-4"></a>Das Haushaltsjahr läuft parallel zu dem der Studierendenschaft und wird in der Finanzordnung der Studierendenschaft geregelt.
+3) <a id="p7-4"></a>Das Haushaltsjahr läuft parallel zu dem der Studierendenschaft und ist in [§ 3](finanzordnung.md#p3) der Finanzordnung geregelt.
 
 ### § 8 Das Finanzreferat der Fachschaft <a id="p8"></a>
 

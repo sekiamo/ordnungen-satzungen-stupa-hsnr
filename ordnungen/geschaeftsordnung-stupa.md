@@ -34,7 +34,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p03-digitale-teilnahme-bei-eingeschraenkter-teilhabe.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p03-digitale-teilnahme-bei-eingeschraenkter-teilhabe.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p3-1"></a>Wer nach der Satzung verlangt, an einer Sitzung in elektronischer Kommunikation teilzunehmen, teilt das der Leitung des Gremiums spätestens 2 Tage vor der Sitzung in Textform mit. Angaben zur Art der Einschränkung und Nachweise werden nicht verlangt.
+1) <a id="p3-1"></a>Wer nach [§ 6 Absatz 9](../satzung/satzung-der-studierendenschaft.md#p5-6) der Satzung verlangt, an einer Sitzung in elektronischer Kommunikation teilzunehmen, teilt das der Leitung des Gremiums spätestens 2 Tage vor der Sitzung in Textform mit. Angaben zur Art der Einschränkung und Nachweise werden nicht verlangt.
 
 2) <a id="p3-2"></a>Die Leitung stellt sicher, dass zugeschaltete Mitglieder an Beratung und Abstimmung teilnehmen können.
 
@@ -42,7 +42,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p04-verfahren-beim-ruhen-von-mandat-und-amt.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p04-verfahren-beim-ruhen-von-mandat-und-amt.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p4-1"></a>Das Ruhen wird in Textform gegenüber der Leitung des Gremiums erklärt, im StuPa gegenüber dem Präsidium. In der Erklärung genügt die Angabe, dass ein Grund nach der Satzung vorliegt. Angaben zur Art der Einschränkung und Nachweise werden nicht verlangt.
+1) <a id="p4-1"></a>Das Ruhen wird in Textform gegenüber der Leitung des Gremiums erklärt, im StuPa gegenüber dem Präsidium. In der Erklärung genügt die Angabe, dass ein Grund nach [§ 8 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p6a-1) der Satzung vorliegt. Angaben zur Art der Einschränkung und Nachweise werden nicht verlangt.
 
 2) <a id="p4-2"></a>Das Ruhen beginnt mit dem Zugang der Erklärung oder zu einem späteren Zeitpunkt, der in der Erklärung genannt ist. Das Mitglied beendet das Ruhen, indem es der Leitung des Gremiums in Textform mitteilt, dass es das Mandat oder Amt wieder ausübt. Die Rückkehr wird mit dem Beginn der nächsten Sitzung des Gremiums wirksam.
 
@@ -92,7 +92,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p09-konstituierende-sitzung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p09-konstituierende-sitzung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p9-1"></a>Zur konstituierenden Sitzung lädt die Wahlleitung nach der Satzung ein.
+1) <a id="p9-1"></a>Zur konstituierenden Sitzung lädt die Wahlleitung nach [§ 19 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p10b-0) der Satzung ein.
 
 2) <a id="p9-2"></a>Bis ein neu gewähltes Präsidium das Amt übernimmt, nimmt die Wahlleitung die Aufgaben des Präsidiums wahr.
 
@@ -102,7 +102,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p10-mitglieder-des-stupa.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p10-mitglieder-des-stupa.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p10-1"></a>Ordentliche Mitglieder des StuPa sind die nach der Wahlordnung gewählten Studierenden.
+1) <a id="p10-1"></a>Ordentliche Mitglieder des StuPa sind die nach der [Wahlordnung](wahlordnung.md) gewählten Studierenden.
 
 2) <a id="p10-2"></a>In das Präsidium können nur ordentliche Mitglieder gewählt werden.
 
@@ -188,7 +188,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p19-einsetzung-und-besetzung-der-ausschuesse.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p19-einsetzung-und-besetzung-der-ausschuesse.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p19-1"></a>Zur Vorbereitung seiner Beratungen und zur Erfüllung satzungsgemäßer Aufgaben setzt das StuPa die Ausschüsse nach der Satzung ein.
+1) <a id="p19-1"></a>Zur Vorbereitung seiner Beratungen und zur Erfüllung satzungsgemäßer Aufgaben setzt das StuPa die Ausschüsse nach [§ 18](../satzung/satzung-der-studierendenschaft.md#p10a) der Satzung ein.
 
 2) <a id="p19-2"></a>Ein Ausschuss hat 5 Mitglieder, soweit die Satzung oder eine Ordnung nichts anderes bestimmt oder das StuPa mit der Mehrheit seiner Mitglieder keine andere Zahl festlegt. Mitglieder und stellvertretende Mitglieder müssen der Studierendenschaft angehören.
 
@@ -246,7 +246,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p23-einladung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p23-einladung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p23-1"></a>Das Präsidium beruft das StuPa unter Einhaltung der Ladungsfrist nach der Satzung per E-Mail ein. Die Einladung enthält Ort und Zeit der Sitzung, die vorläufige Tagesordnung und die vorliegenden Anträge.
+1) <a id="p23-1"></a>Das Präsidium beruft das StuPa unter Einhaltung der Ladungsfrist nach [§ 19 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p10b-1) der Satzung per E-Mail ein. Die Einladung enthält Ort und Zeit der Sitzung, die vorläufige Tagesordnung und die vorliegenden Anträge.
 
 2) <a id="p23-2"></a>Die Einladung und die zugehörigen Unterlagen werden per E-Mail an die ordentlichen Mitglieder des StuPa und an den AStA versandt. Personen, deren Anwesenheit erforderlich ist, insbesondere der Vorsitz eines Ausschusses, werden ebenfalls per E-Mail eingeladen.
 
@@ -286,11 +286,11 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p26-feststellung-der-beschlussfaehigkeit.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p26-feststellung-der-beschlussfaehigkeit.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p26-1"></a>Zu Beginn der Sitzung stellt das Präsidium die Beschlussfähigkeit nach der Satzung fest.
+1) <a id="p26-1"></a>Zu Beginn der Sitzung stellt das Präsidium die Beschlussfähigkeit nach [§ 19 Absatz 4](../satzung/satzung-der-studierendenschaft.md#p10b-3) der Satzung fest.
 
 2) <a id="p26-2"></a>Auf Verlangen eines Mitglieds des StuPa prüft das Präsidium die Beschlussfähigkeit auch während der Sitzung.
 
-3) <a id="p26-3"></a>Stellt das Präsidium fest, dass das StuPa nicht beschlussfähig ist, schließt es die Sitzung oder unterbricht sie für höchstens 2 Stunden. Für die Einberufung einer weiteren Sitzung gilt die Satzung.
+3) <a id="p26-3"></a>Stellt das Präsidium fest, dass das StuPa nicht beschlussfähig ist, schließt es die Sitzung oder unterbricht sie für höchstens 2 Stunden. Für die Einberufung einer weiteren Sitzung gilt [§ 19 Absatz 5](../satzung/satzung-der-studierendenschaft.md#p10b-4) der Satzung.
 
 ### § 27 Genehmigung der Tagesordnung  <a id="p27"></a>
 
@@ -298,7 +298,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 1) <a id="p27-1"></a>Unter dem Tagesordnungspunkt „Genehmigung der Tagesordnung“ stellt das Präsidium die vorläufige Tagesordnung, alle fristgerecht eingegangenen Anträge und alle nach Ablauf der Antragsfrist eingegangenen Anträge (Dringlichkeitsanträge) vor. Die antragstellende Person begründet die Dringlichkeit.
 
-2) <a id="p27-2"></a>Ein Dringlichkeitsantrag wird zugelassen, wenn ein Drittel der Mitglieder des StuPa zustimmt und die Satzung Dringlichkeitsanträge zu diesem Gegenstand nicht ausschließt. Wird er nicht zugelassen, gilt er auf Wunsch der antragstellenden Person als fristgerechter Antrag für die nächste ordentliche Sitzung.
+2) <a id="p27-2"></a>Ein Dringlichkeitsantrag wird zugelassen, wenn ein Drittel der Mitglieder des StuPa zustimmt und [§ 19 Absatz 8](../satzung/satzung-der-studierendenschaft.md#p10b-7) der Satzung Dringlichkeitsanträge zu diesem Gegenstand nicht ausschließt. Wird er nicht zugelassen, gilt er auf Wunsch der antragstellenden Person als fristgerechter Antrag für die nächste ordentliche Sitzung.
 
 3) <a id="p27-3"></a>Anschließend können die Mitglieder des StuPa Änderungen der Tagesordnung beantragen. Zuerst wird über das Hinzufügen und Streichen von Tagesordnungspunkten abgestimmt, danach über die Reihenfolge.
 
@@ -378,7 +378,7 @@ Aufgrund der Satzung der Studierendenschaft der Hochschule Niederrhein hat das S
 
 1) <a id="p33-1"></a>Stimmberechtigt sind die Mitglieder des StuPa. Jedes Mitglied hat eine Stimme; sie ist nicht übertragbar. Abgestimmt wird offen durch Handzeichen, soweit nichts anderes bestimmt ist.
 
-2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen der Satzung.
+2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen in [§ 5 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p4a-2) der Satzung.
 
 3) <a id="p33-3"></a>Sind mehr als die Hälfte der abgegebenen Stimmen Enthaltungen oder ungültig, wird die Abstimmung unverzüglich wiederholt. Tritt dies erneut ein, zählen in einem unverzüglich durchzuführenden dritten Abstimmungsgang nur die Ja- und Nein-Stimmen.
 
