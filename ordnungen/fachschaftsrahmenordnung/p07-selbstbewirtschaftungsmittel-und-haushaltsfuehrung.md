@@ -1,6 +1,6 @@
 ### § 9 Geld der Fachschaft  <a id="p7"></a>
 
-1) <a id="p7-2"></a>Jede Fachschaft erhält Geld aus dem Haushalt der Studierendenschaft: jedes Jahr einen für alle gleichen Sockelbetrag und jedes Semester einen Anteil nach der Zahl ihrer Studierenden. Wie gerechnet wird, steht in [§ 15](../finanzordnung.md#p14) der Finanzordnung; das Finanzreferat des AStA teilt jeder Fachschaft das Ergebnis mit.
+1) <a id="p7-2"></a>Jede Fachschaft erhält Geld aus dem Haushalt der Studierendenschaft: jedes Semester einen für alle gleichen Sockelbetrag und einen Anteil nach der Zahl ihrer Studierenden. Wie gerechnet wird, steht in [§ 15](../finanzordnung.md#p14) der Finanzordnung; das Finanzreferat des AStA teilt jeder Fachschaft das Ergebnis mit.
 
 2) <a id="p7-3"></a>Der FSR beschließt für jedes Haushaltsjahr (1. September bis 31. August) einen Haushaltsplan der Fachschaft. Das Geld darf nur für Aufgaben der Fachschaft und sparsam ausgegeben werden.
 
