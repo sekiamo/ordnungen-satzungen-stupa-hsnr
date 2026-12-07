@@ -8,8 +8,14 @@
 
 4) <a id="p12-5"></a>Die Höhe der Aufwandsentschädigung für den FSR-Vorstand beträgt maximal 560 Euro.
 
-5) <a id="p12-6"></a>Die Höhe der Aufwandsentschädigung für das StuPa-Präsidium beträgt maximal 560 Euro.
+5) <a id="p12-6"></a>Die Höhe der Aufwandsentschädigung für das Präsidium des StuPa beträgt maximal 560 Euro.
 
-6) <a id="p12-4"></a>Die Beträge nach den Absätzen 2 bis 5 gelten je Person. Sie sind Beträge vor Abzug etwaiger Steuern und Sozialabgaben.
+6) <a id="p12-4"></a>Die Beträge nach den Absätzen 2 bis 5 gelten je Person. Sie umfassen alle Kosten der Studierendenschaft einschließlich Steuern und Sozialabgaben.
 
-7) <a id="p12-7"></a>Ruht ein Amt nach der Satzung der Studierendenschaft wegen eingeschränkter Teilhabe, wird für die Dauer des Ruhens keine Aufwandsentschädigung gezahlt. Die Person, die das Amt in dieser Zeit vertritt, kann stattdessen die Aufwandsentschädigung erhalten. Beginnt oder endet das Ruhen im Laufe eines Monats, wird die Aufwandsentschädigung anteilig berechnet.
+7) <a id="p12-8"></a>Hat eine Person mehrere Ämter inne, erhält sie nur die höchste Aufwandsentschädigung.
+
+8) <a id="p12-9"></a>Die Aufwandsentschädigungen für den FSR-Vorstand werden aus einem eigenen Titel des Haushalts der Studierendenschaft gezahlt.
+
+9) <a id="p12-10"></a>Verträge mit Personen, die bereits für die Studierendenschaft tätig sind und zusätzlich eine Vergütung erhalten sollen, bedürfen der Zustimmung des StuPa (§ 2 Absatz 3 HWVO NRW).
+
+10) <a id="p12-7"></a>Ruht ein Amt nach der Satzung der Studierendenschaft wegen eingeschränkter Teilhabe, wird für die Dauer des Ruhens keine Aufwandsentschädigung gezahlt. Die Person, die das Amt in dieser Zeit vertritt, kann stattdessen die Aufwandsentschädigung erhalten. Beginnt oder endet das Ruhen im Laufe eines Monats, wird die Aufwandsentschädigung anteilig berechnet.

@@ -1,6 +1,6 @@
 ### § 2 Aufgaben der Fachschaften <a id="p2"></a>
 
-1) <a id="p2-1"></a>Die Fachschaft nimmt die Aufgaben der Studierendenschaft auf Fachbereichsebene wahr.
+1) <a id="p2-1"></a>Die Fachschaft nimmt die Aufgaben der Studierendenschaft in der Fachschaft wahr.
 
 2) <a id="p2-2"></a>Zu ihren Aufgaben gehören insbesondere:
 
@@ -10,4 +10,4 @@
 
     3. die Mitwirkung an der Studienreform und die Förderung der interdisziplinären Zusammenarbeit und
 
-    4. die Förderung der kulturellen Belange der Studierenden im Fachbereich.
+    4. die Förderung der kulturellen Belange der Studierenden in der Fachschaft.

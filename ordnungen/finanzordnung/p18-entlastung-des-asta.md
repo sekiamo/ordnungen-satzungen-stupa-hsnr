@@ -1,8 +1,8 @@
 ### § 19 Entlastung des AStA <a id="p18"></a>
 
-1) <a id="p18-1"></a>Das Rechnungsergebnis und der Bericht der Kassenprüfung werden dem Haushaltsausschuss des StuPa mindestens 1 Monat vor der Entlastungsbeschlussfassung zur Stellungnahme vorgelegt und mindestens 2 Wochen vor dieser Beschlussfassung hochschulöffentlich bekanntgemacht.
+1) <a id="p18-1"></a>Der Jahresabschluss und der Bericht der Kassenprüfung werden dem Haushaltsausschuss des StuPa mindestens 1 Monat vor der Entlastungsbeschlussfassung zur Stellungnahme vorgelegt und mindestens 2 Wochen vor dieser Beschlussfassung hochschulöffentlich bekanntgemacht.
 
-2) <a id="p18-2"></a>Das StuPa entscheidet über die Entlastung des AStA-Vorstands und der Leitung des Finanzreferats für das abgelaufene Haushaltsjahr. Grundlage sind das Rechnungsergebnis, der Haushaltsplan mit allen Nachträgen und der Bericht der Kassenprüfung. Der Beschluss über die Entlastung bedarf der absoluten Mehrheit der stimmberechtigten Mitglieder des StuPa.
+2) <a id="p18-2"></a>Das StuPa entscheidet über die Entlastung des AStA-Vorstands und der Leitung des Finanzreferats für das abgelaufene Haushaltsjahr. Grundlage sind der Jahresabschluss, der Haushaltsplan mit allen Nachträgen und der Bericht der Kassenprüfung. Der Beschluss über die Entlastung bedarf der absoluten Mehrheit der stimmberechtigten Mitglieder des StuPa.
 
 3) <a id="p18-4"></a>Das StuPa stimmt über die Entlastung jedes Mitglieds des AStA-Vorstands und der Leitung des Finanzreferats einzeln ab. Wer entlastet werden soll, ist bei dieser Abstimmung nicht stimmberechtigt.
 

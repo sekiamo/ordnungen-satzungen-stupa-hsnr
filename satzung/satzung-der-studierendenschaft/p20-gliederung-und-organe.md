@@ -1,4 +1,4 @@
-### § 28 Gliederung und Organe der Fachschaften  <a id="p20"></a>
+### § 29 Gliederung und Organe der Fachschaften  <a id="p20"></a>
 
 1) <a id="p20-1"></a>Die Studierendenschaft gliedert sich in Fachschaften entsprechend der Fachbereiche der Hochschule.
 

@@ -20,7 +20,7 @@
 
 - [§ 6 Das Finanzreferat](p06-das-finanzreferat.md)
 - [§ 7 Kassenanordnungen](p07-kassenanordnungen-vier-augen-prinzip.md)
-- [§ 8 Zustimmungsvorbehalte des Studierendenparlaments](p08-zustimmungsvorbehalte-des-studierendenparlaments.md)
+- [§ 8 Zustimmungsvorbehalte des StuPa](p08-zustimmungsvorbehalte-des-studierendenparlaments.md)
 - [§ 9 Rücklagen](p09-ruecklagen.md)
 
 ## Teil 4 Kassenwesen und Zahlungsverkehr
@@ -41,7 +41,7 @@
 
 ## Teil 7 Jahresabschluss und Rechnungsprüfung
 
-- [§ 17 Rechnungsergebnis](p16-rechnungsergebnis.md)
+- [§ 17 Jahresabschluss](p16-rechnungsergebnis.md)
 - [§ 18 Kassenprüfung](p17-kassenpruefung.md)
 - [§ 19 Entlastung des AStA](p18-entlastung-des-asta.md)
 

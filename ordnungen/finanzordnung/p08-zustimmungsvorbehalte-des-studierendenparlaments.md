@@ -1,4 +1,4 @@
-### § 8 Zustimmungsvorbehalte des Studierendenparlaments <a id="p8"></a>
+### § 8 Zustimmungsvorbehalte des StuPa <a id="p8"></a>
 
 1) <a id="p8-1"></a>Über- und außerplanmäßige Ausgaben dürfen erst nach Inkrafttreten eines Nachtrags zum Haushaltsplan geleistet werden, es sei denn, sie sind unabweisbar. In diesem Fall unterrichtet der AStA das StuPa unverzüglich.
 
