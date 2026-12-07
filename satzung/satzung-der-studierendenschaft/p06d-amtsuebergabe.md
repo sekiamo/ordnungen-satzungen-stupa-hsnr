@@ -1,6 +1,6 @@
 ### § 11 Amtsübergabe  <a id="p6d"></a>
 
-1) <a id="p6d-1"></a>Wer ein Amt in einem Gremium der Studierendenschaft innehat, übergibt es am Ende der Amtszeit in Textform an die Nachfolge.
+1) <a id="p6d-1"></a>Wer ein Amt in einem Gremium der Studierendenschaft innehat, übergibt es in Textform an die Nachfolge.
 
 2) <a id="p6d-2"></a>Die Übergabe enthält mindestens
 
