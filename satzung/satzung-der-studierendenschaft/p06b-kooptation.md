@@ -4,7 +4,7 @@
 
 2) <a id="p6b-2"></a>Absatz 1 gilt für alle Gremien der Studierendenschaft, insbesondere für das StuPa, die Ausschüsse des StuPa und die Fachschaftsräte. Bei Ausschüssen des StuPa geht das Benennungsrecht der Fraktionen nach [§ 16 Absatz 3](p10a-ausschuesse.md#p10a-2) der Kooptation vor.
 
-3) <a id="p6b-3"></a>Kooptiert werden kann nur, wer für das Gremium wählbar ist. Gewählt ist, wer die Stimmen der Mehrheit der verbleibenden stimmberechtigten Mitglieder erhält.
+3) <a id="p6b-3"></a>Kooptiert werden kann nur, wer für das Gremium wählbar ist. Gewählt ist, wer die Stimmen der Mehrheit der anwesenden stimmberechtigten Mitglieder erhält.
 
 4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der Sitzung keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
 
