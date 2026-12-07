@@ -1,0 +1,1 @@
+Aufgrund des § 57 Abs. 1 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) in der Fassung des Artikels 1 des Hochschulzukunftsgesetzes vom 16. September 2014 (GV. NRW. S. 547) hat das Studierendenparlament der Hochschule Niederrhein die folgende Ordnung beschlossen:
