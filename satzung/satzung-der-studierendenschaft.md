@@ -452,7 +452,7 @@ Der AStA besteht aus dem Vorstand und den Referierenden.
 
 1) <a id="p18-1"></a>Zur Vertretung spezifischer, anerkannter oder potenziell benachteiligter Studierendengruppen können Autonome Referate gebildet werden, um bestehende Nachteile abzubauen.
 
-2) <a id="p18-2"></a>Autonome Referate sind organisatorisch dem AStA angegliedert, arbeiten in inhaltlichen Fragen jedoch weisungsungebunden.
+2) <a id="p18-2"></a>Autonome Referate sind Mitglieder des AStA, arbeiten jedoch weisungsungebunden.
 
 3) <a id="p18-3"></a>Das StuPa richtet als ständige Autonome Referate mindestens ein:
 
