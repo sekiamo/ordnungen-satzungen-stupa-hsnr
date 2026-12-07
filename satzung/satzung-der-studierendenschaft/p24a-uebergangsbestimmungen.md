@@ -4,4 +4,4 @@
 
 2) <a id="p24a-2"></a>Ordnungen, die auf Grundlage der bisherigen Satzung erlassen wurden, gelten fort, soweit sie dieser Satzung nicht widersprechen.
 
-3) <a id="p24a-3"></a>Die Zahl der Mitglieder der Fachschaftsräte nach dieser Satzung gilt ab Inkrafttreten dieser Satzung folgt.
+3) <a id="p24a-3"></a>Die Zahl der Mitglieder der Fachschaftsräte nach dieser Satzung gilt ab Inkrafttreten dieser Satzung.
