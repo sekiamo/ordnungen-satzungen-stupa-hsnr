@@ -155,9 +155,9 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 2) <a id="p6b-2"></a>Absatz 1 gilt für alle Gremien der Studierendenschaft, insbesondere für das StuPa, die Ausschüsse des StuPa und die Fachschaftsräte. Bei Ausschüssen des StuPa geht das Benennungsrecht der Fraktionen nach [§ 16 Absatz 3](#p10a-2) der Kooptation vor.
 
-3) <a id="p6b-3"></a>Kooptiert werden kann nur, wer für das Gremium wählbar ist. Gewählt ist, wer die Stimmen der Mehrheit der verbleibenden stimmberechtigten Mitglieder erhält.
+3) <a id="p6b-3"></a>Kooptiert werden kann nur, wer für das Gremium wählbar ist. Die Wahl erfolgt durch einfache Mehrheit.
 
-4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der Sitzung keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
+4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der nächsten Sitzung nach der das Mitglied ausgeschieden ist keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
 
 5) <a id="p6b-6"></a>Die Amtszeit des kooptierten Mitglieds bestimmt sich so, als wäre es nachgerückt.
 
@@ -261,7 +261,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 3) <a id="p10-3"></a>Mitglieder des Präsidiums des StuPa dürfen nicht dem AStA angehören.
 
-4) <a id="p10-4"></a>Eine vorzeitige Abwahl von Mitgliedern des Präsidiums des StuPa ist nur durch die gleichzeitige Wahl einer Nachfolge (konstruktives Misstrauensvotum) mit der Zweidrittelmehrheit der Mitglieder des StuPa möglich.
+4) <a id="p10-4"></a>Eine vorzeitige Abwahl von Mitgliedern des Präsidiums des StuPa ist nur durch die gleichzeitige Wahl einer Nachfolge mit der Zweidrittelmehrheit der Mitglieder des StuPa möglich.
 
 5) <a id="p10-5"></a>Das Präsidium des StuPa bleibt nach Ablauf der Wahlperiode geschäftsführend im Amt, bis das neu gewählte StuPa ein Präsidium gewählt hat.
 
@@ -321,7 +321,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p10c-rechte-der-minderheit-im-stupa.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p10c-rechte-der-minderheit-im-stupa.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p10c-1"></a>Mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa kann verlangen, dass Mitglieder des AStA zu einer Sitzung des StuPa erscheinen und zu einem benannten Thema Auskunft geben. Das Verlangen ist dem Präsidium des StuPa spätestens 3 Tage vor der Sitzung in Textform mitzuteilen.
+1) <a id="p10c-1"></a>Auf Antrag von mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa kann verlangt werden, dass Mitglieder des AStA zu einer Sitzung des StuPa erscheinen und zu einem benannten Thema Auskunft geben. Das Verlangen ist dem Präsidium des StuPa spätestens 3 Tage vor der Sitzung in Textform mitzuteilen.
 
 2) <a id="p10c-2"></a>Verlangt mindestens ein Fünftel der stimmberechtigten Mitglieder des StuPa einen Untersuchungsausschuss, muss das StuPa ihn einsetzen. Das Verlangen bezeichnet den Gegenstand der Untersuchung. Für die Besetzung gilt [§ 16 Ausschüsse](#p10a) entsprechend über die Benennung durch die Fraktionen.
 
@@ -377,7 +377,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p15-finanzreferat.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p15-finanzreferat.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-<a id="p15-2"></a>Die Leitung des Finanzreferats wird gesondert vom StuPa mit der absoluten Mehrheit seiner stimmberechtigten Mitglieder gewählt. Eine vorzeitige Abwahl ist nur durch die gleichzeitige Wahl einer Nachfolge (konstruktives Misstrauensvotum) mit der Mehrheit der Mitglieder des StuPa möglich.
+<a id="p15-2"></a>Die Leitung des Finanzreferats wird gesondert vom StuPa mit der absoluten Mehrheit seiner stimmberechtigten Mitglieder gewählt. Eine vorzeitige Abwahl ist nur durch die gleichzeitige Wahl einer Nachfolge mit der Mehrheit der Mitglieder des StuPa möglich.
 
 ## Abschnitt 4 Unmittelbare studentische Teilhabe
 
@@ -433,7 +433,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 2) <a id="p18-2"></a>Die Referierenden der Autonomen Referate gehören dem AStA an. In inhaltlichen Fragen sind sie an Weisungen nicht gebunden.
 
-3) <a id="p18-3"></a>Das StuPa richtet als ständige Autonome Referate mindestens ein:
+3) <a id="p18-3"></a>Das StuPa richtet als ständige Autonome Referate ein:
 
    1. Referat für ausländische und internationale Studierende,
 

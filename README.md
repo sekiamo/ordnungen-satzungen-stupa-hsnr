@@ -25,6 +25,8 @@ jeden Paragraphen als eigene Datei (rechte Spalte, siehe
 | Finanzordnung | [ordnungen/finanzordnung.md](ordnungen/finanzordnung.md) | [ordnungen/finanzordnung/](ordnungen/finanzordnung/aufbau.md) |
 | Geschäftsordnung des Studierendenparlaments (GO) | [ordnungen/geschaeftsordnung-stupa.md](ordnungen/geschaeftsordnung-stupa.md) | [ordnungen/geschaeftsordnung-stupa/](ordnungen/geschaeftsordnung-stupa/aufbau.md) |
 | Wahlordnung (Entwurf, an die neue Satzung angepasst) | [ordnungen/wahlordnung.md](ordnungen/wahlordnung.md) | [ordnungen/wahlordnung/](ordnungen/wahlordnung/aufbau.md) |
+| Beitragsordnung (Entwurf Neufassung) | [ordnungen/beitragsordnung.md](ordnungen/beitragsordnung.md) | [ordnungen/beitragsordnung/](ordnungen/beitragsordnung/aufbau.md) |
+| Semesterticket-Ordnung (Entwurf Neufassung) | [ordnungen/semesterticketordnung.md](ordnungen/semesterticketordnung.md) | [ordnungen/semesterticketordnung/](ordnungen/semesterticketordnung/aufbau.md) |
 | Leitfaden für Fachschaftsräte (Arbeitshilfe, keine Ordnung) | [ordnungen/leitfaden-fachschaftsraete.md](ordnungen/leitfaden-fachschaftsraete.md) | – |
 | Muster: Erklärung zur pflichtbewussten Verwaltung der Finanzen des Fachschaftsrats | [vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md](vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md) | – |
 
@@ -32,7 +34,7 @@ jeden Paragraphen als eigene Datei (rechte Spalte, siehe
 
 ```
 satzung/          Die Satzung der Studierendenschaft (Grundordnung)
-ordnungen/        Ergänzende Ordnungen (Fachschaftsrahmenordnung, Finanzordnung, Geschäftsordnung StuPa, Wahlordnung)
+ordnungen/        Ergänzende Ordnungen (Fachschaftsrahmenordnung, Finanzordnung, Geschäftsordnung StuPa, Wahlordnung, Beitragsordnung, Semesterticket-Ordnung)
 vorlagen/         Muster- und Beispieldokumente
 tools/            Skripte (Gesamttext bauen, Verweise prüfen) und tools/bots/
 .github/          Automatisierung (baut den Gesamttext nach jeder Änderung)
