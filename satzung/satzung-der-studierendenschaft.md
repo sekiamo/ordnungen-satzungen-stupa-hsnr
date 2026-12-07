@@ -553,7 +553,7 @@ Der AStA besteht aus dem Vorstand und den Referierenden.
 
 2) <a id="p24a-2"></a>Ordnungen, die auf Grundlage der bisherigen Satzung erlassen wurden, gelten fort, soweit sie dieser Satzung nicht widersprechen.
 
-3) <a id="p24a-3"></a>Die Zahl der Mitglieder der Fachschaftsräte nach dieser Satzung gilt erstmals für die Wahl, die auf das Inkrafttreten dieser Satzung folgt.
+3) <a id="p24a-3"></a>Die Zahl der Mitglieder der Fachschaftsräte nach dieser Satzung gilt ab Inkrafttreten dieser Satzung folgt.
 
 ### § 35 Überprüfung  <a id="p24b"></a>
 
