@@ -10,7 +10,7 @@
 |---|---|---|
 | fachschaftsrahmenordnung § 8 Abs. 1 (`p8-1`) | Das Finanzreferat ist für die ordnungsgemäße Kassenführung, das Führen | fachschaftsrahmenordnung § 8 Abs. 2 |
 | satzung-der-studierendenschaft § 6 Abs. 6 (`p5-6`) | Mitglieder, bei denen ein Grund nach § # Absatz 1 vorliegt, können ver | satzung-der-studierendenschaft § 10 Abs. 1 |
-| satzung-der-studierendenschaft § 7 (`p6`) | ### § # Bekanntgabe von Beschlüssen 1) Satzungen und Ordnungen der Stu | satzung-der-studierendenschaft § 6 Abs. 2 |
+| satzung-der-studierendenschaft § 7 (`p6`) | ### § # Bekanntgaben 1) Satzungen und Ordnungen der Studierendenschaft | satzung-der-studierendenschaft § 6 Abs. 2 |
 | satzung-der-studierendenschaft § 8 (`p6a`) | ### § # Ruhen von Mandat und Amt bei eingeschränkter Teilhabe 1) Mitgl | satzung-der-studierendenschaft § 35 Abs. 1 |
 | satzung-der-studierendenschaft § 8 Abs. 1 (`p6a-1`) | Mitglieder der Gremien der Studierendenschaft können ihr Mandat oder A | satzung-der-studierendenschaft § 6 Abs. 6 |
 | satzung-der-studierendenschaft § 9 (`p6b`) | ### § # Kooptation 1) Scheidet ein Mitglied eines Gremiums der Studier | satzung-der-studierendenschaft § 35 Abs. 1 |

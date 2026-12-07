@@ -111,13 +111,15 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 5) <a id="p5-6"></a>Mitglieder, bei denen ein Grund nach [§ 8 Absatz 1](#p6a-1) vorliegt, können verlangen, an Sitzungen ihres Gremiums in elektronischer Kommunikation teilzunehmen. Das Verlangen ist der Leitung des Gremiums spätestens 2 Tage vor der Sitzung in Textform mitzuteilen. Angaben zur Art der Einschränkung und Nachweise werden nicht verlangt. Die Leitung stellt sicher, dass zugeschaltete Mitglieder an Beratung und Abstimmung teilnehmen können. Absatz 3 bleibt unberührt.
 
-### § 7 Bekanntgabe von Beschlüssen  <a id="p6"></a>
+### § 7 Bekanntgaben  <a id="p6"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p06-bekanntgabe-von-beschluessen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p06-bekanntgabe-von-beschluessen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 1) <a id="p6-1"></a>Satzungen und Ordnungen der Studierendenschaft bedürfen zu ihrer Rechtswirksamkeit der amtlichen Bekanntmachung in den Amtlichen Bekanntmachungen der Hochschule Niederrhein.
 
-2) <a id="p6-2"></a>Organbeschlüsse sind digital zu dokumentieren und dauerhaft abrufbar zu archivieren. Die Veröffentlichung erfolgt über die allgemein zugänglichen und aktiv beworbenen Informationskanäle des beschlussfassenden Organs. Entsprechendes gilt für die Fachschaften.
+2) <a id="p6-2"></a>Organbeschlüsse sind digital zu dokumentieren und für mindestens 5 Jahre abrufbar zu archivieren. Die Veröffentlichung erfolgt über die allgemein zugänglichen und aktiv beworbenen Informationskanäle des beschlussfassenden Organs. Entsprechendes gilt für die Fachschaften.
+
+3) <a id="p6-3"></a>Einladungen und Tagesordnungen sind den Mitgliedern des jeweils vertretenen Personenkreises zugänglich zu machen – bei Organen der gesamten Studierendenschaft gegenüber allen Studierenden, bei Gliederungen oder Fachschaften gegenüber allen Mitgliedern der jeweiligen Gliederung oder Fachschaft.
 
 ### § 8 Ruhen von Mandat und Amt bei eingeschränkter Teilhabe  <a id="p6a"></a>
 
