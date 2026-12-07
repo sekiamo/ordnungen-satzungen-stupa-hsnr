@@ -11,3 +11,4 @@
    3. Beschlussfassung über den Haushaltsplan und Kontrolle seiner Ausführung.
 
 3) <a id="p7-3"></a>Das StuPa gibt sich eine Geschäftsordnung. Sitzungen des StuPa sind grundsätzlich hochschulöffentlich.
+4) <a id="p7-3"></a>Empfehlungen und Stellungnahmen der Studierendenschaft sind nur mittels StuPa Beschluss wirksam
