@@ -19,7 +19,7 @@
 | satzung-der-studierendenschaft § 17 (`p10a`) | ### § # Ausschüsse 1) Zur fachlichen Entlastung bildet das StuPa Aussc | satzung-der-studierendenschaft § 19 Abs. 2 |
 | satzung-der-studierendenschaft § 17 Abs. 2 (`p10a-2`) | Die Mitglieder der Ausschüsse werden von den Fraktionen des StuPa bena | satzung-der-studierendenschaft § 9 Abs. 2 |
 | satzung-der-studierendenschaft § 22 Abs. 4 (`p13-4`) | Ein Antrag auf Abwahl kann nur als ordentlicher Antrag gestellt werden | satzung-der-studierendenschaft § 24 Abs. 2 |
-| satzung-der-studierendenschaft § 22 Abs. 5 (`p13-5`) | Der Antrag auf Abwahl ist zu begründen. Die betroffene Person erhält v | satzung-der-studierendenschaft § 24 Abs. 2 |
+| satzung-der-studierendenschaft #p13-5 (`p13-5`) |  | satzung-der-studierendenschaft § 24 Abs. 2 |
 
 ## Verweise im Fließtext (nicht automatisch geprüft)
 
