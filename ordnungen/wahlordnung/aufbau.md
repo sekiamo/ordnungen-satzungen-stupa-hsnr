@@ -6,7 +6,7 @@
 
 - [Eingangsformel](00-eingangsformel.md)
 
-## Teil 1 Allgemeines
+## Abschnitt 1 Allgemeines
 
 - [§ 1 Geltungsbereich, Grundsätze der Wahl und Art der Stimmabgabe](p01-geltungsbereich-grundsaetze-der-wahl-und-art-der-stimmab.md)
 - [§ 2 Wahlberechtigte und Wählbarkeit](p02-wahlberechtigte-und-waehlbarkeit.md)
@@ -14,13 +14,13 @@
 - [§ 4 Wahlorgane](p04-wahlorgane.md)
 - [§ 5 Verwaltungshilfe durch die Hochschule](p05-verwaltungshilfe-durch-die-hochschule.md)
 
-## Teil 2 Wahlausschuss und Wahlleitung
+## Abschnitt 2 Wahlausschuss und Wahlleitung
 
 - [§ 6 Wahlausschuss](p06-wahlausschuss.md)
 - [§ 7 Wahlleitung](p07-wahlleiterin-oder-wahlleiter.md)
 - [§ 8 Einberufung des Wahlausschusses](p08-einberufung-des-wahlausschusses.md)
 
-## Teil 3 Wahl zum Studierendenparlament
+## Abschnitt 3 Wahl zum Studierendenparlament
 
 - [§ 9 Sitzverteilung](p09-sitzverteilung.md)
 - [§ 10 Wahlausschreiben](p10-wahlausschreiben.md)
@@ -42,22 +42,22 @@
 - [§ 26 Wahlprüfung](p27-wahlpruefung.md)
 - [§ 27 Nachrücken](p28-nachruecken-von-kandidaten.md)
 
-## Teil 4 Wahl des Präsidiums des Studierendenparlaments
+## Abschnitt 4 Wahl des Präsidiums des Studierendenparlaments
 
 - [§ 28 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
 
-## Teil 5 Wahl des AStA-Vorstands und der Leitung des Finanzreferats
+## Abschnitt 5 Wahl des AStA-Vorstands und der Leitung des Finanzreferats
 
 - [§ 29 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
 
-## Teil 6 Wahlen zu den Fachschaftsräten
+## Abschnitt 6 Wahlen zu den Fachschaftsräten
 
 - [§ 30 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
-## Teil 7 Urabstimmung
+## Abschnitt 7 Urabstimmung
 
 - [§ 31 Durchführung der Urabstimmung](p33a-urabstimmung.md)
 
-## Teil 8 Schlussbestimmungen
+## Abschnitt 8 Schlussbestimmungen
 
 - [§ 32 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)

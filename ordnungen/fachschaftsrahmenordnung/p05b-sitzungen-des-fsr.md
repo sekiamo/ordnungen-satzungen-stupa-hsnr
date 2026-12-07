@@ -8,4 +8,4 @@
 
 4) <a id="p5b-4"></a>Über jede Sitzung wird ein Beschlussprotokoll angefertigt und in der Fachschaft veröffentlicht.
 
-5) <a id="p5b-5"></a>Für digitale Sitzungen, Umlaufbeschlüsse, das Ruhen eines Amtes, Nachbesetzungen, Befangenheit und Barrierefreiheit gelten die Regeln für alle Gremien in [§ 6](../../satzung/satzung-der-studierendenschaft.md#p5) bis [§ 10](../../satzung/satzung-der-studierendenschaft.md#p6e) der Satzung und in Teil 2 der [Geschäftsordnung des StuPa](../geschaeftsordnung-stupa.md).
+5) <a id="p5b-5"></a>Für digitale Sitzungen, Umlaufbeschlüsse, das Ruhen eines Amtes, Nachbesetzungen, Befangenheit und Barrierefreiheit gelten die Regeln für alle Gremien in [§ 6](../../satzung/satzung-der-studierendenschaft.md#p5) bis [§ 10](../../satzung/satzung-der-studierendenschaft.md#p6e) der Satzung und in Abschnitt 2 der [Geschäftsordnung des StuPa](../geschaeftsordnung-stupa.md).

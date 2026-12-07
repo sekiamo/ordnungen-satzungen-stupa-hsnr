@@ -8,7 +8,7 @@
 
 - [Präambel](00-praeambel.md)
 
-## Teil 1 Allgemeine Bestimmungen
+## Abschnitt 1 Allgemeine Bestimmungen
 
 - [§ 1 Rechtsstellung und Mitgliedschaft](p01-rechtsstellung-und-mitgliedschaft.md)
 - [§ 2 Aufgaben der Studierendenschaft](p02-aufgaben-der-studierendenschaft.md)
@@ -21,7 +21,7 @@
 - [§ 9 Kooptation](p06b-kooptation.md)
 - [§ 10 Ausscheiden aus Gremien](p06e-ausscheiden.md)
 
-## Teil 2 Das Studierendenparlament
+## Abschnitt 2 Das Studierendenparlament
 
 - [§ 11 Rechtsstellung und Aufgaben des StuPa](p07-rechtsstellung-und-aufgaben.md)
 - [§ 12 Zusammensetzung und Wahl des StuPa](p08-zusammensetzung-und-wahl.md)
@@ -32,7 +32,7 @@
 - [§ 17 Einberufung und Beschlussfassung des StuPa](p10b-einberufung-und-beschlussfassung-des-stupa.md)
 - [§ 18 Rechte der Minderheit im StuPa](p10c-rechte-der-minderheit-im-stupa.md)
 
-## Teil 3 Allgemeiner Studierendenausschuss (AStA)
+## Abschnitt 3 Allgemeiner Studierendenausschuss (AStA)
 
 - [§ 19 Rechtsstellung, Aufgaben und Beschlussfassung des AStA](p11-rechtsstellung-aufgaben-und-beschlussfassung.md)
 - [§ 20 Zusammensetzung des AStA](p12-zusammensetzung.md)
@@ -40,26 +40,26 @@
 - [§ 22 Referierende](p14-referierende.md)
 - [§ 23 Finanzreferat](p15-finanzreferat.md)
 
-## Teil 4 Unmittelbare studentische Teilhabe
+## Abschnitt 4 Unmittelbare studentische Teilhabe
 
 - [§ 24 Urabstimmung](p16-urabstimmung.md)
 - [§ 25 Vollversammlung](p17-vollversammlung.md)
 
-## Teil 5 Interessenvertretung und studentisches Engagement
+## Abschnitt 5 Interessenvertretung und studentisches Engagement
 
 - [§ 26 Autonome Referate](p18-autonome-referate.md)
 
-## Teil 6 Fachschaften
+## Abschnitt 6 Fachschaften
 
 - [§ 27 Organe der Fachschaften](p20-gliederung-und-organe.md)
 - [§ 28 Mittel der Fachschaften](p20a-mittel-der-fachschaften.md)
 
-## Teil 7 Haushalts- und Kassenwesen
+## Abschnitt 7 Haushalts- und Kassenwesen
 
 - [§ 29 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
 - [§ 30 Aufstellung des Haushaltsplans](p22a-haushaltsplan.md)
 
-## Teil 8 Schlussbestimmungen
+## Abschnitt 8 Schlussbestimmungen
 
 - [§ 31 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
 - [§ 32 Satzungsänderung](p24-satzungsaenderung.md)

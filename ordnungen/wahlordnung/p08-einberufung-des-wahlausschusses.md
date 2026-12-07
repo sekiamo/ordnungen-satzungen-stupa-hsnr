@@ -1,6 +1,6 @@
 ### § 8 Einberufung des Wahlausschusses  <a id="p8"></a>
 
-1) <a id="p8-1"></a>Die Mitglieder des Wahlausschusses und die Fachschaftsräte werden zur konstituierenden Sitzung durch das Präsidium des Studierendenparlaments eingeladen. Das Präsidium leitet die konstituierende Sitzung bis zur Wahl der Wahlleitung. Die Ladungsfrist beträgt eine Woche.
+1) <a id="p8-1"></a>Die Mitglieder des Wahlausschusses und die Fachschaftsräte werden zur konstituierenden Sitzung durch das Präsidium des Studierendenparlaments eingeladen. Das Präsidium leitet die konstituierende Sitzung bis zur Wahl der Wahlleitung. Die Ladungsfrist beträgt 1 Woche.
 
 2) <a id="p8-2"></a>Die weiteren Sitzungen des Wahlausschusses sind durch die Wahlleitung vorzubereiten, einzuberufen und zu leiten. Die Ladungsfrist beträgt 2 Tage. Der Wahlausschuss tagt öffentlich.
 

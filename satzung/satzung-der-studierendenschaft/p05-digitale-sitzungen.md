@@ -12,4 +12,4 @@
 
 6) <a id="p5-5"></a>Satzung, Ordnungen und Haushaltsplan werden nicht im Umlaufverfahren beschlossen.
 
-7) <a id="p5-6"></a>Mitglieder, bei denen ein Grund nach [§ 8 Absatz 1](p06a-ruhen-von-mandat-und-amt-bei-eingeschraenkter-teilhabe.md#p6a-1) vorliegt, können verlangen, an Sitzungen ihres Gremiums in elektronischer Kommunikation teilzunehmen. Absatz 5 bleibt unberührt.
+7) <a id="p5-6"></a>Mitglieder, bei denen ein Grund nach [§ 8 Absatz 1](p06a-ruhen-von-mandat-und-amt-bei-eingeschraenkter-teilhabe.md#p6a-1) vorliegt, können verlangen, an Sitzungen ihres Gremiums in elektronischer Kommunikation teilzunehmen. Für Sitzungen nach Absatz 5 gilt dies nicht.
