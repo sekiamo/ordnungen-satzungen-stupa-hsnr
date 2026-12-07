@@ -388,7 +388,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p33-wahl-der-fachschaftsraete.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p33-wahl-der-fachschaftsraete.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-<a id="p33-1"></a>Für die Wahl und Sitzverteilung der Fachschaftsräte gelten die Vorschriften über die Wahl und Sitzverteilung des Studierendenparlaments entsprechend. Die Wahl des Vorsitzes, der Stellvertretung und der Leitung des Finanzreferats durch den Fachschaftsrat und dessen konstituierende Sitzung regelt [§ 5](fachschaftsrahmenordnung.md#p5) der Fachschaftsrahmenordnung. Die Zahl der zu wählenden Mitglieder ergibt sich aus [§ 27 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p20-3) der Satzung.
+<a id="p33-1"></a>Für die Wahl und Sitzverteilung der Fachschaftsräte gelten die Vorschriften über die Wahl und Sitzverteilung des Studierendenparlaments entsprechend. Die Wahl des Vorsitzes, der Stellvertretung und der Leitung des Finanzreferats durch den Fachschaftsrat und dessen konstituierende Sitzung regelt [§ 6](fachschaftsrahmenordnung.md#p5a) der Fachschaftsrahmenordnung. Die Zahl der zu wählenden Mitglieder ergibt sich aus [§ 27 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p20-3) der Satzung.
 
 ## VII Urabstimmung
 

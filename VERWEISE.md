@@ -2,27 +2,22 @@
 
 > **Automatisch erzeugt – bitte nicht bearbeiten.** Die Liste entsteht bei jedem Push aus `tools/check_verweise.py --write-liste`. Sie zeigt, wer auf welchen Paragraphen/Absatz verweist. Wird ein hier gelistetes Ziel geändert, schlägt die Prüfung Alarm (siehe TECHNIK.md, Abschnitt „Querverweise prüfen“).
 
-132 Verweise mit Link, 10 Verweise im Fließtext.
+118 Verweise mit Link, 9 Verweise im Fließtext.
 
 ## Verweise mit Link, nach Ziel
 
 | Ziel | Textauszug | Verwiesen von |
 |---|---|---|
-| fachschaftsrahmenordnung § 5 (`p5`) | ### § # Stellung, Zusammensetzung und Wahl des Fachschaftsrats (FSR) 1 | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>wahlordnung § 30 |
-| fachschaftsrahmenordnung § 6 (`p5a`) | ### § # Konstituierung und Vorstand des FSR 1) Der bisherige Vorsitz l | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
-| fachschaftsrahmenordnung § 7 (`p5b`) | ### § # Sitzungen und Beschlüsse des FSR 1) Die Sitzungen des FSR find | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
-| fachschaftsrahmenordnung § 8 (`p6`) | ### § # Die Fachschaftsrätekonferenz (FSRK) 1) Zur Förderung der Kommu | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
-| fachschaftsrahmenordnung § 9 (`p7`) | ### § # Selbstbewirtschaftungsmittel und Haushaltsführung 1) Jede Fach | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
-| fachschaftsrahmenordnung § 10 (`p8`) | ### § # Das Finanzreferat der Fachschaft 1) Die Leitung des Finanzrefe | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>finanzordnung § 15 Abs. 4 |
-| fachschaftsrahmenordnung § 11 (`p9`) | ### § # Kassenprüfung und Rechenschaftsbericht 1) Am Ende des Haushalt | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>finanzordnung § 15 Abs. 4 |
-| finanzordnung § 3 (`p3`) | ### § # Haushaltsjahr Das Haushaltsjahr der Studierendenschaft richtet | fachschaftsrahmenordnung § 9 Abs. 5 |
-| finanzordnung § 12 (`p12`) | ### § # Aufwandsentschädigungen 1) Mitgliedern der Studierendenschaft, | fachschaftsrahmenordnung § 9 Abs. 6 |
-| finanzordnung § 15 (`p14`) | ### § # Mittel der Fachschaften 1) Vom Haushaltsansatz für die Zuweisu | fachschaftsrahmenordnung § 9 Abs. 1<br>fachschaftsrahmenordnung § 9 Abs. 5 |
-| geschaeftsordnung-stupa § 2 (`p2`) | ### § # Umlaufverfahren 1) Das Umlaufverfahren nach § # Absatz 2 der S | fachschaftsrahmenordnung § 7 Abs. 4 |
-| geschaeftsordnung-stupa § 6 (`p6`) | ### § # Barrierefreiheit der Sitzungen Jede Einladung nennt den barrie | fachschaftsrahmenordnung § 7 Abs. 2 |
-| geschaeftsordnung-stupa § 7 (`p7`) | ### § # Amtsübergabe 1) Wer ein Amt in einem Gremium der Studierendens | fachschaftsrahmenordnung § 6 Abs. 5 |
-| geschaeftsordnung-stupa § 8 (`p8`) | ### § # Mindestinhalt des Protokolls Das Protokoll jeder Sitzung eines | fachschaftsrahmenordnung § 7 Abs. 5 |
-| geschaeftsordnung-stupa § 9 (`p8a`) | ### § # Mitwirkungsverbot bei persönlicher Betroffenheit 1) Ein Mitgli | fachschaftsrahmenordnung § 7 Abs. 6 |
+| fachschaftsrahmenordnung § 5 (`p5`) | ### § # Fachschaftsrat (FSR) 1) Der FSR führt die Geschäfte der Fachsc | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
+| fachschaftsrahmenordnung § 6 (`p5a`) | ### § # Erste Sitzung und Wahl des Vorstands 1) Der bisherige Vorsitz  | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>wahlordnung § 30 |
+| fachschaftsrahmenordnung § 7 (`p5b`) | ### § # Sitzungen des FSR 1) Der FSR tagt regelmäßig. Seine Sitzungen  | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
+| fachschaftsrahmenordnung § 8 (`p6`) | ### § # Fachschaftsrätekonferenz (FSRK) 1) In der Fachschaftsrätekonfe | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
+| fachschaftsrahmenordnung § 9 (`p7`) | ### § # Geld der Fachschaft 1) Jede Fachschaft erhält jedes Jahr Geld  | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
+| fachschaftsrahmenordnung § 10 (`p8`) | ### § # Finanzreferat der Fachschaft 1) Die Leitung des Finanzreferats | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>finanzordnung § 15 Abs. 4 |
+| fachschaftsrahmenordnung § 11 (`p9`) | ### § # Rechenschaftsbericht und Kassenprüfung 1) Nach Ende des Hausha | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>finanzordnung § 15 Abs. 4 |
+| finanzordnung § 12 (`p12`) | ### § # Aufwandsentschädigungen 1) Mitgliedern der Studierendenschaft, | fachschaftsrahmenordnung § 9 Abs. 4 |
+| finanzordnung § 15 (`p14`) | ### § # Mittel der Fachschaften 1) Vom Haushaltsansatz für die Zuweisu | fachschaftsrahmenordnung § 9 Abs. 1<br>fachschaftsrahmenordnung § 9 Abs. 4 |
+| geschaeftsordnung-stupa § 7 (`p7`) | ### § # Amtsübergabe 1) Wer ein Amt in einem Gremium der Studierendens | fachschaftsrahmenordnung § 6 Abs. 4 |
 | geschaeftsordnung-stupa § 13 Abs. 2 (`p11-2`) | Das Präsidium besteht aus einem vorsitzenden Mitglied, einem ersten un | wahlordnung § 28 Abs. 1 |
 | geschaeftsordnung-stupa § 14 Abs. 2 (`p12-2`) | Die Mitglieder des Präsidiums üben ihr Amt unparteiisch aus. Während i | geschaeftsordnung-stupa § 23 Abs. 1 |
 | geschaeftsordnung-stupa § 16 (`p14`) | ### § # Einspruch gegen Ermessensentscheidungen Gegen eine Ermessensen | geschaeftsordnung-stupa § 17 Abs. 4<br>geschaeftsordnung-stupa § 20 Abs. 2<br>geschaeftsordnung-stupa § 31<br>geschaeftsordnung-stupa § 36 Abs. 3 |
@@ -33,21 +28,17 @@
 | geschaeftsordnung-stupa § 33 Abs. 2 (`p31-2`) | Anträge bedürfen der Textform und sind dem Präsidium spätestens 6 Tage | geschaeftsordnung-stupa § 25 Abs. 2<br>geschaeftsordnung-stupa § 34 Abs. 1 |
 | geschaeftsordnung-stupa § 41 Abs. 1 (`p39-1`) | Anträge zur Geschäftsordnung sind insbesondere 1. der Antrag auf Schlu | geschaeftsordnung-stupa § 32 Abs. 1<br>geschaeftsordnung-stupa § 32 Abs. 5<br>geschaeftsordnung-stupa § 40 Abs. 5 |
 | geschaeftsordnung-stupa § 42 (`p40`) | ### § # Inhalt des Protokolls 1) Über jede Sitzung wird ein Protokoll  | geschaeftsordnung-stupa § 8 |
-| satzung-der-studierendenschaft § 1 Abs. 3 (`p1-3`) | Die Studierendenschaft gliedert sich in Fachschaften entsprechend der  | fachschaftsrahmenordnung § 1 Abs. 1 |
 | satzung-der-studierendenschaft § 5 (`p4a`) | ### § # Mehrheiten 1) Die Gremien der Studierendenschaft beschließen m | fachschaftsrahmenordnung § 7 Abs. 3 |
 | satzung-der-studierendenschaft § 5 Abs. 2 (`p4a-2`) | In dieser Satzung und in den Ordnungen der Studierendenschaft bedeutet | geschaeftsordnung-stupa § 35 Abs. 2 |
 | satzung-der-studierendenschaft § 5 Abs. 4 (`p4a-4`) | Soweit nichts anderes bestimmt ist, ist ein Gremium beschlussfähig, we | geschaeftsordnung-stupa § 28 Abs. 1 |
-| satzung-der-studierendenschaft § 6 (`p5`) | ### § # Digitale Sitzungen 1) Alle Gremien der Studierendenschaft dürf | fachschaftsrahmenordnung § 7 Abs. 4<br>geschaeftsordnung-stupa § 10 Abs. 1 |
+| satzung-der-studierendenschaft § 6 (`p5`) | ### § # Digitale Sitzungen 1) Alle Gremien der Studierendenschaft dürf | fachschaftsrahmenordnung § 7 Abs. 5<br>geschaeftsordnung-stupa § 10 Abs. 1 |
 | satzung-der-studierendenschaft § 6 Abs. 2 (`p5-2`) | Beschlüsse können, soweit nicht anders geregelt, auch in elektronische | geschaeftsordnung-stupa § 2 Abs. 1 |
 | satzung-der-studierendenschaft § 6 Abs. 7 (`p5-6`) | Mitglieder, bei denen ein Grund nach § # Absatz 1 vorliegt, können ver | geschaeftsordnung-stupa § 3 Abs. 1<br>geschaeftsordnung-stupa § 6 |
-| satzung-der-studierendenschaft § 7 Abs. 2 (`p6-2`) | Organbeschlüsse sind digital zu dokumentieren und für mindestens 5 Jah | fachschaftsrahmenordnung § 7 Abs. 5 |
-| satzung-der-studierendenschaft § 7 Abs. 3 (`p6-3`) | Einladungen und Tagesordnungen sind den Mitgliedern des jeweils vertre | fachschaftsrahmenordnung § 7 Abs. 2 |
-| satzung-der-studierendenschaft § 8 (`p6a`) | ### § # Ruhen von Mandat und Amt bei eingeschränkter Teilhabe 1) Mitgl | fachschaftsrahmenordnung § 7 Abs. 6<br>finanzordnung § 12 Abs. 10<br>geschaeftsordnung-stupa § 4 Abs. 1 |
+| satzung-der-studierendenschaft § 8 (`p6a`) | ### § # Ruhen von Mandat und Amt bei eingeschränkter Teilhabe 1) Mitgl | finanzordnung § 12 Abs. 10<br>geschaeftsordnung-stupa § 4 Abs. 1 |
 | satzung-der-studierendenschaft § 8 Abs. 1 (`p6a-1`) | Mitglieder der Gremien der Studierendenschaft können ihr Mandat oder A | satzung-der-studierendenschaft § 6 Abs. 7 |
-| satzung-der-studierendenschaft § 9 (`p6b`) | ### § # Kooptation 1) Scheidet ein Mitglied eines Gremiums der Studier | fachschaftsrahmenordnung § 7 Abs. 6<br>geschaeftsordnung-stupa § 12 Abs. 1<br>geschaeftsordnung-stupa § 5 Abs. 1<br>satzung-der-studierendenschaft § 10 Abs. 3<br>wahlordnung § 27 Abs. 2 |
-| satzung-der-studierendenschaft § 10 (`p6e`) | ### § # Ausscheiden aus Gremien 1) Ein Mitglied scheidet aus einem Gre | fachschaftsrahmenordnung § 7 Abs. 6 |
+| satzung-der-studierendenschaft § 9 (`p6b`) | ### § # Kooptation 1) Scheidet ein Mitglied eines Gremiums der Studier | geschaeftsordnung-stupa § 12 Abs. 1<br>geschaeftsordnung-stupa § 5 Abs. 1<br>satzung-der-studierendenschaft § 10 Abs. 3<br>wahlordnung § 27 Abs. 2 |
+| satzung-der-studierendenschaft § 10 (`p6e`) | ### § # Ausscheiden aus Gremien 1) Ein Mitglied scheidet aus einem Gre | fachschaftsrahmenordnung § 7 Abs. 5 |
 | satzung-der-studierendenschaft § 11 Abs. 3 (`p7-3`) | Das StuPa gibt sich eine Geschäftsordnung. Sitzungen des StuPa sind ho | geschaeftsordnung-stupa (00-eingangsformel.md) |
-| satzung-der-studierendenschaft § 12 Abs. 5 (`p8-3`) | Als beratende Mitglieder gehören dem StuPa an: 1. jeweils ein von den  | fachschaftsrahmenordnung § 5 Abs. 4 |
 | satzung-der-studierendenschaft § 13 Abs. 1 (`p9-1`) | Mitglieder des AStA können keine stimmberechtigten Mitglieder des StuP | satzung-der-studierendenschaft § 8 Abs. 2 |
 | satzung-der-studierendenschaft § 13 Abs. 2 (`p9-2`) | Ruht das Mandat einer Person, verliert diese für den entsprechenden Ze | satzung-der-studierendenschaft § 8 Abs. 3<br>wahlordnung § 27 Abs. 3 |
 | satzung-der-studierendenschaft § 14 (`p9a`) | ### § # Vertretung in einzelnen Sitzungen 1) Ist ein stimmberechtigtes | geschaeftsordnung-stupa § 35 Abs. 1<br>wahlordnung § 27 Abs. 3 |
@@ -70,12 +61,10 @@
 | satzung-der-studierendenschaft § 24 Abs. 2 (`p16-2`) | Eine Urabstimmung wird unter Nennung des Abstimmungsgegenstands veranl | fachschaftsrahmenordnung (00-anhang-uebersicht.md)<br>wahlordnung § 31 Abs. 2<br>wahlordnung § 31 Abs. 3 |
 | satzung-der-studierendenschaft § 24 Abs. 3 (`p16-5`) | Beschlüsse der Urabstimmung sind für das StuPa und den AStA bindend, w | wahlordnung § 31 Abs. 6 |
 | satzung-der-studierendenschaft § 25 Abs. 2 (`p17-2`) | Sie wird einberufen: 1. auf Beschluss des StuPa, 2. auf Antrag von 5 P | fachschaftsrahmenordnung (00-anhang-uebersicht.md) |
-| satzung-der-studierendenschaft § 27 Abs. 1 (`p20-2`) | Organe der Fachschaft sind die Fachschaftsvollversammlung (FSVV) und d | fachschaftsrahmenordnung § 3 |
-| satzung-der-studierendenschaft § 27 Abs. 3 (`p20-3`) | Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weitere | fachschaftsrahmenordnung § 5 Abs. 2<br>wahlordnung § 30 |
-| satzung-der-studierendenschaft § 27 Abs. 2 (`p20-5`) | Die FSVV ist das höchste beschlussfassende Organ der Fachschaft. Ihr g | fachschaftsrahmenordnung § 4 Abs. 5 |
-| satzung-der-studierendenschaft § 27 Abs. 4 (`p20-6`) | Die Mitglieder des FSR werden von den Mitgliedern der Fachschaft in al | fachschaftsrahmenordnung § 5 Abs. 3 |
-| satzung-der-studierendenschaft § 28 Abs. 1 (`p20a-1`) | Der Haushaltsplan der Studierendenschaft weist für jede Fachschaft ein | fachschaftsrahmenordnung § 9 Abs. 1<br>finanzordnung § 15 Abs. 1 |
-| satzung-der-studierendenschaft § 28 Abs. 2 (`p20a-2`) | Die Zuweisungen werden den Fachschaften nach § # Absatz 2 HG als Selbs | fachschaftsrahmenordnung § 9 Abs. 2 |
+| satzung-der-studierendenschaft § 27 Abs. 3 (`p20-3`) | Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weitere | wahlordnung § 30 |
+| satzung-der-studierendenschaft § 27 Abs. 2 (`p20-5`) | Die FSVV ist das höchste beschlussfassende Organ der Fachschaft. Ihr g | fachschaftsrahmenordnung § 4 Abs. 3 |
+| satzung-der-studierendenschaft § 28 Abs. 1 (`p20a-1`) | Der Haushaltsplan der Studierendenschaft weist für jede Fachschaft ein | finanzordnung § 15 Abs. 1 |
+| satzung-der-studierendenschaft § 28 Abs. 2 (`p20a-2`) | Die Zuweisungen werden den Fachschaften nach § # Absatz 2 HG als Selbs | fachschaftsrahmenordnung § 10 Abs. 1 |
 | satzung-der-studierendenschaft § 28 Abs. 3 (`p20a-5`) | Im Rahmen ihrer Mittel kann die Fachschaft für die Studierendenschaft  | fachschaftsrahmenordnung § 9 Abs. 3 |
 | satzung-der-studierendenschaft § 30 Abs. 1 (`p22a-1`) | Der AStA stellt den Entwurf des Haushaltsplans und seiner Nachträge au | finanzordnung § 5 Abs. 1 |
 | satzung-der-studierendenschaft § 31 Abs. 3 (`p23-4`) | Teil 2 der Geschäftsordnung des StuPa gilt für alle Gremien der Studie | geschaeftsordnung-stupa § 1 Abs. 2 |
@@ -101,7 +90,6 @@ Diese Verweise sind nur Text („§ 5 Abs. 2“). Sie werden nur als Hinweis gep
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 56 Absatz 1 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
 | satzung-der-studierendenschaft § 28 Abs. 2 | § 7 | satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md:5 |
 | fachschaftsrahmenordnung (00-eingangsformel.md) | § 56 Absatz 1 | ordnungen/fachschaftsrahmenordnung/00-eingangsformel.md:1 |
-| fachschaftsrahmenordnung § 9 Abs. 2 | § 7 | ordnungen/fachschaftsrahmenordnung/p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md:5 |
 | finanzordnung (00-eingangsformel.md) | § 57 | ordnungen/finanzordnung/00-eingangsformel.md:1 |
 | geschaeftsordnung-stupa § 4 Abs. 1 | § 8 Absatz 1 (satzung-der-studierendenschaft) | ordnungen/geschaeftsordnung-stupa/p04-verfahren-beim-ruhen-von-mandat-und-amt.md:3 |
 | geschaeftsordnung-stupa § 7 Abs. 4 | § 2 Absatz 5 | ordnungen/geschaeftsordnung-stupa/p07-amtsuebergabe.md:15 |
