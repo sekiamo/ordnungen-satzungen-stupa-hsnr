@@ -114,6 +114,7 @@ class Anchor:
     def __init__(self, doc, aid, kind, rel, line, number, digest, excerpt):
         self.doc, self.id, self.kind, self.rel, self.line = doc, aid, kind, rel, line
         self.number, self.digest, self.excerpt = number, digest, excerpt
+        self.pos = None  # Absatznummer nach Position im Text ("3)"), nicht nach Anker-ID
 
 
 class Model:
@@ -189,6 +190,9 @@ class Model:
                 line = s + 1 + block.count(NL, 0, m.start())
                 excerpt = norm_text(seg)[:90]
                 a = Anchor(doc, aid, kind, rel, line, number, sha(seg), excerpt)
+                pm = re.search(r'(?:^|\n)[ \t]*(\d+)\)[ \t]*$', block[:m.start()])
+                if pm:
+                    a.pos = pm.group(1)
                 if (doc, aid) in self.anchors:
                     self.dups.append((self.anchors[(doc, aid)], a))
                 else:
@@ -257,7 +261,9 @@ class Model:
         s = f'{doc} § {a.number}' if a.number else f'{doc} #{aid}'
         m = ABS_ID.match(aid)
         if a.kind == 'abs' and m:
-            s += f' Abs. {m.group(2)}'
+            # Position im Text zaehlt ("3)"); ohne Nummer (einziger Absatz) keine Angabe
+            if a.pos:
+                s += f' Abs. {a.pos}'
         return s
 
     def referrer(self, ref):

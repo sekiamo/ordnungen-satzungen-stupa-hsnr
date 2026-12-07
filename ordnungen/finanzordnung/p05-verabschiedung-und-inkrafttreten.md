@@ -2,7 +2,7 @@
 
 1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
 
-2) <a id="p5-2"></a>Das StuPa beschließt den Haushaltsplan nach Beratung der Stellungnahme des Haushaltsausschusses mit der einfachen Mehrheit seiner Mitglieder.
+2) <a id="p5-2"></a>Das StuPa beschließt den Haushaltsplan nach Beratung der Stellungnahme des Haushaltsausschusses mit einfacher Mehrheit.
 
 3) <a id="p5-3"></a>Dem Beschluss über den Haushaltsplan geht mindestens eine Lesung im Parlament voraus.
 

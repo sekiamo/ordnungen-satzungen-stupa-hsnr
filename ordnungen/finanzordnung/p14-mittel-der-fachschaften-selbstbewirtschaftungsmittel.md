@@ -1,4 +1,4 @@
-### § 14 Mittel der Fachschaften (Selbstbewirtschaftungsmittel) <a id="p14"></a>
+### § 14 Mittel der Fachschaften <a id="p14"></a>
 
 1) <a id="p14-1"></a>Der Haushaltsplan weist Zuweisungen für die Fachschaften aus. Diese berechnen sich aus einem fixen Sockelbetrag sowie einem variablen, an die Studierendenzahl des jeweiligen Fachbereichs gekoppelten Pro-Kopf-Betrag.
 
@@ -11,3 +11,5 @@
 5) <a id="p14-5"></a>Jede Fachschaft hat ein Finanzreferat der Fachschaft nach der Fachschaftsrahmenordnung. Dieses führt über die Ein- und Auszahlungen der Fachschaft genau Buch (Kassenbuch) und belegt alle Buchungen.
 
 6) <a id="p14-6"></a>Nach Abschluss des Haushaltsjahres reicht jede Fachschaft dem Haushaltsausschuss einen eigenen Rechenschaftsbericht zur Prüfung ein.
+
+7) <a id="p14-7"></a>Für Mittel, die am Ende des Haushaltsjahres nicht verbraucht sind, gelten die Vorschriften der Satzung über die Mittel der Fachschaften.

@@ -3,6 +3,8 @@
 > Jeder Paragraph liegt hier als eigene Datei. Diese Datei legt Reihenfolge und Teil-Überschriften fest. Der lesbare Gesamttext ist [finanzordnung.md](../finanzordnung.md) und wird automatisch aus diesen Dateien erzeugt – bitte nur hier arbeiten.
 
 
+- [Eingangsformel](00-eingangsformel.md)
+
 ## Teil 1 Allgemeines
 
 - [§ 1 Geltungsbereich und Rechtsgrundlage](p01-geltungsbereich-und-rechtsgrundlage.md)
@@ -17,7 +19,7 @@
 ## Teil 3 Ausführung des Haushaltsplans
 
 - [§ 6 Das Finanzreferat](p06-das-finanzreferat.md)
-- [§ 7 Kassenanordnungen (Vier-Augen-Prinzip)](p07-kassenanordnungen-vier-augen-prinzip.md)
+- [§ 7 Kassenanordnungen](p07-kassenanordnungen-vier-augen-prinzip.md)
 - [§ 8 Zustimmungsvorbehalte des Studierendenparlaments](p08-zustimmungsvorbehalte-des-studierendenparlaments.md)
 - [§ 9 Rücklagen](p09-ruecklagen.md)
 
@@ -33,7 +35,7 @@
 
 ## Teil 6 Fachschaften und Initiativen
 
-- [§ 14 Mittel der Fachschaften (Selbstbewirtschaftungsmittel)](p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md)
+- [§ 14 Mittel der Fachschaften](p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md)
 - [§ 15 Förderung studentischer Initiativen](p15-foerderung-studentischer-initiativen.md)
 
 ## Teil 7 Jahresabschluss und Rechnungsprüfung
@@ -44,4 +46,5 @@
 
 ## Teil 8 Schlussbestimmungen
 
-- [§ 19 Änderung und Inkrafttreten](p19-aenderung-und-inkrafttreten.md)
+- [§ 19 Änderung](p19-aenderung-und-inkrafttreten.md)
+- [§ 20 Inkrafttreten](p20-inkrafttreten.md)

@@ -1,15 +1,15 @@
 ### § 2 Aufgaben der Studierendenschaft  <a id="p2"></a>
 
-1) <a id="p2-1"></a>Die Studierendenschaft hat, nach § 53 Absatz 2 HG, insbesondere folgende Aufgaben:
-   1. die fachlichen, wirtschaftlichen und sozialen Belange ihrer Mitglieder in Hochschule und Gesellschaft wahrzunehmen und zu vertreten;
+1) <a id="p2-1"></a>Die Studierendenschaft hat nach § 53 Absatz 2 HG insbesondere folgende Aufgaben:
+   1. die fachlichen, wirtschaftlichen und sozialen Belange ihrer Mitglieder in Hochschule und Gesellschaft wahrzunehmen und zu vertreten,
 
-   2. an der Erfüllung der Aufgaben der Hochschulen, insbesondere durch Stellungnahmen zu hochschul- oder wissenschaftspolitischen Fragen, mitzuwirken;
+   2. an der Erfüllung der Aufgaben der Hochschulen, insbesondere durch Stellungnahmen zu hochschul- oder wissenschaftspolitischen Fragen, mitzuwirken,
 
-   3. auf der Grundlage der verfassungsmäßigen Ordnung die politische Bildung, das staatsbürgerliche Verantwortungsbewusstsein und die Bereitschaft zur aktiven Toleranz ihrer Mitglieder zu fördern;
+   3. auf der Grundlage der verfassungsmäßigen Ordnung die politische Bildung, das staatsbürgerliche Verantwortungsbewusstsein und die Bereitschaft zur aktiven Toleranz ihrer Mitglieder zu fördern,
 
-   4. kulturelle Belange ihrer Mitglieder wahrzunehmen;
+   4. kulturelle Belange ihrer Mitglieder wahrzunehmen,
 
-   5. den Studierendensport zu fördern;
+   5. den Studierendensport zu fördern und
 
    6. überörtliche und internationale Studierendenbeziehungen zu pflegen.
 

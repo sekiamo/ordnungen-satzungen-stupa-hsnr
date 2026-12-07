@@ -1,4 +1,4 @@
-### § 12 Rechtsstellung und Aufgaben  <a id="p7"></a>
+### § 12 Rechtsstellung und Aufgaben des StuPa  <a id="p7"></a>
 
 1) <a id="p7-1"></a>Das StuPa ist das oberste beschlussfassende Organ der Studierendenschaft. Es bringt den Willen der Studierendenschaft zum Ausdruck.
 
@@ -12,4 +12,5 @@
 
 3) <a id="p7-3"></a>Das StuPa gibt sich eine Geschäftsordnung. Sitzungen des StuPa sind grundsätzlich hochschulöffentlich.
    
-4) <a id="p7-3"></a>Empfehlungen und Stellungnahmen der Studierendenschaft gemäß der Ordnungen der Hochschule Niederrhein sind nur mittels StuPa Beschluss wirksam.
+
+4) <a id="p7-4"></a>Empfehlungen und Stellungnahmen der Studierendenschaft, die eine Ordnung der Hochschule Niederrhein vorsieht, bedürfen eines Beschlusses des StuPa.
