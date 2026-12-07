@@ -46,7 +46,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p05-verabschiedung-und-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p05-verabschiedung-und-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
+1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans, den der AStA nach [§ 30 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p22a-1) der Satzung aufstellt, ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
 
 2) <a id="p5-3"></a>Dem Beschluss über den Haushaltsplan geht mindestens eine Lesung im StuPa voraus.
 
@@ -66,11 +66,13 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p06-das-finanzreferat.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p06-das-finanzreferat.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p6-1"></a>Die Leitung des Finanzreferats ist für die Einhaltung der Bestimmungen dieser Ordnung und der HWVO NRW verantwortlich.
+1) <a id="p6-0"></a>Der AStA führt den Haushaltsplan aus. Die Leitung des Finanzreferats bewirtschaftet die Einnahmen und Ausgaben.
 
-2) <a id="p6-2"></a>Hält die Leitung des Finanzreferats durch die Auswirkungen eines Beschlusses des AStA oder des StuPa die finanziellen Interessen der Studierendenschaft für gefährdet, kann sie verlangen, dass das Gremium erneut über die Angelegenheit an einem anderen Sitzungstag berät (aufschiebendes Veto).
+2) <a id="p6-1"></a>Die Leitung des Finanzreferats ist für die Einhaltung der Bestimmungen dieser Ordnung und der HWVO NRW verantwortlich.
 
-3) <a id="p6-3"></a>Die Leitung des Finanzreferats ist in Angelegenheiten der rechtmäßigen Kassenführung, Buchhaltung und Mittelbewirtschaftung an keine inhaltlichen Weisungen anderer AStA-Mitglieder gebunden.
+3) <a id="p6-2"></a>Hält die Leitung des Finanzreferats durch die Auswirkungen eines Beschlusses des AStA oder des StuPa die finanziellen Interessen der Studierendenschaft für gefährdet, kann sie verlangen, dass das Gremium erneut über die Angelegenheit an einem anderen Sitzungstag berät (aufschiebendes Veto).
+
+4) <a id="p6-3"></a>Die Leitung des Finanzreferats ist in Angelegenheiten der rechtmäßigen Kassenführung, Buchhaltung und Mittelbewirtschaftung an keine inhaltlichen Weisungen anderer AStA-Mitglieder gebunden.
 
 ### § 7 Kassenanordnungen <a id="p7"></a>
 
@@ -90,7 +92,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 2) <a id="p8-2"></a>Angelegenheiten von erheblicher finanzieller Bedeutung bedürfen der vorherigen Zustimmung des StuPa. Als erheblich gelten Einzelausgaben oder Verträge, die einen Wert von 2 500 Euro überschreiten.
 
-3) <a id="p8-3"></a>Verträge mit einer Laufzeit von mehr als 1 Jahr bedürfen der vorherigen Zustimmung des StuPa mit der Mehrheit seiner Mitglieder.
+3) <a id="p8-3"></a>Verträge mit einer Laufzeit von mehr als einem Jahr bedürfen der vorherigen Zustimmung des StuPa mit der Mehrheit seiner Mitglieder.
 
 ### § 9 Rücklagen <a id="p9"></a>
 
@@ -170,15 +172,13 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
+1) <a id="p14-2"></a>Vom Haushaltsansatz für die Zuweisungen an die Fachschaften nach [§ 28 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p20a-1) der Satzung erhält jede Fachschaft einen Sockelbetrag von 1 000 Euro. Der verbleibende Restbetrag des Ansatzes wird proportional zur Anzahl der ordentlichen Studierenden auf die Fachschaften aufgeteilt.
 
 2) <a id="p14-3"></a>Die Berechnung dieser Summe wird den Fachschaften transparent vom Finanzreferat übermittelt.
 
-3) <a id="p14-5"></a>Die Leitung des Finanzreferats der Fachschaft führt über die Ein- und Auszahlungen der Fachschaft genau Buch (Kassenbuch) und belegt alle Buchungen.
+3) <a id="p14-7"></a>Mittel, die am Ende des Haushaltsjahres nicht verbraucht sind, werden nach § 16 Absatz 2 HWVO NRW im folgenden Haushaltsjahr als Einnahme gebucht.
 
-4) <a id="p14-6"></a>Nach Abschluss des Haushaltsjahres reicht jede Fachschaft dem Haushaltsausschuss einen eigenen Rechenschaftsbericht zur Prüfung ein.
-
-5) <a id="p14-7"></a>Mittel, die am Ende des Haushaltsjahres nicht verbraucht sind, werden nach § 16 Absatz 2 HWVO NRW im folgenden Haushaltsjahr als Einnahme gebucht.
+4) <a id="p14-8"></a>Für die Kassenführung und den Rechenschaftsbericht der Fachschaften gelten [§ 10](fachschaftsrahmenordnung.md#p8) und [§ 11](fachschaftsrahmenordnung.md#p9) der Fachschaftsrahmenordnung.
 
 ### § 16 Studentische Hochschulgruppen und Initiativen <a id="p15"></a>
 
@@ -200,7 +200,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p16-rechnungsergebnis.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p16-rechnungsergebnis.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p16-1"></a>Innerhalb von 1 Monat nach Ende des Haushaltsjahres stellt die Kassenverwaltung gemeinsam mit der Leitung des Finanzreferats den Jahresabschluss auf; er ist das Rechnungsergebnis nach § 22 HWVO NRW. Er vergleicht die veranschlagten Ansätze mit den tatsächlichen Ist-Einnahmen und Ist-Ausgaben.
+1) <a id="p16-1"></a>Innerhalb eines Monats nach Ende des Haushaltsjahres stellt die Kassenverwaltung gemeinsam mit der Leitung des Finanzreferats den Jahresabschluss auf; er ist das Rechnungsergebnis nach § 22 HWVO NRW. Er vergleicht die veranschlagten Ansätze mit den tatsächlichen Ist-Einnahmen und Ist-Ausgaben.
 
 2) <a id="p16-2"></a>Der Jahresabschluss wird dem StuPa und dem Haushaltsausschuss unverzüglich übermittelt.
 
@@ -218,7 +218,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p18-entlastung-des-asta.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p18-entlastung-des-asta.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p18-1"></a>Der Jahresabschluss und der Bericht der Kassenprüfung werden dem Haushaltsausschuss des StuPa mindestens 1 Monat vor der Entlastungsbeschlussfassung zur Stellungnahme vorgelegt und mindestens 2 Wochen vor dieser Beschlussfassung hochschulöffentlich bekanntgemacht.
+1) <a id="p18-1"></a>Der Jahresabschluss und der Bericht der Kassenprüfung werden dem Haushaltsausschuss des StuPa mindestens einen Monat vor der Entlastungsbeschlussfassung zur Stellungnahme vorgelegt und mindestens 2 Wochen vor dieser Beschlussfassung hochschulöffentlich bekanntgemacht.
 
 2) <a id="p18-2"></a>Das StuPa entscheidet über die Entlastung des AStA-Vorstands und der Leitung des Finanzreferats für das abgelaufene Haushaltsjahr. Grundlage sind der Jahresabschluss, der Haushaltsplan mit allen Nachträgen und der Bericht der Kassenprüfung. Der Beschluss über die Entlastung bedarf der absoluten Mehrheit der stimmberechtigten Mitglieder des StuPa.
 
@@ -230,13 +230,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 ## Teil 8 Schlussbestimmungen
 
-### § 20 Änderung  <a id="p19"></a>
-
-<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p19-aenderung-und-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p19-aenderung-und-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
-
-<a id="p19-1"></a>Eine Änderung dieser Finanzordnung bedarf der Mehrheit der Mitglieder des StuPa.
-
-### § 21 Inkrafttreten  <a id="p20"></a>
+### § 20 Inkrafttreten  <a id="p20"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p20-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p20-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
