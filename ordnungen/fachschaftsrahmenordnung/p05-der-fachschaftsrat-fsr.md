@@ -18,6 +18,6 @@
 
 6) <a id="p5-5"></a>Der FSR bestimmt eine Person, die als Delegierte an Sitzungen des Studierendenparlaments in Form eines beratenden Mitglieds teilnimmt.
 
-7) <a id="p5-6"></a>Die Sitzungen des FSR sind öffentlich für alle Studierenden des Fachbereichs.
+7) <a id="p5-6"></a>Die Sitzungen des FSR finden regelmäßig statt und sind öffentlich für alle Studierenden des Fachbereichs.
 
 8) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
