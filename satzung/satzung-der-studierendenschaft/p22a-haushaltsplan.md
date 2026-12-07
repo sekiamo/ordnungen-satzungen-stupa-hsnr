@@ -1,4 +1,4 @@
-### § 30 Aufstellung des Haushaltsplans  <a id="p22a"></a>
+### § 31 Aufstellung des Haushaltsplans  <a id="p22a"></a>
 
 1) <a id="p22a-1"></a>Der AStA stellt den Entwurf des Haushaltsplans und seiner Nachträge auf; federführend ist das Finanzreferat.
 

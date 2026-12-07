@@ -37,7 +37,7 @@
 ## Abschnitt 6 Fachschaften und Initiativen
 
 - [§ 15 Mittel der Fachschaften](p14-mittel-der-fachschaften-selbstbewirtschaftungsmittel.md)
-- [§ 16 Hochschulgruppen und Initiativen](p15-foerderung-studentischer-initiativen.md)
+- [§ 16 Förderung von Hochschulgruppen und Initiativen](p15-foerderung-studentischer-initiativen.md)
 
 ## Abschnitt 7 Jahresabschluss und Rechnungsprüfung
 

@@ -1,4 +1,4 @@
-### § 28 Mittel der Fachschaften  <a id="p20a"></a>
+### § 29 Mittel der Fachschaften  <a id="p20a"></a>
 
 1) <a id="p20a-1"></a>Der Haushaltsplan der Studierendenschaft weist für jede Fachschaft eine Zuweisung aus. Sie besteht aus einem Sockelbetrag, der für alle Fachschaften gleich ist, und einem Betrag, der sich nach der Zahl der Studierenden der Fachschaft richtet.
 

@@ -48,20 +48,21 @@
 ## Abschnitt 5 Interessenvertretung und studentisches Engagement
 
 - [§ 26 Autonome Referate](p18-autonome-referate.md)
+- [§ 27 Hochschulgruppen und Initiativen](p18a-hochschulgruppen-und-initiativen.md)
 
 ## Abschnitt 6 Fachschaften
 
-- [§ 27 Organe der Fachschaften](p20-gliederung-und-organe.md)
-- [§ 28 Mittel der Fachschaften](p20a-mittel-der-fachschaften.md)
+- [§ 28 Organe der Fachschaften](p20-gliederung-und-organe.md)
+- [§ 29 Mittel der Fachschaften](p20a-mittel-der-fachschaften.md)
 
 ## Abschnitt 7 Haushalts- und Kassenwesen
 
-- [§ 29 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
-- [§ 30 Aufstellung des Haushaltsplans](p22a-haushaltsplan.md)
+- [§ 30 Finanzen und Beiträge](p22-finanzen-und-beitraege.md)
+- [§ 31 Aufstellung des Haushaltsplans](p22a-haushaltsplan.md)
 
 ## Abschnitt 8 Schlussbestimmungen
 
-- [§ 31 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
-- [§ 32 Satzungsänderung](p24-satzungsaenderung.md)
-- [§ 33 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
-- [§ 34 Inkrafttreten, Außerkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
+- [§ 32 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
+- [§ 33 Satzungsänderung](p24-satzungsaenderung.md)
+- [§ 34 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
+- [§ 35 Inkrafttreten, Außerkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
