@@ -19,10 +19,12 @@
    1. den Namen und die Ziele der Hochschulgruppe oder das Vorhaben der Initiative,
 
    2. die Satzung der Hochschulgruppe oder eine Beschreibung ihrer inneren Ordnung,
+  
+   3. das Gründungsprotokoll,
 
-   3. die Zahl ihrer Mitglieder, die der Studierendenschaft angehören, und
+   4. die Zahl ihrer Mitglieder, die der Studierendenschaft angehören, und
 
-   4. Namen und E-Mail-Adressen der Hochschule von mindestens 2 Personen, die die Hochschulgruppe oder Initiative vertreten.
+   5. Namen und E-Mail-Adressen der Hochschule von mindestens 2 Personen, die die Hochschulgruppe oder Initiative vertreten.
 
    Das StuPa entscheidet in seiner nächsten ordentlichen Sitzung nach Eingang des vollständigen Antrags. Eine Ablehnung ist zu begründen.
 
