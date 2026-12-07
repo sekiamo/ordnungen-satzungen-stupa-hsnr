@@ -6,7 +6,7 @@
 
 3) <a id="p6b-3"></a>Die Kooptation findet in einer Sitzung des Gremiums statt und muss in der Einladung als Tagesordnungspunkt angekündigt sein. Kooptiert werden kann nur, wer für das Gremium wählbar ist. Gewählt ist, wer die Stimmen der Mehrheit der verbleibenden stimmberechtigten Mitglieder erhält.
 
-4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlags- und Stimmrecht. Macht sie bis zum Beginn der Sitzung keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen und Abstimmen.
+4) <a id="p6b-4"></a>Im StuPa hat die Fraktion, der das ausgeschiedene Mitglied angehörte, das alleinige Vorschlagsrecht. Macht sie bis zum Beginn der Sitzung keinen Vorschlag, verfällt das Vorrecht und jedes stimmberechtigte Mitglied des StuPa kann Vorschläge machen.
 
 5) <a id="p6b-5"></a>Die Kooptation kann schon vor dem Ausscheiden mit Wirkung zum Zeitpunkt des Ausscheidens durchgeführt werden. In diesem Fall ist das Mitglied, das ausscheiden wird, wahlberechtigt.
 
