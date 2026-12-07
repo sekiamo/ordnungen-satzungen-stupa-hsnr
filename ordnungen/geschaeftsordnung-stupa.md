@@ -2,7 +2,7 @@
 
 > **Gesamttext – bitte hier nicht bearbeiten.** Diese Datei wird automatisch aus den Einzelparagraphen in [`geschaeftsordnung-stupa/`](geschaeftsordnung-stupa/aufbau.md) erzeugt. Änderungen gehören in die jeweilige Paragraphen-Datei dort.
 
-Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3) der Satzung der Studierendenschaft der Hochschule Niederrhein hat das Studierendenparlament der Hochschule Niederrhein am … die folgende Geschäftsordnung beschlossen:
+Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3) der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein am … die folgende Geschäftsordnung beschlossen:
 
 ## Teil 1 Allgemeines
 
@@ -78,7 +78,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p7-3"></a>Die Übergabe findet innerhalb von 4 Wochen nach der Wahl der Nachfolge statt. Gibt es noch keine Nachfolge, wird die Übergabe bei der Leitung des Gremiums hinterlegt.
 
-4) <a id="p7-4"></a>Wechseln Mitglieder des AStA, erhält das Präsidium der Hochschule unverzüglich eine Kopie der Übergabe nach § 2 Absatz 5 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW.
+4) <a id="p7-4"></a>Wechseln Mitglieder des Allgemeinen Studierendenausschusses (AStA), erhält das Präsidium der Hochschule unverzüglich eine Kopie der Übergabe nach § 2 Absatz 5 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW.
 
 ### § 8 Mindestinhalt des Protokolls  <a id="p8"></a>
 
@@ -593,14 +593,8 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 <a id="p43-1"></a>Das StuPa kann im Einzelfall mit Zweidrittelmehrheit, mindestens aber mit der Mehrheit seiner Mitglieder, beschließen, von dieser Geschäftsordnung abzuweichen. Abweichungen von der Satzung sind ausgeschlossen.
 
-### § 46 Außerkrafttreten  <a id="p45"></a>
-
-<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p45-ausserkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p45-ausserkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
-
-<a id="p45-1"></a>Mit dem Inkrafttreten dieser Geschäftsordnung tritt die Geschäftsordnung des Studierendenparlaments der Hochschule Niederrhein vom 5. Januar 2026 in der ab dem 2. Oktober 2026 geltenden Fassung außer Kraft.
-
-### § 47 Inkrafttreten  <a id="p46"></a>
+### § 46 Inkrafttreten, Außerkrafttreten  <a id="p46"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p46-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p46-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-<a id="p46-1"></a>Diese Geschäftsordnung tritt am Tag nach ihrer Veröffentlichung in den Amtlichen Bekanntmachungen der Hochschule Niederrhein in Kraft.
+<a id="p46-1"></a>Diese Geschäftsordnung tritt am Tag nach ihrer Veröffentlichung in den Amtlichen Bekanntmachungen der Hochschule Niederrhein in Kraft. Gleichzeitig tritt die Geschäftsordnung des Studierendenparlaments der Hochschule Niederrhein vom 5. Januar 2026 in der ab dem 2. Oktober 2026 geltenden Fassung außer Kraft.

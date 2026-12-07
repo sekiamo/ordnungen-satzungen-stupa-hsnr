@@ -2,7 +2,7 @@
 
 > **Gesamttext – bitte hier nicht bearbeiten.** Diese Datei wird automatisch aus den Einzelparagraphen in [`fachschaftsrahmenordnung/`](fachschaftsrahmenordnung/aufbau.md) erzeugt. Änderungen gehören in die jeweilige Paragraphen-Datei dort.
 
-Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft hat das Studierendenparlament der Hochschule Niederrhein die folgende Fachschaftsrahmenordnung beschlossen:
+Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein die folgende Fachschaftsrahmenordnung beschlossen:
 
 ## Teil 1 Allgemeines und Gliederung
 
@@ -52,7 +52,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 3) <a id="p5-5"></a>Der FSR benennt eine Person, die ihn als beratendes Mitglied im StuPa vertritt.
 
-4) <a id="p5-9"></a>Hat eine Fachschaft keinen FSR, nimmt der AStA ihre Rechte wahr, bis ein FSR gewählt ist. Er verwendet das Geld der Fachschaft nur für deren Aufgaben. Verlangen die FSVV oder 5 Prozent der Mitglieder der Fachschaft eine Nachwahl, setzt der Wahlausschuss sie im laufenden Semester an.
+4) <a id="p5-9"></a>Hat eine Fachschaft keinen FSR, nimmt der Allgemeine Studierendenausschuss (AStA) ihre Rechte wahr, bis ein FSR gewählt ist. Er verwendet das Geld der Fachschaft nur für deren Aufgaben. Verlangen die FSVV oder 5 Prozent der Mitglieder der Fachschaft eine Nachwahl, setzt der Wahlausschuss sie im laufenden Semester an.
 
 ### § 6 Erste Sitzung und Wahl des Vorstands  <a id="p5a"></a>
 
@@ -110,7 +110,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p08-das-finanzreferat-der-fachschaft.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p08-das-finanzreferat-der-fachschaft.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p8-1"></a>Die Leitung des Finanzreferats verwaltet das Geld der Fachschaft nach den Regeln der HWVO NRW ([§ 28 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20a-2) der Satzung). Sie führt ein Kassenbuch und bewahrt alle Belege auf. Es gilt: keine Buchung ohne Beleg.
+1) <a id="p8-1"></a>Die Leitung des Finanzreferats verwaltet das Geld der Fachschaft nach den Regeln der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW) vom 6. Oktober 2005 (GV. NRW. S. 824) in der jeweils geltenden Fassung ([§ 28 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p20a-2) der Satzung). Sie führt ein Kassenbuch und bewahrt alle Belege auf. Es gilt: keine Buchung ohne Beleg.
 
 2) <a id="p8-3"></a>Jede Zahlungsanweisung (Kassenanordnung) unterschreiben 2 berechtigte Mitglieder des FSR (Vier-Augen-Prinzip).
 

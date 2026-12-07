@@ -2,19 +2,19 @@
 
 > **Gesamttext – bitte hier nicht bearbeiten.** Diese Datei wird automatisch aus den Einzelparagraphen in [`wahlordnung/`](wahlordnung/aufbau.md) erzeugt. Änderungen gehören in die jeweilige Paragraphen-Datei dort.
 
-Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), hat das Studierendenparlament der Hochschule Niederrhein die folgende Wahlordnung beschlossen:
+Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein die folgende Wahlordnung beschlossen:
 
-## I Allgemeines
+## Teil 1 Allgemeines
 
 ### § 1 Geltungsbereich, Grundsätze der Wahl und Art der Stimmabgabe  <a id="p1"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p01-geltungsbereich-grundsaetze-der-wahl-und-art-der-stimmab.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p01-geltungsbereich-grundsaetze-der-wahl-und-art-der-stimmab.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p1-1"></a>Diese Wahlordnung gilt für die Wahl zum Studierendenparlament, die Wahl des Präsidiums des Studierendenparlaments, die Wahl des AStA-Vorstands und der Leitung des Finanzreferats, die Wahlen zu den Fachschaftsräten der Studierendenschaft der Hochschule Niederrhein sowie für Urabstimmungen nach [§ 24](../satzung/satzung-der-studierendenschaft.md#p16) der Satzung.
+1) <a id="p1-1"></a>Diese Wahlordnung gilt für die Wahl zum Studierendenparlament, die Wahl des Präsidiums des Studierendenparlaments, die Wahl des Vorstands des Allgemeinen Studierendenausschusses (AStA-Vorstand) und der Leitung des Finanzreferats, die Wahlen zu den Fachschaftsräten der Studierendenschaft der Hochschule Niederrhein sowie für Urabstimmungen nach [§ 24](../satzung/satzung-der-studierendenschaft.md#p16) der Satzung.
 
 2) <a id="p1-2"></a>Das Studierendenparlament wird von den Mitgliedern der Studierendenschaft, die Fachschaftsräte werden von den Mitgliedern der jeweiligen Fachschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt. Die Wahlen zum Studierendenparlament und zu den Fachschaftsräten richten sich nach den Grundsätzen der Verhältniswahl.
 
-3) <a id="p1-3"></a>Die Wahlen zum Studierendenparlament und zu den Fachschaftsräten finden als Urnen- und Briefwahl oder als Elektronische Wahl statt. Im Falle der organisatorisch gemeinsamen Wahlen mit den Wahlen der Hochschule nach [§ 3 Abs. 4](#p3-4) finden die Wahlen als Elektronische und als Briefwahl statt. Die Art der Stimmabgabe legt das Studierendenparlament fest.
+3) <a id="p1-3"></a>Die Wahlen zum Studierendenparlament und zu den Fachschaftsräten finden als Urnen- und Briefwahl oder als elektronische Wahl statt. Im Falle der organisatorisch gemeinsamen Wahlen mit den Wahlen der Hochschule nach [§ 3 Absatz 4](#p3-4) finden die Wahlen als elektronische Wahl und als Briefwahl statt. Die Art der Stimmabgabe legt das Studierendenparlament fest.
 
 ### § 2 Wahlberechtigte und Wählbarkeit  <a id="p2"></a>
 
@@ -36,7 +36,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 3) <a id="p3-3"></a>Die Wahlen sollen jährlich im Wintersemester, nach Möglichkeit zeitgleich mit den Wahlen zu den allgemeinen Hochschulgremien, stattfinden.
 
-4) <a id="p3-4"></a>Das Studierendenparlament kann beschließen, die Wahlen nach Absatz 2 als Elektronische Wahl organisatorisch gemeinsam mit den Wahlen der Hochschule zu den allgemeinen Hochschulgremien durchzuführen. Über die Einzelheiten kann eine vertragliche Regelung mit der Hochschule erfolgen.
+4) <a id="p3-4"></a>Das Studierendenparlament kann beschließen, die Wahlen nach Absatz 2 als elektronische Wahl organisatorisch gemeinsam mit den Wahlen der Hochschule zu den allgemeinen Hochschulgremien durchzuführen. Über die Einzelheiten kann eine vertragliche Regelung mit der Hochschule erfolgen.
 
 5) <a id="p3-5"></a>Die Wahlen sind an mindestens 4 aufeinander folgenden Vorlesungstagen durchzuführen. Die genauen Zeiträume der Stimmabgabe legt der Wahlausschuss fest.
 
@@ -58,7 +58,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p5-2"></a>Dem Antrag auf Verwaltungshilfe ist zu entsprechen, sofern die beantragte Hilfe zur Durchführung der Wahl notwendig ist.
 
-## II Wahlausschuss und Wahlleitung
+## Teil 2 Wahlausschuss und Wahlleitung
 
 ### § 6 Wahlausschuss  <a id="p6"></a>
 
@@ -76,7 +76,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p7-2"></a>Die Wahlleitung leitet die Wahl und ist für die Ausführung der Beschlüsse des Wahlausschusses verantwortlich. Auf Beschluss des Wahlausschusses kann die Ausführung einzelner Beschlüsse auf die Stellvertretungen übertragen werden.
 
-3) <a id="p7-3"></a>Die Stellvertretungen können die Wahlleitung vertreten. Sie haben die Geschäfte zu führen, wenn die Wahlleitung ihren Aufgaben nicht nachkommt. Dies gilt nicht, wenn die Wahlleitung ihren Aufgaben aufgrund einer Beanstandung oder einer Prüfung durch die Rechtsaufsicht nicht nachkommt.
+3) <a id="p7-3"></a>Die Stellvertretungen können die Wahlleitung vertreten. Sie führen die Geschäfte, wenn die Wahlleitung ihren Aufgaben nicht nachkommt. Dies gilt nicht, wenn die Wahlleitung ihren Aufgaben aufgrund einer Beanstandung oder einer Prüfung durch die Rechtsaufsicht nicht nachkommt.
 
 ### § 8 Einberufung des Wahlausschusses  <a id="p8"></a>
 
@@ -96,7 +96,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
    3. Ergebnis der Beratungen und Beschlussfassung.
 
-## III Wahl zum Studierendenparlament
+## Teil 3 Wahl zum Studierendenparlament
 
 ### § 9 Sitzverteilung  <a id="p9"></a>
 
@@ -104,9 +104,9 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 1) <a id="p9-1"></a>Die Sitzverteilung erfolgt nach dem Verfahren Sainte-Laguë/Schepers. Reicht die Anzahl der Sitze bei gleichen Höchstzahlen nicht aus, entscheidet das Los.
 
-2) <a id="p9-2"></a>Die zugelassenen Wahlvorschlagslisten erhalten so viele Sitze wie ihr auf Grundlage der erhaltenen Stimmen und des Besetzungsverfahrens zustehen. Die Verteilung der Sitze auf die Kandidatinnen und Kandidaten richtet sich nach der im Wahlvorschlag angegebenen Reihenfolge.
+2) <a id="p9-2"></a>Die zugelassenen Listen erhalten so viele Sitze wie ihr auf Grundlage der erhaltenen Stimmen und des Besetzungsverfahrens zustehen. Die Verteilung der Sitze auf die Kandidatinnen und Kandidaten richtet sich nach der im Wahlvorschlag angegebenen Reihenfolge.
 
-3) <a id="p9-3"></a>Enthält eine Wahlvorschlagsliste weniger Kandidatinnen oder Kandidaten als ihr nach den Höchstzahlen Sitze zustehen würden, fallen die überschüssigen Sitze den übrigen Wahlvorschlagslisten in der Reihenfolge der nächsten Höchstzahlen zu.
+3) <a id="p9-3"></a>Enthält eine Liste weniger Kandidatinnen oder Kandidaten als ihr nach den Höchstzahlen Sitze zustehen würden, fallen die überschüssigen Sitze den übrigen Listen in der Reihenfolge der nächsten Höchstzahlen zu.
 
 ### § 10 Wahlausschreiben  <a id="p10"></a>
 
@@ -116,25 +116,25 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p10-2"></a>Das Wahlausschreiben muss mindestens enthalten:
 
-   1. Ort und Datum der Veröffentlichung;
+   1. Ort und Datum der Veröffentlichung,
 
-   2. die Wahltage;
+   2. die Wahltage,
 
-   3. die Art der Stimmabgabe, bei einer Urnenwahl Ort und Zeit, bei Elektronischer Wahl Zeitraum der Stimmabgabe;
+   3. die Art der Stimmabgabe, bei einer Urnenwahl Ort und Zeit, bei elektronischer Wahl Zeitraum der Stimmabgabe,
 
-   4. die Bezeichnung des zu wählenden Organs;
+   4. die Bezeichnung des zu wählenden Organs,
 
-   5. die Zahl der zu wählenden Mitglieder;
+   5. die Zahl der zu wählenden Mitglieder,
 
-   6. die Frist, innerhalb der Wahlvorschläge eingereicht werden müssen;
+   6. die Frist, innerhalb der Wahlvorschläge eingereicht werden müssen,
 
-   7. einen Hinweis darauf, dass bei der Aufstellung von Wahlvorschlägen auf eine geschlechtsparitätische Repräsentanz geachtet werden soll ([§ 12 Absatz 5](#p12-5));
+   7. einen Hinweis darauf, dass bei der Aufstellung von Wahlvorschlägen auf eine geschlechtsparitätische Repräsentanz geachtet werden soll ([§ 12 Absatz 5](#p12-5)),
 
-   8. die für die Entgegennahme der Wahlvorschläge verantwortlichen Personen und die E-Mail-Adresse der Wahlleitung;
+   8. die für die Entgegennahme der Wahlvorschläge verantwortlichen Personen und die E-Mail-Adresse der Wahlleitung,
 
-   9. Ort und Zeit an dem die Wahlvorschläge abgegeben werden können;
+   9. Ort und Zeit, an dem die Wahlvorschläge abgegeben werden können,
 
-   10. einen Hinweis darauf, dass nur wählen darf, wer ins Wählerverzeichnis eingetragen ist;
+   10. einen Hinweis darauf, dass nur wählen darf, wer ins Wählerverzeichnis eingetragen ist,
 
    11. einen Hinweis auf die Auslegung des Wählerverzeichnisses und
 
@@ -154,23 +154,23 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p12-wahlvorschlaege.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p12-wahlvorschlaege.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p12-1"></a>Wahlvorschläge werden auf Vordrucken eingereicht, die die Wahlleitung rechtzeitig zur Verfügung stellt. Die Vordrucke können beim Allgemeinen Studierendenausschuss sowie an vom Wahlausschuss bestimmten Orten in Empfang genommen werden.
+1) <a id="p12-1"></a>Wahlvorschläge (Listen) werden auf Vordrucken eingereicht, die die Wahlleitung rechtzeitig zur Verfügung stellt. Die Vordrucke können beim Allgemeinen Studierendenausschuss sowie an vom Wahlausschuss bestimmten Orten in Empfang genommen werden.
 
 2) <a id="p12-2"></a>Jeder Wahlvorschlag muss mindestens enthalten:
 
-   1. einen oder mehrere Kandidatinnen oder Kandidaten;
+   1. einen oder mehrere Kandidatinnen oder Kandidaten,
 
-   2. Name, Fachbereich, E-Mail-Adresse der Hochschule und Angabe des Geschlechts der Kandidatinnen und Kandidaten;
+   2. Name, Fachbereich, E-Mail-Adresse der Hochschule und Angabe des Geschlechts der Kandidatinnen und Kandidaten,
 
-   3. die Nummerierung, nach der die Kandidatinnen und Kandidaten benannt werden und ins Studierendenparlament einziehen sollen (Listenplatz);
+   3. die Nummerierung, nach der die Kandidatinnen und Kandidaten benannt werden und ins Studierendenparlament einziehen sollen (Listenplatz),
 
-   4. die unterschriebene Erklärung der Kandidatin oder des Kandidaten, dass sie oder er der Aufnahme in den Wahlvorschlag zugestimmt hat und im Falle ihrer oder seiner Wahl diese annimmt;
+   4. die unterschriebene Erklärung der Kandidatin oder des Kandidaten, dass sie oder er der Aufnahme in den Wahlvorschlag zugestimmt hat und im Falle ihrer oder seiner Wahl diese annimmt,
 
-   5. das Gremium, für welches der Wahlvorschlag gelten soll;
+   5. das Gremium, für welches der Wahlvorschlag gelten soll,
 
    6. eine Vertreterin oder einen Vertreter, die oder der zur Entgegennahme von Erklärungen und Entscheidungen berechtigt ist (Listenvertreterin oder Listenvertreter) und
 
-   7. ein Kennwort, durch das die jeweilige Wahlliste eindeutig erkennbar ist.
+   7. ein Kennwort, durch das die jeweilige Liste eindeutig erkennbar ist.
 
 3) <a id="p12-3"></a>Eine Kandidatin oder ein Kandidat darf für die jeweilige Wahl nicht in mehrere Wahlvorschläge aufgenommen werden. Wenn eine Kandidatin oder ein Kandidat für mehr als einen Wahlvorschlag vorgeschlagen wird, so ist sie oder er auf dem zuerst eingegangenen Wahlvorschlag zu belassen und von der oder den anderen Vorschlägen zu streichen.
 
@@ -190,17 +190,17 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p13-2"></a>Wahlvorschläge, die den Erfordernissen des [§ 12 Absatz 1, 2 oder 4](#p12) nicht entsprechen, sind der Listenvertreterin oder dem Listenvertreter unter Angabe der Gründe zur Berichtigung zurückzugeben. Berichtigte Vorschläge sind spätestens 2 Wochen vor dem ersten Wahltag bei der Wahlleitung oder einer von ihr bevollmächtigten Person einzureichen.
 
-3) <a id="p13-3"></a>Nach Ablauf der Berichtigungsfrist hat der Wahlausschuss anhand des Wählerverzeichnisses abschließend zu prüfen, ob die Kandidatinnen und Kandidaten wählbar sind. Betrifft ein fristgerecht erhobener Einspruch gegen das Wählerverzeichnis die Wählbarkeit einer Kandidatin oder eines Kandidaten, hat der Wahlausschuss diese Wählbarkeit abweichend von Satz 1 erst zu prüfen, wenn über den Einspruch entschieden ist und das Wählerverzeichnis, soweit erforderlich, berichtigt ist. Ergibt die Prüfung, dass eine Kandidatin oder ein Kandidat nicht wählbar ist, hat der Wahlausschuss sie oder ihn aus dem Wahlvorschlag zu streichen.
+3) <a id="p13-3"></a>Nach Ablauf der Berichtigungsfrist prüft der Wahlausschuss anhand des Wählerverzeichnisses abschließend, ob die Kandidatinnen und Kandidaten wählbar sind. Betrifft ein fristgerecht erhobener Einspruch gegen das Wählerverzeichnis die Wählbarkeit einer Kandidatin oder eines Kandidaten, prüft der Wahlausschuss diese Wählbarkeit abweichend von Satz 1 erst, wenn über den Einspruch entschieden ist und das Wählerverzeichnis, soweit erforderlich, berichtigt ist. Ergibt die Prüfung, dass eine Kandidatin oder ein Kandidat nicht wählbar ist, streicht der Wahlausschuss sie oder ihn aus dem Wahlvorschlag.
 
-4) <a id="p13-4"></a>Nach der abschließenden Prüfung hat der Wahlausschuss unverzüglich über die Zulassung der Wahlvorschläge zu befinden. Wahlvorschläge, die den in Absatz 2 genannten Erfordernissen nicht entsprechen, sind zurückzuweisen. Die Zulassung oder Zurückweisung sowie etwaige Streichungen sind der Listenvertreterin oder dem Listenvertreter unverzüglich mitzuteilen. Eine Zurückweisung oder Streichung ist zu begründen.
+4) <a id="p13-4"></a>Nach der abschließenden Prüfung entscheidet der Wahlausschuss unverzüglich über die Zulassung der Wahlvorschläge. Wahlvorschläge, die den in Absatz 2 genannten Erfordernissen nicht entsprechen, sind zurückzuweisen. Die Zulassung oder Zurückweisung sowie etwaige Streichungen sind der Listenvertreterin oder dem Listenvertreter unverzüglich mitzuteilen. Eine Zurückweisung oder Streichung ist zu begründen.
 
-5) <a id="p13-5"></a>Gegen die Zurückweisung eines Wahlvorschlags oder die Streichung einer Kandidatin oder eines Kandidaten kann die Listenvertreterin oder der Listenvertreter Einspruch erheben. Der Einspruch muss bis zum Ablauf des dritten Tages nach Zugang der Mitteilung über die Zurückweisung oder Streichung in Textform bei der Wahlleitung eingehen. Der Wahlausschuss hat unverzüglich sowohl über den Einspruch zu entscheiden als auch die Entscheidung der Listenvertreterin oder dem Listenvertreter mitzuteilen. Die Entscheidung ist endgültig. Ein Einspruch gegen das Ergebnis der Wahlen nach [§ 26](#p27) bleibt unberührt.
+5) <a id="p13-5"></a>Gegen die Zurückweisung eines Wahlvorschlags oder die Streichung einer Kandidatin oder eines Kandidaten kann die Listenvertreterin oder der Listenvertreter Einspruch erheben. Der Einspruch muss bis zum Ablauf des dritten Tages nach Zugang der Mitteilung über die Zurückweisung oder Streichung in Textform bei der Wahlleitung eingehen. Der Wahlausschuss entscheidet unverzüglich über den Einspruch und teilt die Entscheidung der Listenvertreterin oder dem Listenvertreter mit. Die Entscheidung ist endgültig. Ein Einspruch gegen das Ergebnis der Wahlen nach [§ 26](#p27) bleibt unberührt.
 
 ### § 14 Nachfrist  <a id="p14"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p14-nachfrist.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p14-nachfrist.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p14-1"></a>Ist nach Ablauf der Frist zur Einreichung von Wahlvorschlägen nicht mindestens ein gültiger Wahlvorschlag eingegangen, hat der Wahlausschuss dies unverzüglich bekannt zu geben und eine Nachfrist von einer Woche zu setzen, in der Wahlvorschläge eingereicht werden können.
+1) <a id="p14-1"></a>Ist nach Ablauf der Frist zur Einreichung von Wahlvorschlägen nicht mindestens ein gültiger Wahlvorschlag eingegangen, gibt der Wahlausschuss dies unverzüglich bekannt und setzt eine Nachfrist von einer Woche, in der Wahlvorschläge eingereicht werden können.
 
 2) <a id="p14-2"></a>Nach Ablauf der Nachfrist gelten für die innerhalb dieser Frist eingereichten Wahlvorschläge [§ 13 Absatz 3](#p13-3) und 4 entsprechend. Eine Rückgabe zur Berichtigung nach [§ 13 Absatz 2](#p13-2) findet nicht statt. Ein Einspruch nach [§ 13 Absatz 5](#p13-5) ist ausgeschlossen.
 
@@ -228,13 +228,13 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 4) <a id="p16-4"></a>Ungültig sind insbesondere Stimmzettel:
 
-   - aus denen sich der Wille der Wählerin oder des Wählers nicht zweifelsfrei ergibt;
+   1. aus denen sich der Wille der Wählerin oder des Wählers nicht zweifelsfrei ergibt,
 
-   - die besondere Zusätze, oder einen Vorbehalt, enthalten oder
+   2. die einen besonderen Zusatz oder einen Vorbehalt enthalten oder
 
-   - auf denen mehr Stimmen als zulässig abgegeben worden sind.
+   3. auf denen mehr Stimmen als zulässig abgegeben worden sind.
 
-### § 17 Stimmabgabe bei der Elektronischen Wahl  <a id="p17"></a>
+### § 17 Stimmabgabe bei der elektronischen Wahl  <a id="p17"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p17-stimmabgabe-bei-der-elektronischen-wahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p17-stimmabgabe-bei-der-elektronischen-wahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -242,7 +242,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p17-2"></a>Bei der Stimmeingabe darf es durch das verwendete elektronische Wahlsystem zu keiner Speicherung der Stimme der Wählerin oder des Wählers in dem von ihr oder ihm hierzu verwendeten Computer kommen. Es muss gewährleistet sein, dass unbemerkte Veränderungen der Stimmeingabe durch Dritte ausgeschlossen sind. Auf dem Bildschirm muss der Stimmzettel nach Absenden der Stimmeingabe unverzüglich ausgeblendet werden. Das verwendete elektronische Wahlsystem darf die Möglichkeit eines Papierausdrucks der abgegebenen Stimme nach der endgültigen Stimmabgabe nicht zulassen. Die Speicherung der Stimmabgabe in der elektronischen Wahlurne muss nach einem nicht nachvollziehbaren Zufallsprinzip erfolgen. Die Anmeldung am Wahlsystem, die Auswahl und Abgabe der Stimme sowie persönliche Informationen und IP-Adressen der Wahlberechtigten dürfen nicht protokolliert werden.
 
-### § 18 Störungen der Elektronischen Wahl  <a id="p18"></a>
+### § 18 Störungen der elektronischen Wahl  <a id="p18"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p18-stoerungen-der-elektronischen-wahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p18-stoerungen-der-elektronischen-wahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
@@ -268,9 +268,9 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p20-briefwahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p20-briefwahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p20-1"></a>Bei einer Urnenwahl können Wahlberechtigte ihr Wahlrecht auch durch Briefwahl ausüben. Bei einer Elektronischen Wahl ist Briefwahl nur zulässig, wenn die Wahl organisatorisch gemeinsam mit den Wahlen der Hochschule nach [§ 3 Absatz 4](#p3-4) durchgeführt wird. Der Antrag auf Briefwahl ist bei der Wahlleitung in Textform zu stellen. Anträge auf Briefwahl müssen spätestens 2 Wochen vor dem ersten Wahltag bei der Wahlleitung eingehen.
+1) <a id="p20-1"></a>Bei einer Urnenwahl können Wahlberechtigte ihr Wahlrecht auch durch Briefwahl ausüben. Bei einer elektronischen Wahl ist Briefwahl nur zulässig, wenn die Wahl organisatorisch gemeinsam mit den Wahlen der Hochschule nach [§ 3 Absatz 4](#p3-4) durchgeführt wird. Der Antrag auf Briefwahl ist bei der Wahlleitung in Textform zu stellen. Anträge auf Briefwahl müssen spätestens 2 Wochen vor dem ersten Wahltag bei der Wahlleitung eingehen.
 
-2) <a id="p20-2"></a>Die Wählerin oder der Wähler erhält als Briefwahlunterlagen den Stimmzettel, einen Stimmzettelumschlag, den Wahlschein und einen Wahlbriefumschlag. Die Wahlleitung hat die Aushändigung oder die Übersendung im Wählerverzeichnis zu vermerken. Will die Wählerin oder der Wähler ihre oder seine Stimme am Wahltag an der Urne abgeben, so hat sie oder er die Briefwahlunterlagen bei Ausübung des Wahlrechts an der Wahlurne zurückzugeben. Für diesen Fall erfolgt eine entsprechende Eintragung ins Wählerverzeichnis.
+2) <a id="p20-2"></a>Die Wählerin oder der Wähler erhält als Briefwahlunterlagen den Stimmzettel, einen Stimmzettelumschlag, den Wahlschein und einen Wahlbriefumschlag. Die Wahlleitung vermerkt die Aushändigung oder die Übersendung im Wählerverzeichnis. Will die Wählerin oder der Wähler ihre oder seine Stimme am Wahltag an der Urne abgeben, so hat sie oder er die Briefwahlunterlagen bei Ausübung des Wahlrechts an der Wahlurne zurückzugeben. Für diesen Fall erfolgt eine entsprechende Eintragung ins Wählerverzeichnis.
 
 3) <a id="p20-3"></a>Die Wählerin oder der Wähler hat bei der Ausübung der Briefwahl:
 
@@ -286,7 +286,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p21-wahlhelferinnen-und-wahlhelfer.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p21-wahlhelferinnen-und-wahlhelfer.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p21-1"></a>Der Wahlausschuss kann wahlberechtigte Mitglieder der Studierendenschaft zur Unterstützung der Durchführung der Wahl bestellen (Wahlhelferin bzw. Wahlhelfer).
+1) <a id="p21-1"></a>Der Wahlausschuss kann wahlberechtigte Mitglieder der Studierendenschaft zur Unterstützung der Durchführung der Wahl bestellen (Wahlhelferin oder Wahlhelfer).
 
 2) <a id="p21-2"></a>Die Wahlleitung belehrt die Wahlhelferinnen und Wahlhelfer vor ihrem Einsatz über ihre Aufgaben und Pflichten.
 
@@ -294,7 +294,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p22-wahlsicherung-bei-urnenwahl.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p22-wahlsicherung-bei-urnenwahl.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p22-1"></a>Die Wahlleitung hat Vorkehrungen dafür zu treffen, dass die Wählerin oder der Wähler ihren oder seinen Stimmzettel unbeobachtet kennzeichnen kann, dass die erforderliche Zahl an Wahlurnen zur Verfügung steht und in den Wahlräumen Stimmzettel in ausreichender Zahl bereitgehalten werden.
+1) <a id="p22-1"></a>Die Wahlleitung trifft Vorkehrungen dafür, dass die Wählerin oder der Wähler ihren oder seinen Stimmzettel unbeobachtet kennzeichnen kann, dass die erforderliche Zahl an Wahlurnen zur Verfügung steht und in den Wahlräumen Stimmzettel in ausreichender Zahl bereitgehalten werden.
 
 2) <a id="p22-2"></a>Die Wahlurnen müssen verschließbar und so beschaffen sein, dass zwischen den Wahlzeiten der einzelnen Wahltage Stimmzettel weder eingeworfen noch entnommen werden können. Während der Zeiten der Stimmabgabe sollen je Wahlraum mindestens 2 vom Wahlausschuss bestimmte Personen anwesend sein.
 
@@ -306,7 +306,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 1) <a id="p23-1"></a>Unmittelbar im Anschluss an die Urnenwahl erfolgt durch den Wahlausschuss und unter seiner Kontrolle die Auszählung der Stimmen. Die Auszählung ist öffentlich. Bild- oder Tonaufnahmen sind nicht gestattet. Die Wahlleitung kann Personen, die die Stimmauszählung stören oder behindern von der Stimmauszählung ausschließen.
 
-2) <a id="p23-2"></a>Wird die Wahl als Elektronische Wahl durchgeführt, wird die elektronische Wahlurne nach Schließung des Wahlportals durch das elektronische Wahlsystem ausgezählt. Das elektronisch bereitgestellte Ergebnis wird in einer Sitzung des Wahlausschusses eröffnet. Findet zugleich eine Briefwahl statt, zählt der Wahlausschuss die Briefwahlstimmen aus. Der Wahlausschuss stellt das Wahlergebnis aus den elektronisch und gegebenenfalls durch Briefwahl abgegebenen Stimmen fest.
+2) <a id="p23-2"></a>Wird die Wahl als elektronische Wahl durchgeführt, wird die elektronische Wahlurne nach Schließung des Wahlportals durch das elektronische Wahlsystem ausgezählt. Das elektronisch bereitgestellte Ergebnis wird in einer Sitzung des Wahlausschusses eröffnet. Findet zugleich eine Briefwahl statt, zählt der Wahlausschuss die Briefwahlstimmen aus. Der Wahlausschuss stellt das Wahlergebnis aus den elektronisch und gegebenenfalls durch Briefwahl abgegebenen Stimmen fest.
 
 3) <a id="p23-3"></a>Unverzüglich nach Feststellung des Wahlergebnisses fertigt der Wahlausschuss eine Niederschrift über das Wahlergebnis an, die mindestens von der Wahlleitung und einem weiteren Mitglied des Wahlausschusses zu unterzeichnen ist. Die Wahlniederschrift muss enthalten:
 
@@ -314,13 +314,13 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
    2. die Summe der abgegebenen gültigen und ungültigen Stimmen,
 
-   3. die Zahl der auf jede Wahlvorschlagsliste entfallenen gültigen Stimmen,
+   3. die Zahl der auf jede Liste entfallenen gültigen Stimmen,
 
-   4. die Errechnung der Sitzverteilung auf die Wahlvorschlagslisten und
+   4. die Errechnung der Sitzverteilung auf die Listen und
 
    5. die Auflistung der gewählten Kandidatinnen und Kandidaten.
 
-   Besondere Vorkommnisse bei der Wahlhandlung oder bei der Feststellung des Wahlergebnisses sind in der Niederschrift zu vermerken. Bei Elektronischer Wahl kann die Auswertung des elektronischen Wahlsystems als Bestandteil der Niederschrift beigefügt werden; sie ersetzt die Angaben nach Satz 2, soweit sie diese enthält.
+   Besondere Vorkommnisse bei der Wahlhandlung oder bei der Feststellung des Wahlergebnisses sind in der Niederschrift zu vermerken. Bei elektronischer Wahl kann die Auswertung des elektronischen Wahlsystems als Bestandteil der Niederschrift beigefügt werden; sie ersetzt die Angaben nach Satz 2, soweit sie diese enthält.
 
 ### § 24 Benachrichtigung der gewählten Kandidatinnen und Kandidaten  <a id="p24"></a>
 
@@ -342,25 +342,25 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 1) <a id="p27-1"></a>Gegen das Ergebnis der Wahlen kann binnen 2 Wochen nach Bekanntgabe des Wahlergebnisses von jeder oder jedem Wahlberechtigten Einspruch erhoben werden. Der Einspruch ist in Textform mit Angabe von Gründen bei der Wahlleitung einzureichen.
 
-2) <a id="p27-2"></a>Die Wahlleitung hat den Wahlausschuss über den Einspruch zu informieren. Der Wahlausschuss gibt eine Stellungnahme zum Einspruch ab und übersendet diesen an das Studierendenparlament.
+2) <a id="p27-2"></a>Die Wahlleitung informiert den Wahlausschuss über den Einspruch. Der Wahlausschuss gibt eine Stellungnahme zum Einspruch ab und übersendet diesen an das Studierendenparlament.
 
 3) <a id="p27-3"></a>In seiner konstituierenden Sitzung befindet das neu gewählte Studierendenparlament nach der Wahl des Präsidiums und nach Anhörung der Wahlleitung über den Einspruch.
 
 4) <a id="p27-5"></a>Ist der Einspruch begründet, berichtigt das Studierendenparlament das Wahlergebnis, soweit sich der Fehler berichtigen lässt. Lässt er sich nicht berichtigen und konnte er die Sitzverteilung beeinflussen, erklärt das Studierendenparlament die Wahl ganz oder für die betroffenen Wahlvorschläge für ungültig. Die Wahl wird insoweit innerhalb von 6 Wochen wiederholt; Zeiten außerhalb der Vorlesungszeit werden nicht eingerechnet.
 
-5) <a id="p27-4"></a>Das Präsidium des Studierendenparlaments hat den Einspruch daraufhin zu beantworten und der Beschwerdeführerin oder dem Beschwerdeführer das Ergebnis des Einspruchs mitzuteilen.
+5) <a id="p27-4"></a>Das Präsidium des Studierendenparlaments teilt der Person, die den Einspruch erhoben hat, das Ergebnis mit.
 
 ### § 27 Nachrücken  <a id="p28"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/wahlordnung/p28-nachruecken-von-kandidaten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/wahlordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p28-nachruecken-von-kandidaten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p28-1"></a>Scheidet ein gewähltes Mitglied des Studierendenparlaments aus, so rückt die Kandidatin oder der Kandidat nach, die oder der auf der Wahlliste den nachfolgenden Rang belegte.
+1) <a id="p28-1"></a>Scheidet ein gewähltes Mitglied des Studierendenparlaments aus, so rückt die Kandidatin oder der Kandidat nach, die oder der auf der Liste den nachfolgenden Rang belegte.
 
-2) <a id="p28-2"></a>Ist die Wahlliste erschöpft, gilt [§ 9](../satzung/satzung-der-studierendenschaft.md#p6b) der Satzung über die Kooptation.
+2) <a id="p28-2"></a>Ist die Liste erschöpft, gilt [§ 9](../satzung/satzung-der-studierendenschaft.md#p6b) der Satzung über die Kooptation.
 
 3) <a id="p28-3"></a>Für das Nachrücken bei ruhendem Mandat gilt [§ 13 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p9-2) der Satzung, für die Vertretung in einzelnen Sitzungen [§ 14](../satzung/satzung-der-studierendenschaft.md#p9a) der Satzung.
 
-## IV Wahl des Präsidiums des Studierendenparlaments
+## Teil 4 Wahl des Präsidiums des Studierendenparlaments
 
 ### § 28 Wahl des Präsidiums  <a id="p30"></a>
 
@@ -372,7 +372,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 3) <a id="p30-3"></a>Absatz 2 gilt entsprechend für die Wahl der stellvertretenden Mitglieder des Präsidiums.
 
-## V Wahl des AStA-Vorstands und der Leitung des Finanzreferats
+## Teil 5 Wahl des AStA-Vorstands und der Leitung des Finanzreferats
 
 ### § 29 Wahl des AStA-Vorstands und der Leitung des Finanzreferats  <a id="p32"></a>
 
@@ -382,7 +382,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p32-2"></a>Gewählt ist, wer die Stimmen der absoluten Mehrheit der stimmberechtigten Mitglieder des Studierendenparlaments erhält ([§ 21 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p13-1) und [§ 23](../satzung/satzung-der-studierendenschaft.md#p15) der Satzung). Erreicht niemand diese Mehrheit, können weitere Wahlgänge durchgeführt werden; auch in ihnen gilt die Mehrheit nach Satz 1.
 
-## VI Wahlen zu den Fachschaftsräten
+## Teil 6 Wahlen zu den Fachschaftsräten
 
 ### § 30 Wahl der Fachschaftsräte  <a id="p33"></a>
 
@@ -390,7 +390,7 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 <a id="p33-1"></a>Für die Wahl und Sitzverteilung der Fachschaftsräte gelten die Vorschriften über die Wahl und Sitzverteilung des Studierendenparlaments entsprechend. Die Wahl des Vorsitzes, der Stellvertretung und der Leitung des Finanzreferats durch den Fachschaftsrat und dessen konstituierende Sitzung regelt [§ 6](fachschaftsrahmenordnung.md#p5a) der Fachschaftsrahmenordnung. Die Zahl der zu wählenden Mitglieder ergibt sich aus [§ 27 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p20-3) der Satzung.
 
-## VII Urabstimmung
+## Teil 7 Urabstimmung
 
 ### § 31 Durchführung der Urabstimmung  <a id="p33a"></a>
 
@@ -402,13 +402,13 @@ Aufgrund des § 54 Absatz 3 des Gesetzes über die Hochschulen des Landes Nordrh
 
 3) <a id="p33a-6"></a>Mitglieder der Studierendenschaft unterstützen einen Antrag nach [§ 24 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p16-2) Nummer 2 der Satzung mit Name, Fachbereich und handschriftlicher oder digitaler Unterschrift auf einer Unterstützungsliste oder mit einer eigenen E-Mail von ihrem E-Mail-Konto der Hochschule an die Wahlleitung; eine Nennung in Kopie (CC) genügt nicht. Die Liste und die E-Mail nennen die Abstimmungsfrage. Die Wahlleitung prüft die Zahl der Unterstützenden anhand des Wählerverzeichnisses.
 
-4) <a id="p33a-3"></a>Die Stimmabgabe kann als Urnenwahl, als Briefwahl oder als Elektronische Wahl stattfinden. Für die digitale Stimmabgabe gelten § 54 Absatz 3 HG und die dazu erlassene Rechtsverordnung.
+4) <a id="p33a-3"></a>Die Stimmabgabe kann als Urnenwahl, als Briefwahl oder als elektronische Wahl stattfinden. Für die digitale Stimmabgabe gelten § 54 Absatz 3 HG und die dazu erlassene Rechtsverordnung.
 
 5) <a id="p33a-4"></a>Im Übrigen gelten die Vorschriften über die Wahl zum Studierendenparlament entsprechend, insbesondere über Wahlberechtigung, Wählerverzeichnis, Stimmabgabe, Auszählung und Wahlprüfung. An die Stelle der Wahlvorschläge tritt die Abstimmungsfrage.
 
 6) <a id="p33a-5"></a>Der Wahlausschuss stellt fest, wie viele Mitglieder der Studierendenschaft mit „Ja“ und mit „Nein“ gestimmt haben und ob die Zustimmung nach [§ 24 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p16-5) der Satzung erreicht ist. Die Wahlleitung gibt das Ergebnis unverzüglich hochschulöffentlich bekannt.
 
-## VIII Schlussbestimmung
+## Teil 8 Schlussbestimmungen
 
 ### § 32 Inkrafttreten, Außerkrafttreten  <a id="p34"></a>
 

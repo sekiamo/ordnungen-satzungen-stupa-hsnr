@@ -123,7 +123,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 2) <a id="p6-2"></a>Organbeschlüsse sind digital zu dokumentieren und für mindestens 5 Jahre abrufbar zu archivieren. Die Veröffentlichung erfolgt über die allgemein zugänglichen und aktiv beworbenen Informationskanäle des beschlussfassenden Organs. Entsprechendes gilt für die Fachschaften.
 
-3) <a id="p6-3"></a>Einladungen und Tagesordnungen sind den Mitgliedern des jeweils vertretenen Personenkreises zugänglich zu machen – bei Organen der gesamten Studierendenschaft gegenüber allen Studierenden, bei Gliederungen oder Fachschaften gegenüber allen Mitgliedern der jeweiligen Gliederung oder Fachschaft.
+3) <a id="p6-3"></a>Einladungen und Tagesordnungen sind den Mitgliedern des jeweils vertretenen Personenkreises zugänglich zu machen. Bei Organen der gesamten Studierendenschaft sind das alle Studierenden, bei Fachschaften alle Mitglieder der jeweiligen Fachschaft.
 
 ### § 8 Ruhen von Mandat und Amt bei eingeschränkter Teilhabe  <a id="p6a"></a>
 
@@ -151,7 +151,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p06b-kooptation.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p06b-kooptation.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p6b-1"></a>Scheidet ein Mitglied eines Gremiums der Studierendenschaft vor Ablauf der Wahlzeit aus, ohne dass jemand aufgrund einer Stellvertretungsregelung nachrückt, können die verbleibenden Mitglieder des Gremiums nach § 53 Absatz 5 HG ein Mitglied der Studierendenschaft wählen, das an die Stelle des ausgeschiedenen Mitglieds tritt (Kooptation). Stellvertretungsregelung ist insbesondere das Nachrücken über die Wahlliste.
+1) <a id="p6b-1"></a>Scheidet ein Mitglied eines Gremiums der Studierendenschaft vor Ablauf der Wahlzeit aus, ohne dass jemand aufgrund einer Stellvertretungsregelung nachrückt, können die verbleibenden Mitglieder des Gremiums nach § 53 Absatz 5 HG ein Mitglied der Studierendenschaft wählen, das an die Stelle des ausgeschiedenen Mitglieds tritt (Kooptation). Stellvertretungsregelung ist insbesondere das Nachrücken über die Liste.
 
 2) <a id="p6b-2"></a>Absatz 1 gilt für alle Gremien der Studierendenschaft, insbesondere für das StuPa, die Ausschüsse des StuPa und die Fachschaftsräte. Bei Ausschüssen des StuPa geht das Benennungsrecht der Fraktionen nach [§ 16 Absatz 3](#p10a-2) der Kooptation vor.
 
@@ -236,20 +236,20 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 1) <a id="p9-1"></a>Mitglieder des AStA können keine stimmberechtigten Mitglieder des StuPa sein. Für die Dauer ihrer Amtszeit im AStA ruht ihr Mandat im Studierendenparlament.
 
-2) <a id="p9-2"></a>Ruht das Mandat einer Person, verliert diese für den entsprechenden Zeitraum ihr Stimmrecht. Für die Dauer des Ruhens rückt die nächste Person der entsprechenden Wahlliste nach. Fällt der Grund für das Ruhen weg, kehrt die ursprüngliche Person als stimmberechtigtes Mitglied zurück; die nachgerückte Person scheidet aus.
+2) <a id="p9-2"></a>Ruht das Mandat einer Person, verliert diese für den entsprechenden Zeitraum ihr Stimmrecht. Für die Dauer des Ruhens rückt die nächste Person der entsprechenden Liste nach. Fällt der Grund für das Ruhen weg, kehrt die ursprüngliche Person als stimmberechtigtes Mitglied zurück; die nachgerückte Person scheidet aus.
    
 
 ### § 14 Vertretung in einzelnen Sitzungen  <a id="p9a"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p09a-vertretung-in-einzelnen-sitzungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p09a-vertretung-in-einzelnen-sitzungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p9a-1"></a>Ist ein stimmberechtigtes Mitglied des StuPa an der Teilnahme an einer Sitzung verhindert, kann es sich für diese Sitzung vertreten lassen. Es vertritt die nächste Person der Wahlliste, über die das Mitglied gewählt wurde, die noch kein Mandat hat und an der Sitzung teilnehmen kann.
+1) <a id="p9a-1"></a>Ist ein stimmberechtigtes Mitglied des StuPa an der Teilnahme an einer Sitzung verhindert, kann es sich für diese Sitzung vertreten lassen. Es vertritt die nächste Person der Liste, über die das Mitglied gewählt wurde, die noch kein Mandat hat und an der Sitzung teilnehmen kann.
 
 2) <a id="p9a-2"></a>Das Mitglied teilt die Verhinderung dem Präsidium des StuPa vor Beginn der Sitzung in Textform mit.
 
 3) <a id="p9a-3"></a>Die vertretende Person hat in der Sitzung die Rechte eines stimmberechtigten Mitglieds. Sie ist an Weisungen nicht gebunden. Sie kann nicht in Ämter gewählt werden, die stimmberechtigten Mitgliedern des StuPa vorbehalten sind.
 
-4) <a id="p9a-4"></a>Eine Person kann in einer Sitzung nur ein Mitglied vertreten. Steht keine Person der Wahlliste zur Verfügung, bleibt der Sitz in dieser Sitzung unbesetzt.
+4) <a id="p9a-4"></a>Eine Person kann in einer Sitzung nur ein Mitglied vertreten. Steht keine Person der Liste zur Verfügung, bleibt der Sitz in dieser Sitzung unbesetzt.
 
 ### § 15 Das Präsidium des StuPa  <a id="p10"></a>
 
@@ -444,7 +444,8 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 4) <a id="p18-4"></a>Die Referierenden der Autonomen Referate werden vom StuPa gewählt. Das Vorschlagsrecht haben ausschließlich die Studierenden, die das jeweilige Referat vertritt; sie üben es in einer Versammlung aus, zu der das Referat hochschulöffentlich einlädt. Die Zugehörigkeit beruht auf Selbstzuordnung; Nachweise und Angaben zur Person werden nicht verlangt. Die Autonomen Referate sind nur dem Personenkreis, den sie vertreten, und dem StuPa rechenschaftspflichtig.
 
 5) <a id="p18-4a"></a>Geht innerhalb von 2 Monaten nach der Versammlung kein Vorschlag ein, bleibt das Referat unbesetzt. Das StuPa lädt in jedem Semester erneut zu einer Versammlung ein.
-6) <a id="p18-5"></a>Den Autonomen Referaten werden im Haushaltsplan eigene Haushaltstitel in angemessener Höhe zugewiesen. Über die Verwendung entscheidet das jeweilige Referat; die Bewirtschaftung richtet sich nach § 7 HWVO NRW.
+
+6) <a id="p18-5"></a>Den Autonomen Referaten werden im Haushaltsplan eigene Haushaltstitel in angemessener Höhe zugewiesen. Über die Verwendung entscheidet das jeweilige Referat; die Bewirtschaftung richtet sich nach § 7 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW) vom 6. Oktober 2005 (GV. NRW. S. 824) in der jeweils geltenden Fassung.
 
 ## Teil 6 Fachschaften
 
@@ -532,14 +533,8 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p24a-3"></a>Die Zahl der Mitglieder der Fachschaftsräte nach dieser Satzung gilt ab Inkrafttreten dieser Satzung.
 
-### § 34 Außerkrafttreten  <a id="p24c"></a>
-
-<sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p24c-ausserkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p24c-ausserkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
-
-<a id="p24c-1"></a>Mit dem Inkrafttreten dieser Satzung tritt die Satzung der Studierendenschaft der Hochschule Niederrhein (Ersatzvornahme) vom 15. April 1982 in der Fassung vom 10. Oktober 1989 (Amtl. Bek. HSNR 2/1982, ber. 3/1982), zuletzt geändert durch Ordnung vom 28. September 2026 (Amtl. Bek. HSNR 26/2026), außer Kraft.
-
-### § 35 Inkrafttreten  <a id="p25"></a>
+### § 34 Inkrafttreten, Außerkrafttreten  <a id="p25"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/satzung/satzung-der-studierendenschaft/p25-inkrafttreten-und-ausserkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/satzung/satzung-der-studierendenschaft?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p25-inkrafttreten-und-ausserkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-<a id="p25-1"></a>Diese Satzung tritt nach ihrer Genehmigung durch das Präsidium der Hochschule Niederrhein am Tag nach ihrer Veröffentlichung in den Amtlichen Bekanntmachungen der Hochschule Niederrhein in Kraft.
+<a id="p25-1"></a>Diese Satzung tritt nach ihrer Genehmigung durch das Präsidium der Hochschule Niederrhein am Tag nach ihrer Veröffentlichung in den Amtlichen Bekanntmachungen der Hochschule Niederrhein in Kraft. Gleichzeitig tritt die Satzung der Studierendenschaft der Hochschule Niederrhein (Ersatzvornahme) vom 15. April 1982 in der Fassung vom 10. Oktober 1989 (Amtl. Bek. HSNR 2/1982, ber. 3/1982), zuletzt geändert durch Ordnung vom 28. September 2026 (Amtl. Bek. HSNR 26/2026), außer Kraft.

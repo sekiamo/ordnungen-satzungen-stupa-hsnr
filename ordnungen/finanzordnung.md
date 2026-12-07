@@ -2,7 +2,7 @@
 
 > **Gesamttext – bitte hier nicht bearbeiten.** Diese Datei wird automatisch aus den Einzelparagraphen in [`finanzordnung/`](finanzordnung/aufbau.md) erzeugt. Änderungen gehören in die jeweilige Paragraphen-Datei dort.
 
-Aufgrund des § 57 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft hat das Studierendenparlament der Hochschule Niederrhein die folgende Finanzordnung beschlossen:
+Aufgrund des § 57 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein die folgende Finanzordnung beschlossen:
 
 ## Teil 1 Allgemeines
 
@@ -22,7 +22,7 @@ Aufgrund des § 57 des Gesetzes über die Hochschulen des Landes Nordrhein-Westf
 
 2) <a id="p2-2"></a>Die Gelder der Studierendenschaft sind öffentliche Mittel. Sie dürfen ausschließlich zur Erfüllung der gesetzlichen und satzungsgemäßen Aufgaben der Studierendenschaft verwendet werden.
 
-3) <a id="p2-3"></a>Verletzt ein Mitglied eines Organs der Studierendenschaft oder einer Fachschaft vorsätzlich oder grob fahrlässig die ihm nach dieser Ordnung obliegenden Pflichten, so hat es der Studierendenschaft den daraus entstandenen Schaden zu ersetzen (Haftung).
+3) <a id="p2-3"></a>Verletzt ein Mitglied eines Organs der Studierendenschaft oder einer Fachschaft vorsätzlich oder grob fahrlässig die ihm nach dieser Ordnung obliegenden Pflichten, so ersetzt es der Studierendenschaft den daraus entstandenen Schaden (Haftung).
 
 ## Teil 2 Der Haushaltsplan
 
@@ -46,7 +46,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p05-verabschiedung-und-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p05-verabschiedung-und-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans, den der AStA nach [§ 30 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p22a-1) der Satzung aufstellt, ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
+1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans, den der Allgemeine Studierendenausschuss (AStA) nach [§ 30 Absatz 1](../satzung/satzung-der-studierendenschaft.md#p22a-1) der Satzung aufstellt, ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
 
 2) <a id="p5-3"></a>Dem Beschluss über den Haushaltsplan geht mindestens eine Lesung im StuPa voraus.
 
@@ -98,7 +98,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p09-ruecklagen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p09-ruecklagen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p9-1"></a>Die Studierendenschaft hat zur Gewährleistung ihrer Zahlungsfähigkeit eine Betriebsmittelrücklage zu unterhalten. Diese beträgt mindestens 5 Prozent der im Haushaltsplan veranschlagten Einnahmen aus nicht zweckgebundenen Beiträgen.
+1) <a id="p9-1"></a>Die Studierendenschaft unterhält zur Gewährleistung ihrer Zahlungsfähigkeit eine Betriebsmittelrücklage. Diese beträgt mindestens 5 Prozent der im Haushaltsplan veranschlagten Einnahmen aus nicht zweckgebundenen Beiträgen.
 
 2) <a id="p9-2"></a>Die Rücklagen sind gegen Missbrauch gesichert und verzinslich bei Kreditinstituten anzulegen.
 
@@ -130,13 +130,13 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 1) <a id="p12-1"></a>Mitgliedern der Studierendenschaft, die sich in erheblichem Maß zeitlich für die studentische Selbstverwaltung betätigen, kann eine monatliche Aufwandsentschädigung gewährt werden.
 
-2) <a id="p12-2"></a>Die Höhe der Aufwandsentschädigung für Referatsbesetzungen beträgt maximal 560 Euro.
+2) <a id="p12-2"></a>Die Höhe der Aufwandsentschädigung für Referatsbesetzungen beträgt höchstens 560 Euro.
 
-3) <a id="p12-3"></a>Die Höhe der Aufwandsentschädigung für den AStA-Vorstand beträgt maximal 1 200 Euro.
+3) <a id="p12-3"></a>Die Höhe der Aufwandsentschädigung für den AStA-Vorstand beträgt höchstens 1 200 Euro.
 
-4) <a id="p12-5"></a>Die Höhe der Aufwandsentschädigung für den FSR-Vorstand beträgt maximal 560 Euro.
+4) <a id="p12-5"></a>Die Höhe der Aufwandsentschädigung für den Vorstand eines Fachschaftsrats (FSR-Vorstand) beträgt höchstens 560 Euro.
 
-5) <a id="p12-6"></a>Die Höhe der Aufwandsentschädigung für das Präsidium des StuPa beträgt maximal 560 Euro.
+5) <a id="p12-6"></a>Die Höhe der Aufwandsentschädigung für das Präsidium des StuPa beträgt höchstens 560 Euro.
 
 6) <a id="p12-4"></a>Die Beträge nach den Absätzen 2 bis 5 gelten je Person. Sie umfassen alle Kosten der Studierendenschaft einschließlich Steuern und Sozialabgaben.
 

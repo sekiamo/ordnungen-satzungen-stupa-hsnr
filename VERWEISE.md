@@ -2,7 +2,7 @@
 
 > **Automatisch erzeugt – bitte nicht bearbeiten.** Die Liste entsteht bei jedem Push aus `tools/check_verweise.py --write-liste`. Sie zeigt, wer auf welchen Paragraphen/Absatz verweist. Wird ein hier gelistetes Ziel geändert, schlägt die Prüfung Alarm (siehe TECHNIK.md, Abschnitt „Querverweise prüfen“).
 
-118 Verweise mit Link, 9 Verweise im Fließtext.
+118 Verweise mit Link, 10 Verweise im Fließtext.
 
 ## Verweise mit Link, nach Ziel
 
@@ -70,11 +70,11 @@
 | satzung-der-studierendenschaft § 31 Abs. 3 (`p23-4`) | Teil 2 der Geschäftsordnung des StuPa gilt für alle Gremien der Studie | geschaeftsordnung-stupa § 1 Abs. 2 |
 | wahlordnung § 3 Abs. 4 (`p3-4`) | Das Studierendenparlament kann beschließen, die Wahlen nach Absatz 2 a | wahlordnung § 1 Abs. 3<br>wahlordnung § 2 Abs. 1<br>wahlordnung § 20 Abs. 1 |
 | wahlordnung § 7 (`p7`) | ### § # Wahlleitung 1) Der Wahlausschuss wählt aus seiner Mitte eine v | fachschaftsrahmenordnung § 6 Abs. 1<br>satzung-der-studierendenschaft § 17 Abs. 1 |
-| wahlordnung § 12 (`p12`) | ### § # Wahlvorschläge 1) Wahlvorschläge werden auf Vordrucken eingere | wahlordnung § 13 Abs. 2 |
+| wahlordnung § 12 (`p12`) | ### § # Wahlvorschläge 1) Wahlvorschläge (Listen) werden auf Vordrucke | wahlordnung § 13 Abs. 2 |
 | wahlordnung § 12 Abs. 5 (`p12-5`) | Bei der Aufstellung von Wahlvorschlägen soll auf eine geschlechtsparit | wahlordnung § 10 Abs. 2 |
 | wahlordnung § 12 Abs. 6 (`p12-6`) | Wahlvorschläge müssen spätestens 3 Wochen vor dem ersten Wahltag bei d | wahlordnung § 13 Abs. 1 |
 | wahlordnung § 13 Abs. 2 (`p13-2`) | Wahlvorschläge, die den Erfordernissen des § # Absatz 1, 2 oder 4 nich | wahlordnung § 14 Abs. 2 |
-| wahlordnung § 13 Abs. 3 (`p13-3`) | Nach Ablauf der Berichtigungsfrist hat der Wahlausschuss anhand des Wä | wahlordnung § 14 Abs. 2 |
+| wahlordnung § 13 Abs. 3 (`p13-3`) | Nach Ablauf der Berichtigungsfrist prüft der Wahlausschuss anhand des  | wahlordnung § 14 Abs. 2 |
 | wahlordnung § 13 Abs. 5 (`p13-5`) | Gegen die Zurückweisung eines Wahlvorschlags oder die Streichung einer | wahlordnung § 11 Abs. 3<br>wahlordnung § 14 Abs. 2 |
 | wahlordnung § 16 Abs. 2 (`p16-2`) | Dem Stimmzettel muss zu entnehmen sein: 1. das Kennwort und die Kandid | wahlordnung § 15 |
 | wahlordnung § 26 (`p27`) | ### § # Wahlprüfung 1) Gegen das Ergebnis der Wahlen kann binnen 2 Woc | wahlordnung § 13 Abs. 5 |
@@ -88,6 +88,7 @@ Diese Verweise sind nur Text („§ 5 Abs. 2“). Sie werden nur als Hinweis gep
 |---|---|---|
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 53 Absatz 4 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 56 Absatz 1 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
+| satzung-der-studierendenschaft § 26 Abs. 6 | § 7 | satzung/satzung-der-studierendenschaft/p18-autonome-referate.md:19 |
 | satzung-der-studierendenschaft § 28 Abs. 2 | § 7 | satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md:5 |
 | fachschaftsrahmenordnung (00-eingangsformel.md) | § 56 Absatz 1 | ordnungen/fachschaftsrahmenordnung/00-eingangsformel.md:1 |
 | finanzordnung (00-eingangsformel.md) | § 57 | ordnungen/finanzordnung/00-eingangsformel.md:1 |
