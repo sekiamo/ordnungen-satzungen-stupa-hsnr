@@ -1,6 +1,6 @@
 ### § 10 Wahlausschreiben  <a id="p10"></a>
 
-1) <a id="p10-1"></a>Die Wahlleitung veröffentlicht spätestens 45 Tage vor dem ersten Wahltag das Wahlausschreiben.
+1) <a id="p10-1"></a>Die Wahlleitung veröffentlicht spätestens 45 Tage vor dem 1. Wahltag das Wahlausschreiben.
 
 2) <a id="p10-2"></a>Das Wahlausschreiben muss mindestens enthalten:
 

@@ -25,6 +25,7 @@ jeden Paragraphen als eigene Datei (rechte Spalte, siehe
 | Finanzordnung | [ordnungen/finanzordnung.md](ordnungen/finanzordnung.md) | [ordnungen/finanzordnung/](ordnungen/finanzordnung/aufbau.md) |
 | Geschäftsordnung des Studierendenparlaments (GO) | [ordnungen/geschaeftsordnung-stupa.md](ordnungen/geschaeftsordnung-stupa.md) | [ordnungen/geschaeftsordnung-stupa/](ordnungen/geschaeftsordnung-stupa/aufbau.md) |
 | Wahlordnung (Entwurf, an die neue Satzung angepasst) | [ordnungen/wahlordnung.md](ordnungen/wahlordnung.md) | [ordnungen/wahlordnung/](ordnungen/wahlordnung/aufbau.md) |
+| Leitfaden für Fachschaftsräte (Arbeitshilfe, keine Ordnung) | [ordnungen/leitfaden-fachschaftsraete.md](ordnungen/leitfaden-fachschaftsraete.md) | – |
 | Muster: Erklärung zur pflichtbewussten Verwaltung der Finanzen des Fachschaftsrats | [vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md](vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md) | – |
 
 ## Struktur

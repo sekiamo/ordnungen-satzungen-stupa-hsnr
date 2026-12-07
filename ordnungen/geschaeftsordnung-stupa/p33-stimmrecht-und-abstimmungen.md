@@ -4,7 +4,7 @@
 
 2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen in [§ 5 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p4a-2) der Satzung.
 
-3) <a id="p33-3"></a>Sind mehr als die Hälfte der abgegebenen Stimmen Enthaltungen oder ungültig, wird die Abstimmung unverzüglich wiederholt. Tritt dies erneut ein, zählen in einem unverzüglich durchzuführenden dritten Abstimmungsgang nur die Ja- und Nein-Stimmen.
+3) <a id="p33-3"></a>Sind mehr als die Hälfte der abgegebenen Stimmen Enthaltungen oder ungültig, wird die Abstimmung unverzüglich wiederholt. Tritt dies erneut ein, zählen in einem unverzüglich durchzuführenden 3. Abstimmungsgang nur die Ja- und Nein-Stimmen.
 
 4) <a id="p33-4"></a>Auf Verlangen von 5 Mitgliedern des StuPa wird namentlich, auf Verlangen eines Mitglieds geheim abgestimmt. Das Verlangen nach geheimer Abstimmung geht dem Verlangen nach namentlicher Abstimmung vor.
 

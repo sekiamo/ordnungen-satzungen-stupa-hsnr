@@ -24,6 +24,6 @@
 
 5) <a id="p12-5"></a>Bei der Aufstellung von Wahlvorschlägen soll auf eine geschlechtsparitätische Repräsentanz geachtet werden.
 
-6) <a id="p12-6"></a>Wahlvorschläge müssen spätestens 3 Wochen vor dem ersten Wahltag bei der Wahlleitung eingehen. Die Entgegennahme durch andere berechtigte Personen ist zulässig, sofern diese im Wahlausschreiben benannt sind. Nicht fristgerecht eingereichte Wahlvorschläge werden nicht berücksichtigt.
+6) <a id="p12-6"></a>Wahlvorschläge müssen spätestens 3 Wochen vor dem 1. Wahltag bei der Wahlleitung eingehen. Die Entgegennahme durch andere berechtigte Personen ist zulässig, sofern diese im Wahlausschreiben benannt sind. Nicht fristgerecht eingereichte Wahlvorschläge werden nicht berücksichtigt.
 
 7) <a id="p12-7"></a>Wahlvorschläge können auch als vollständig lesbare digitalisierte Dokumente per E-Mail an die im Wahlausschreiben angegebene E-Mail-Adresse der Wahlleitung eingereicht werden. Dies gilt auch für berichtigte Wahlvorschläge.

@@ -5,11 +5,11 @@
 
 - [Eingangsformel](00-eingangsformel.md)
 
-## Teil 1 Allgemeines
+## Abschnitt 1 Allgemeines
 
 - [§ 1 Geltungsbereich](p01-geltungsbereich.md)
 
-## Teil 2 Regeln für alle Gremien
+## Abschnitt 2 Regeln für alle Gremien
 
 - [§ 2 Umlaufverfahren](p02-umlaufverfahren.md)
 - [§ 3 Digitale Teilnahme bei eingeschränkter Teilhabe](p03-digitale-teilnahme-bei-eingeschraenkter-teilhabe.md)
@@ -21,7 +21,7 @@
 - [§ 9 Mitwirkungsverbot bei persönlicher Betroffenheit](p08a-mitwirkungsverbot.md)
 - [§ 10 Geheime Abstimmungen in elektronischer Kommunikation](p08b-geheime-abstimmungen-in-elektronischer-kommunikation.md)
 
-## Teil 3 Konstituierung und Präsidium
+## Abschnitt 3 Konstituierung und Präsidium
 
 - [§ 11 Konstituierende Sitzung](p09-konstituierende-sitzung.md)
 - [§ 12 Mitglieder des StuPa](p10-mitglieder-des-stupa.md)
@@ -29,25 +29,25 @@
 - [§ 14 Leitung der Sitzung](p12-leitung-der-sitzung.md)
 - [§ 15 Nachwahl im Präsidium](p13-nachwahl-im-praesidium.md)
 
-## Teil 4 Ordnung in der Sitzung
+## Abschnitt 4 Ordnung in der Sitzung
 
 - [§ 16 Einspruch gegen Ermessensentscheidungen](p14-einspruch-gegen-ermessensentscheidungen.md)
 - [§ 17 Ordnungsmaßnahmen](p15-ordnungsmassnahmen.md)
 
-## Teil 5 Fraktionen
+## Abschnitt 5 Fraktionen
 
 - [§ 18 Fraktionswechsel](p16-fraktionswechsel.md)
 - [§ 19 Organisation der Fraktionen](p17-organisation-der-fraktionen.md)
 - [§ 20 Fraktionspausen](p18-fraktionspausen.md)
 
-## Teil 6 Ausschüsse
+## Abschnitt 6 Ausschüsse
 
 - [§ 21 Einsetzung und Besetzung der Ausschüsse](p19-einsetzung-und-besetzung-der-ausschuesse.md)
 - [§ 22 Vorsitz der Ausschüsse](p20-vorsitz-der-ausschuesse.md)
 - [§ 23 Verfahren in den Ausschüssen](p21-verfahren-in-den-ausschuessen.md)
 - [§ 24 Bericht des Untersuchungsausschusses](p22-bericht-des-untersuchungsausschusses.md)
 
-## Teil 7 Einberufung und Tagesordnung
+## Abschnitt 7 Einberufung und Tagesordnung
 
 - [§ 25 Einladung](p23-einladung.md)
 - [§ 26 Tagesordnung](p24-tagesordnung.md)
@@ -55,7 +55,7 @@
 - [§ 28 Feststellung der Beschlussfähigkeit](p26-feststellung-der-beschlussfaehigkeit.md)
 - [§ 29 Genehmigung der Tagesordnung](p27-genehmigung-der-tagesordnung.md)
 
-## Teil 8 Sitzungsverlauf und Anträge
+## Abschnitt 8 Sitzungsverlauf und Anträge
 
 - [§ 30 Gang der Sitzung](p28-gang-der-sitzung.md)
 - [§ 31 Wiederaufnahme der Beratung](p29-wiederaufnahme-der-beratung.md)
@@ -63,25 +63,25 @@
 - [§ 33 Einbringung von Anträgen](p31-einbringung-von-antraegen.md)
 - [§ 34 Anträge auf Abwahl](p32-antraege-auf-abwahl.md)
 
-## Teil 9 Abstimmungen und Wahlen
+## Abschnitt 9 Abstimmungen und Wahlen
 
 - [§ 35 Stimmrecht und Abstimmungen](p33-stimmrecht-und-abstimmungen.md)
 - [§ 36 Abstimmungsverfahren](p34-abstimmungsverfahren.md)
 - [§ 37 Wahlen](p35-wahlen.md)
 
-## Teil 10 Behandlung von Anträgen und Geschäftsordnungsanträge
+## Abschnitt 10 Behandlung von Anträgen und Geschäftsordnungsanträge
 
 - [§ 38 Behandlung von Anträgen](p36-behandlung-von-antraegen.md)
 - [§ 39 Persönliche Erklärungen](p37-persoenliche-erklaerungen.md)
 - [§ 40 Grundsätze für Anträge zur Geschäftsordnung](p38-grundsaetze-fuer-antraege-zur-geschaeftsordnung.md)
 - [§ 41 Anträge zur Geschäftsordnung](p39-antraege-zur-geschaeftsordnung.md)
 
-## Teil 11 Protokoll
+## Abschnitt 11 Protokoll
 
 - [§ 42 Inhalt des Protokolls](p40-inhalt-des-protokolls.md)
 - [§ 43 Ausfertigung und Genehmigung des Protokolls](p41-ausfertigung-und-genehmigung-des-protokolls.md)
 
-## Teil 12 Schlussbestimmungen
+## Abschnitt 12 Schlussbestimmungen
 
 - [§ 44 Auslegung der Geschäftsordnung](p42-auslegung-der-geschaeftsordnung.md)
 - [§ 45 Abweichung im Einzelfall](p43-abweichung-im-einzelfall.md)
