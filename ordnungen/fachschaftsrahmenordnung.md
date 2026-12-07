@@ -2,6 +2,8 @@
 
 > **Gesamttext – bitte hier nicht bearbeiten.** Diese Datei wird automatisch aus den Einzelparagraphen in [`fachschaftsrahmenordnung/`](fachschaftsrahmenordnung/aufbau.md) erzeugt. Änderungen gehören in die jeweilige Paragraphen-Datei dort.
 
+Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft hat das Studierendenparlament der Hochschule Niederrhein die folgende Fachschaftsrahmenordnung beschlossen:
+
 ## Teil 1 Allgemeines und Gliederung
 
 ### § 1 Begriffsbestimmung und Stellung der Fachschaften <a id="p1"></a>
@@ -20,7 +22,7 @@
 
     1. die Vertretung der fachlichen und sozialen Belange ihrer Mitglieder im Fachbereich,
 
-    2. die Beratung von Studierenden und die Betreuung der Studienanfängerinnen und Studienanfänger (zum Beispiel Erstsemestereinführung),
+    2. die Beratung von Studierenden und die Betreuung der Studienanfängerinnen und Studienanfänger einschließlich der Erstsemestereinführung,
 
     3. die Mitwirkung an der Studienreform und die Förderung der interdisziplinären Zusammenarbeit und
 
@@ -46,11 +48,11 @@
 
 2) <a id="p4-2"></a>Die FSVV wird vom Fachschaftsrat einberufen.
 
-3) <a id="p4-3"></a>Sie muss einberufen werden, wenn mindestens 10 Prozent der Mitglieder der Fachschaft oder die Hälfte der Mitglieder des Fachschaftsrats dies schriftlich unter Angabe von Gründen (Tagesordnung oder Abstimmungsfragen) verlangen.
+3) <a id="p4-3"></a>Sie muss einberufen werden, wenn mindestens 10 Prozent der Mitglieder der Fachschaft oder die Hälfte der Mitglieder des Fachschaftsrats dies schriftlich unter Angabe der Tagesordnung oder der Abstimmungsfragen verlangen.
 
-4) <a id="p4-4"></a>Die Einladung zur FSVV erfolgt spätestens 14 Kalendertage vor der Versammlung durch fachschaftsöffentliche Bekanntmachung (zum Beispiel Aushang, E-Mail oder Internetseite).
+4) <a id="p4-4"></a>Die Einladung zur FSVV erfolgt spätestens 14 Kalendertage vor der Versammlung durch fachschaftsöffentliche Bekanntmachung.
 
-5) <a id="p4-5"></a>Beschlüsse der FSVV binden den Fachschaftsrat, solange sie nicht dem Hochschulgesetz NRW, der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW), der Satzung oder der Finanzordnung widersprechen.
+5) <a id="p4-5"></a>Beschlüsse der FSVV binden den Fachschaftsrat, wenn mindestens 20 Prozent der Mitglieder der Fachschaft an der Abstimmung teilgenommen haben; andernfalls gelten sie als Empfehlung. Die Bindung besteht nur, soweit die Beschlüsse nicht dem HG, der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW), der Satzung oder der Finanzordnung widersprechen.
 
 ### § 5 Der Fachschaftsrat (FSR) <a id="p5"></a>
 
@@ -78,7 +80,7 @@
 
 8) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
 
-9) <a id="p5-8"></a>Eine Sitzung ist einzuberufen wenn mindestens zwei Mitglieder dies schriftlich vom Vorsitz fordern.
+9) <a id="p5-8"></a>Der Vorsitz beruft eine Sitzung ein, wenn mindestens 2 Mitglieder es in Textform verlangen.
 
 ## Teil 3 Fachschaftsübergreifende Zusammenarbeit
 
@@ -88,7 +90,7 @@
 
 1) <a id="p6-1"></a>Zur Förderung der Kommunikation, des Informationsaustausches und der Koordination fachbereichsübergreifender Projekte wird eine Fachschaftsrätekonferenz (FSRK) gebildet.
 
-2) <a id="p6-2"></a>Mitglieder der FSRK sind die Vorsitzenden (oder von ihnen delegierte Mitglieder) aller Fachschaftsräte sowie beratend der AStA-Vorstand und das Präsidium des Studierendenparlaments.
+2) <a id="p6-2"></a>Mitglieder der FSRK sind der Vorsitz jedes Fachschaftsrats oder ein von ihm benanntes Mitglied des Fachschaftsrats sowie mit beratender Stimme der AStA-Vorstand und das Präsidium des Studierendenparlaments.
 
 3) <a id="p6-3"></a>Die FSRK tagt regelmäßig und gibt bei Bedarf Empfehlungen an den AStA oder das StuPa ab, insbesondere wenn es um die gerechte Verteilung der Fachschaftsgelder geht.
 
@@ -100,11 +102,11 @@
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p07-selbstbewirtschaftungsmittel-und-haushaltsfuehrung.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p7-1"></a>Die Fachschaften erhalten aus dem Haushalt der Studierendenschaft Gelder zur eigenverantwortlichen Erfüllung ihrer Aufgaben (Selbstbewirtschaftungsmittel) gemäß § 16 Absatz 1 HWVO NRW.
+1) <a id="p7-1"></a>Die Fachschaften erhalten aus dem Haushalt der Studierendenschaft Gelder zur eigenverantwortlichen Erfüllung ihrer Aufgaben (Selbstbewirtschaftungsmittel) nach § 56 Absatz 2 HG und § 16 HWVO NRW.
 
 2) <a id="p7-2"></a>Die Höhe der Zuweisung ergibt sich aus der Finanzordnung der Studierendenschaft und setzt sich in der Regel aus einem Sockelbetrag und einem variablen, studierendenzahlabhängigen Pro-Kopf-Betrag zusammen.
 
-3) <a id="p7-3"></a>Jede Fachschaft ist zur Aufstellung eines eigenen Haushaltsplans verpflichtet. Die Mittel dürfen nur streng zweckgebunden für Aufgaben der Fachschaft und unter Beachtung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit ausgegeben werden.
+3) <a id="p7-3"></a>Jede Fachschaft ist zur Aufstellung eines eigenen Haushaltsplans verpflichtet. Die Mittel dürfen nur zweckgebunden für Aufgaben der Fachschaft und unter Beachtung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit ausgegeben werden.
 
 4) <a id="p7-4"></a>Das Haushaltsjahr läuft parallel zu dem der Studierendenschaft und wird in der Finanzordnung der Studierendenschaft geregelt.
 
@@ -112,11 +114,11 @@
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p08-das-finanzreferat-der-fachschaft.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p08-das-finanzreferat-der-fachschaft.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p8-1"></a>Das Finanzreferat ist für die ordnungsgemäße Kassenführung, das Führen des Kassenbuchs und die Aufbewahrung aller Belege (Rechnungen, Quittungen) verantwortlich. Es gilt der Grundsatz: Keine Buchung ohne Beleg.
+1) <a id="p8-1"></a>Das Finanzreferat ist für die ordnungsgemäße Kassenführung, das Führen des Kassenbuchs und die Aufbewahrung aller Belege wie Rechnungen und Quittungen verantwortlich. Es gilt der Grundsatz: Keine Buchung ohne Beleg.
 
 2) <a id="p8-2"></a>Auszahlungen der Fachschaftsgelder durch den AStA an die Fachschaft als Selbstbewirtschaftungsmittel setzen voraus, dass das Finanzreferat der Fachschaft eine Erklärung an den AStA übermittelt, in welcher bestätigt wird, dass die verantwortlichen Personen sich mit der HWVO NRW beschäftigt haben und sich der Aufgaben nach [Absatz 1](#p8-1) dieser Ordnung bewusst sind.
 
-3) <a id="p8-3"></a>Jede Kassenanordnung der Fachschaft muss von mindestens 2 berechtigten Personen des FSR (meist das Finanzreferat der Fachschaft und der Vorsitz) unterzeichnet werden (Vier-Augen-Prinzip).
+3) <a id="p8-3"></a>Jede Kassenanordnung der Fachschaft muss von mindestens 2 berechtigten Mitgliedern des FSR unterzeichnet werden (Vier-Augen-Prinzip).
 
 ### § 9 Kassenprüfung und Jahresabschluss <a id="p9"></a>
 
@@ -136,7 +138,7 @@
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p10-eigene-fachschaftsordnungen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p10-eigene-fachschaftsordnungen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p10-1"></a>Jede Fachschaft kann sich zur detaillierten Regelung ihrer internen Abläufe (zum Beispiel genauere Regelung von Fachschafts-Referaten wie „Partyreferat“ oder „Erstsemesterreferat“) eine eigene Fachschaftsordnung (FO) geben.
+1) <a id="p10-1"></a>Jede Fachschaft kann sich zur Regelung ihrer internen Abläufe, insbesondere ihrer Referate, eine eigene Fachschaftsordnung (FO) geben.
 
 2) <a id="p10-2"></a>Die Fachschaftsordnung wird vom Fachschaftsrat entworfen und von der FSVV beschlossen. Sie darf dieser Rahmenordnung, der Satzung der Studierendenschaft und der Finanzordnung und dem Gesetz nicht widersprechen.
 
