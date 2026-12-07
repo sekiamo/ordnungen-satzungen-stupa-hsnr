@@ -46,19 +46,26 @@
 
 - [§ 28 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
 
-## Abschnitt 5 Wahlen zum AStA
+## Abschnitt 5 Wahl des AStA-Vorstands und der Leitung des Finanzreferats
 
 - [§ 29 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
-- [§ 30 Wahl der Referierenden der Autonomen Referate](p32a-wahl-der-referierenden-der-autonomen-referate.md)
 
-## Abschnitt 6 Wahlen zu den Fachschaftsräten
+## Abschnitt 6 Wahl der Referierenden der Autonomen Referate
 
-- [§ 31 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 30 Wahlberechtigung und Wählbarkeit](p32a-wahlberechtigung-und-waehlbarkeit.md)
+- [§ 31 Einberufung und Leitung der Versammlung](p32b-einberufung-und-leitung-der-versammlung.md)
+- [§ 32 Kandidatur](p32c-kandidatur.md)
+- [§ 33 Wahlhandlung und Wahlergebnis](p32d-wahlhandlung-und-wahlergebnis.md)
+- [§ 34 Einspruch, Bestätigung und Abwahl](p32e-einspruch-bestaetigung-und-abwahl.md)
 
-## Abschnitt 7 Urabstimmung
+## Abschnitt 7 Wahlen zu den Fachschaftsräten
 
-- [§ 32 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+- [§ 35 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
-## Abschnitt 8 Schlussbestimmungen
+## Abschnitt 8 Urabstimmung
 
-- [§ 33 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
+- [§ 36 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+
+## Abschnitt 9 Schlussbestimmungen
+
+- [§ 37 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
