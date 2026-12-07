@@ -1,6 +1,6 @@
 ### § 10 Wahlausschreiben  <a id="p10"></a>
 
-1) <a id="p10-1"></a>Die Wahlleiterin oder der Wahlleiter veröffentlicht spätestens 45 Tage vor dem ersten Wahltag das Wahlausschreiben.
+1) <a id="p10-1"></a>Die Wahlleitung veröffentlicht spätestens 45 Tage vor dem ersten Wahltag das Wahlausschreiben.
 
 2) <a id="p10-2"></a>Das Wahlausschreiben muss mindestens enthalten:
 
@@ -18,7 +18,7 @@
 
    7. einen Hinweis darauf, dass bei der Aufstellung von Wahlvorschlägen auf eine geschlechtsparitätische Repräsentanz geachtet werden soll ([§ 12 Absatz 5](p12-wahlvorschlaege.md#p12-5));
 
-   8. die für die Entgegennahme der Wahlvorschläge verantwortlichen Personen und die E-Mail-Adresse der Wahlleiterin oder des Wahlleiters;
+   8. die für die Entgegennahme der Wahlvorschläge verantwortlichen Personen und die E-Mail-Adresse der Wahlleitung;
 
    9. Ort und Zeit an dem die Wahlvorschläge abgegeben werden können;
 

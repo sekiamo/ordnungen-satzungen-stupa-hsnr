@@ -2,7 +2,7 @@
 
 > Jeder Paragraph liegt hier als eigene Datei. Diese Datei legt Reihenfolge und Teil-Überschriften fest. Der lesbare Gesamttext ist [wahlordnung.md](../wahlordnung.md) und wird automatisch aus diesen Dateien erzeugt – bitte nur hier arbeiten.
 
-> Geltende Fassung: Wahlordnung vom 21. Oktober 2026 (Amtl. Bek. HSNR 29/2026), unverändert übernommen. Die automatische Nummerierung zählt durch: § 9 (gestrichen) entfällt, aus §§ 15a, 16a bis 16c werden fortlaufende Nummern.
+> Entwurf: Wahlordnung vom 21. Oktober 2026 (Amtl. Bek. HSNR 29/2026), angepasst an die neue Satzung und die Geschäftsordnung des StuPa. Die unveränderte geltende Fassung steht in der Git-Historie (PR #24).
 
 - [Eingangsformel](00-eingangsformel.md)
 
@@ -17,7 +17,7 @@
 ## II Wahlausschuss und Wahlleitung
 
 - [§ 6 Wahlausschuss](p06-wahlausschuss.md)
-- [§ 7 Wahlleiterin oder Wahlleiter](p07-wahlleiterin-oder-wahlleiter.md)
+- [§ 7 Wahlleitung](p07-wahlleiterin-oder-wahlleiter.md)
 - [§ 8 Einberufung des Wahlausschusses](p08-einberufung-des-wahlausschusses.md)
 
 ## III Wahl zum Studierendenparlament
@@ -41,24 +41,20 @@
 - [§ 25 Aufbewahrung der Unterlagen](p25-aufbewahrung-der-unterlagen.md)
 - [§ 26 Zusammentritt des Studierendenparlaments](p26-zusammentritt-des-studierendenparlaments.md)
 - [§ 27 Wahlprüfung](p27-wahlpruefung.md)
-- [§ 28 Nachrücken von Kandidaten](p28-nachruecken-von-kandidaten.md)
+- [§ 28 Nachrücken](p28-nachruecken-von-kandidaten.md)
 
 ## IV Wahl des Präsidiums des Studierendenparlaments
 
-- [§ 29 Zusammensetzung des Präsidiums](p29-zusammensetzung-des-praesidiums.md)
-- [§ 30 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
+- [§ 29 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
 
-## V Wahl des Vorstands des Allgemeinen Studierendenausschusses
+## V Wahl des AStA-Vorstands und der Leitung des Finanzreferats
 
-- [§ 31 Zusammensetzung des Vorstands](p31-zusammensetzung-des-vorstands.md)
-- [§ 32 Wahl des Vorstands](p32-wahl-des-vorstands.md)
+- [§ 30 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
 
 ## VI Wahlen zu den Fachschaftsräten
 
-- [§ 33 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 31 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
 ## VII Schlussbestimmung
 
-- [§ 34 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
-
-- [Ausfertigung](00-ausfertigung.md)
+- [§ 32 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)

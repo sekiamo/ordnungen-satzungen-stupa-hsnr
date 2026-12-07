@@ -4,4 +4,4 @@
 
    1. der Wahlausschuss und
 
-   2. die Wahlleiterin oder der Wahlleiter.
+   2. die Wahlleitung.

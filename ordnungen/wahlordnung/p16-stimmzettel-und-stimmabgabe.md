@@ -1,6 +1,6 @@
 ### § 16 Stimmzettel und Stimmabgabe  <a id="p16"></a>
 
-1) <a id="p16-1"></a>Für die Wahl sind amtliche Stimmzettel zu verwenden. Für die Herstellung ist die Wahlleiterin oder der Wahlleiter zuständig.
+1) <a id="p16-1"></a>Für die Wahl sind amtliche Stimmzettel zu verwenden. Für die Herstellung ist die Wahlleitung zuständig.
 
 2) <a id="p16-2"></a>Dem Stimmzettel muss zu entnehmen sein:
 

@@ -1,1 +1,0 @@
-Ausgefertigt aufgrund des Beschlusses des Studierendenparlaments der Hochschule Niederrhein vom 22. September 2026 und der Genehmigung durch das Präsidium der Hochschule Niederrhein vom 20. Oktober 2026.

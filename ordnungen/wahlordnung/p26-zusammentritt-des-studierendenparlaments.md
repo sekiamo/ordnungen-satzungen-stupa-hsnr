@@ -1,3 +1,3 @@
 ### § 26 Zusammentritt des Studierendenparlaments  <a id="p26"></a>
 
-<a id="p26-1"></a>Das Studierendenparlament tritt spätestens einen Monat nach der Feststellung des amtlichen Wahlergebnisses zu seiner konstituierenden Sitzung zusammen. Die Wahlleiterin oder der Wahlleiter hat zur konstituierenden Sitzung des Studierendenparlaments unter Einhaltung einer Ladungsfrist von einer Woche einzuladen. Bis zur Wahl einer Präsidentin oder eines Präsidenten leitet die Wahlleiterin oder der Wahlleiter die konstituierende Sitzung.
+<a id="p26-1"></a>Für die Einladung zur konstituierenden Sitzung des neu gewählten Studierendenparlaments und deren Leitung bis zur Wahl des Präsidiums gilt [§ 19 Absatz 1](../../satzung/satzung-der-studierendenschaft.md#p10b-0) der Satzung.

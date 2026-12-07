@@ -24,7 +24,7 @@ jeden Paragraphen als eigene Datei (rechte Spalte, siehe
 | Fachschaftsrahmenordnung (FSRO) | [ordnungen/fachschaftsrahmenordnung.md](ordnungen/fachschaftsrahmenordnung.md) | [ordnungen/fachschaftsrahmenordnung/](ordnungen/fachschaftsrahmenordnung/aufbau.md) |
 | Finanzordnung | [ordnungen/finanzordnung.md](ordnungen/finanzordnung.md) | [ordnungen/finanzordnung/](ordnungen/finanzordnung/aufbau.md) |
 | Geschäftsordnung des Studierendenparlaments (GO) | [ordnungen/geschaeftsordnung-stupa.md](ordnungen/geschaeftsordnung-stupa.md) | [ordnungen/geschaeftsordnung-stupa/](ordnungen/geschaeftsordnung-stupa/aufbau.md) |
-| Wahlordnung (geltende Fassung vom 21. Oktober 2026) | [ordnungen/wahlordnung.md](ordnungen/wahlordnung.md) | [ordnungen/wahlordnung/](ordnungen/wahlordnung/aufbau.md) |
+| Wahlordnung (Entwurf, an die neue Satzung angepasst) | [ordnungen/wahlordnung.md](ordnungen/wahlordnung.md) | [ordnungen/wahlordnung/](ordnungen/wahlordnung/aufbau.md) |
 | Muster: Erklärung zur pflichtbewussten Verwaltung der Finanzen des Fachschaftsrats | [vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md](vorlagen/erklaerung-finanzverwaltung-fachschaftsrat.md) | – |
 
 ## Struktur

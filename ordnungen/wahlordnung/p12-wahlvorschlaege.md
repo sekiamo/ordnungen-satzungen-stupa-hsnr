@@ -1,6 +1,6 @@
 ### § 12 Wahlvorschläge  <a id="p12"></a>
 
-1) <a id="p12-1"></a>Wahlvorschläge werden auf Vordrucken eingereicht, die die Wahlleiterin oder der Wahlleiter rechtzeitig zur Verfügung stellt. Die Vordrucke können beim Allgemeinen Studierendenausschuss sowie an vom Wahlausschuss bestimmten Orten in Empfang genommen werden.
+1) <a id="p12-1"></a>Wahlvorschläge werden auf Vordrucken eingereicht, die die Wahlleitung rechtzeitig zur Verfügung stellt. Die Vordrucke können beim Allgemeinen Studierendenausschuss sowie an vom Wahlausschuss bestimmten Orten in Empfang genommen werden.
 
 2) <a id="p12-2"></a>Jeder Wahlvorschlag muss mindestens enthalten:
 
@@ -24,6 +24,6 @@
 
 5) <a id="p12-5"></a>Bei der Aufstellung von Wahlvorschlägen soll auf eine geschlechtsparitätische Repräsentanz geachtet werden.
 
-6) <a id="p12-6"></a>Wahlvorschläge müssen spätestens drei Wochen vor dem ersten Wahltag bei der Wahlleiterin oder dem Wahlleiter eingehen. Die Entgegennahme durch andere berechtigte Personen ist zulässig, sofern diese im Wahlausschreiben benannt sind. Nicht fristgerecht eingereichte Wahlvorschläge werden nicht berücksichtigt.
+6) <a id="p12-6"></a>Wahlvorschläge müssen spätestens drei Wochen vor dem ersten Wahltag bei der Wahlleitung eingehen. Die Entgegennahme durch andere berechtigte Personen ist zulässig, sofern diese im Wahlausschreiben benannt sind. Nicht fristgerecht eingereichte Wahlvorschläge werden nicht berücksichtigt.
 
-7) <a id="p12-7"></a>Wahlvorschläge können auch als vollständig lesbare digitalisierte Dokumente per E-Mail an die im Wahlausschreiben angegebene E-Mail-Adresse der Wahlleiterin oder des Wahlleiters eingereicht werden. Dies gilt auch für berichtigte Wahlvorschläge.
+7) <a id="p12-7"></a>Wahlvorschläge können auch als vollständig lesbare digitalisierte Dokumente per E-Mail an die im Wahlausschreiben angegebene E-Mail-Adresse der Wahlleitung eingereicht werden. Dies gilt auch für berichtigte Wahlvorschläge.

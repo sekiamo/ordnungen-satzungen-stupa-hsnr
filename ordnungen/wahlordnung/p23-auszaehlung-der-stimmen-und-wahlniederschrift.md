@@ -1,10 +1,10 @@
 ### § 23 Auszählung der Stimmen und Wahlniederschrift  <a id="p23"></a>
 
-1) <a id="p23-1"></a>Unmittelbar im Anschluss an die Urnenwahl erfolgt durch den Wahlausschuss und unter seiner Kontrolle die Auszählung der Stimmen. Die Auszählung ist öffentlich. Bild– oder Tonaufnahmen sind nicht gestattet. Die Wahlleiterin oder der Wahlleiter kann Personen, die die Stimmauszählung stören oder behindern von der Stimmauszählung ausschließen.
+1) <a id="p23-1"></a>Unmittelbar im Anschluss an die Urnenwahl erfolgt durch den Wahlausschuss und unter seiner Kontrolle die Auszählung der Stimmen. Die Auszählung ist öffentlich. Bild– oder Tonaufnahmen sind nicht gestattet. Die Wahlleitung kann Personen, die die Stimmauszählung stören oder behindern von der Stimmauszählung ausschließen.
 
 2) <a id="p23-2"></a>Wird die Wahl als Elektronische Wahl durchgeführt, wird die elektronische Wahlurne nach Schließung des Wahlportals durch das elektronische Wahlsystem ausgezählt. Das elektronisch bereitgestellte Ergebnis wird in einer Sitzung des Wahlausschusses eröffnet. Findet zugleich eine Briefwahl statt, zählt der Wahlausschuss die Briefwahlstimmen aus. Der Wahlausschuss stellt das Wahlergebnis aus den elektronisch und gegebenenfalls durch Briefwahl abgegebenen Stimmen fest.
 
-3) <a id="p23-3"></a>Unverzüglich nach Feststellung des Wahlergebnisses fertigt der Wahlausschuss eine Niederschrift über das Wahlergebnis an, die mindestens von der Wahlleiterin oder dem Wahlleiter und einem weiteren Mitglied des Wahlausschusses zu unterzeichnen ist. Die Wahlniederschrift muss enthalten:
+3) <a id="p23-3"></a>Unverzüglich nach Feststellung des Wahlergebnisses fertigt der Wahlausschuss eine Niederschrift über das Wahlergebnis an, die mindestens von der Wahlleitung und einem weiteren Mitglied des Wahlausschusses zu unterzeichnen ist. Die Wahlniederschrift muss enthalten:
 
    1. die Summe der abgegebenen Stimmen,
 
