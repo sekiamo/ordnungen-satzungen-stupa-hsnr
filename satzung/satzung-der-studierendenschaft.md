@@ -8,7 +8,7 @@ Aufgrund des § 53 Absatz 4 und des § 56 Absatz 1 des Gesetzes über die Hochsc
 
 Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um die studentische Selbstverwaltung demokratisch, transparent und nachhaltig zu gestalten. Sie bekennt sich zu den Grundsätzen der Chancengleichheit, der Antidiskriminierung und der Toleranz.
 
-## Teil 1 Allgemeine Bestimmungen
+## Abschnitt 1 Allgemeine Bestimmungen
 
 ### § 1 Rechtsstellung und Mitgliedschaft  <a id="p1"></a>
 
@@ -113,7 +113,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 6) <a id="p5-5"></a>Satzung, Ordnungen und Haushaltsplan werden nicht im Umlaufverfahren beschlossen.
 
-7) <a id="p5-6"></a>Mitglieder, bei denen ein Grund nach [§ 8 Absatz 1](#p6a-1) vorliegt, können verlangen, an Sitzungen ihres Gremiums in elektronischer Kommunikation teilzunehmen. Absatz 5 bleibt unberührt.
+7) <a id="p5-6"></a>Mitglieder, bei denen ein Grund nach [§ 8 Absatz 1](#p6a-1) vorliegt, können verlangen, an Sitzungen ihres Gremiums in elektronischer Kommunikation teilzunehmen. Für Sitzungen nach Absatz 5 gilt dies nicht.
 
 ### § 7 Bekanntgaben  <a id="p6"></a>
 
@@ -181,7 +181,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 3) <a id="p6e-3"></a>Für das Nachrücken gilt [§ 27](../ordnungen/wahlordnung.md#p28) der Wahlordnung. Rückt niemand nach, gilt [§ 9](#p6b) über die Kooptation.
 
-## Teil 2 Das Studierendenparlament
+## Abschnitt 2 Das Studierendenparlament
 
 ### § 11 Rechtsstellung und Aufgaben des StuPa  <a id="p7"></a>
 
@@ -210,7 +210,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 1) <a id="p8-1"></a>Das StuPa besteht aus 21 stimmberechtigten Mitgliedern.
 
-2) <a id="p8-2"></a>Es wird von den Mitgliedern der Studierendenschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt. Die Amtszeit beträgt ein Jahr. Das StuPa bleibt im Amt, bis das neu gewählte StuPa zu seiner konstituierenden Sitzung zusammentritt.
+2) <a id="p8-2"></a>Es wird von den Mitgliedern der Studierendenschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt. Die Amtszeit beträgt 1 Jahr. Das StuPa bleibt im Amt, bis das neu gewählte StuPa zu seiner konstituierenden Sitzung zusammentritt.
 
 3) <a id="p8-2a"></a>Gewählt wird nach den Grundsätzen der Verhältniswahl auf Listen; eine Einzelbewerbung gilt als Liste. Das Nähere regelt die [Wahlordnung](../ordnungen/wahlordnung.md).
 
@@ -327,7 +327,7 @@ Die Studierendenschaft der Hochschule Niederrhein gibt sich diese Satzung, um di
 
 3) <a id="p10c-3"></a>Der AStA und die übrigen Gremien der Studierendenschaft erteilen dem Untersuchungsausschuss die verlangten Auskünfte und gewähren Einsicht in ihre Unterlagen. Der Schutz personenbezogener Daten bleibt gewahrt.
 
-## Teil 3 Allgemeiner Studierendenausschuss (AStA)
+## Abschnitt 3 Allgemeiner Studierendenausschuss (AStA)
 
 ### § 19 Rechtsstellung, Aufgaben und Beschlussfassung des AStA  <a id="p11"></a>
 
@@ -379,7 +379,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 <a id="p15-2"></a>Die Leitung des Finanzreferats wird gesondert vom StuPa mit der absoluten Mehrheit seiner stimmberechtigten Mitglieder gewählt. Eine vorzeitige Abwahl ist nur durch die gleichzeitige Wahl einer Nachfolge (konstruktives Misstrauensvotum) mit der Mehrheit der Mitglieder des StuPa möglich.
 
-## Teil 4 Unmittelbare studentische Teilhabe
+## Abschnitt 4 Unmittelbare studentische Teilhabe
 
 ### § 24 Urabstimmung  <a id="p16"></a>
 
@@ -423,7 +423,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 7) <a id="p17-7"></a>Das Präsidium des StuPa hält die Empfehlungen im Protokoll fest. Das StuPa und der AStA befassen sich in ihrer nächsten Sitzung mit den Empfehlungen.
 
-## Teil 5 Interessenvertretung und studentisches Engagement
+## Abschnitt 5 Interessenvertretung und studentisches Engagement
 
 ### § 26 Autonome Referate  <a id="p18"></a>
 
@@ -447,7 +447,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 6) <a id="p18-5"></a>Den Autonomen Referaten werden im Haushaltsplan eigene Haushaltstitel in angemessener Höhe zugewiesen. Über die Verwendung entscheidet das jeweilige Referat; die Bewirtschaftung richtet sich nach § 7 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW (HWVO NRW) vom 6. Oktober 2005 (GV. NRW. S. 824) in der jeweils geltenden Fassung.
 
-## Teil 6 Fachschaften
+## Abschnitt 6 Fachschaften
 
 ### § 27 Organe der Fachschaften  <a id="p20"></a>
 
@@ -459,7 +459,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p20-3"></a>Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weiteren Mitgliedern.
 
-4) <a id="p20-6"></a>Die Mitglieder des FSR werden von den Mitgliedern der Fachschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt; der FSR wählt aus seiner Mitte den Vorsitz und die Stellvertretung. Die Amtszeit beträgt ein Jahr.
+4) <a id="p20-6"></a>Die Mitglieder des FSR werden von den Mitgliedern der Fachschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt; der FSR wählt aus seiner Mitte den Vorsitz und die Stellvertretung. Die Amtszeit beträgt 1 Jahr.
 
 5) <a id="p20-4"></a>Alles Weitere regelt die vom StuPa zu beschließende [Fachschaftsrahmenordnung](../ordnungen/fachschaftsrahmenordnung.md).
 
@@ -475,7 +475,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 4) <a id="p20a-9"></a>Das Nähere regeln die [Fachschaftsrahmenordnung](../ordnungen/fachschaftsrahmenordnung.md) und die [Finanzordnung](../ordnungen/finanzordnung.md).
 
-## Teil 7 Haushalts- und Kassenwesen
+## Abschnitt 7 Haushalts- und Kassenwesen
 
 ### § 29 Finanzen und Beiträge  <a id="p22"></a>
 
@@ -493,7 +493,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 3) <a id="p22a-9"></a>Das Nähere regelt die [Finanzordnung](../ordnungen/finanzordnung.md).
 
-## Teil 8 Schlussbestimmungen
+## Abschnitt 8 Schlussbestimmungen
 
 ### § 31 Ergänzende Ordnungen  <a id="p23"></a>
 
@@ -513,7 +513,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 2) <a id="p23-3"></a>Die Ordnungen nach Absatz 1 werden mit der Mehrheit der Mitglieder des StuPa beschlossen und geändert. Sie werden in den Amtlichen Bekanntmachungen der Hochschule Niederrhein veröffentlicht und treten frühestens am Tag nach ihrer Veröffentlichung in Kraft.
 
-3) <a id="p23-4"></a>Teil 2 der [Geschäftsordnung des StuPa](../ordnungen/geschaeftsordnung-stupa.md) gilt für alle Gremien der Studierendenschaft.
+3) <a id="p23-4"></a>Abschnitt 2 der [Geschäftsordnung des StuPa](../ordnungen/geschaeftsordnung-stupa.md) gilt für alle Gremien der Studierendenschaft.
 
 4) <a id="p23-2"></a>Darüber hinaus kann das StuPa Musterordnungen erlassen, insbesondere für Autonome Referate und Hochschulgruppen.
 

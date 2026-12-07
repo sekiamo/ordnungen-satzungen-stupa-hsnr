@@ -4,7 +4,7 @@
 
 Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3) der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein am … die folgende Geschäftsordnung beschlossen:
 
-## Teil 1 Allgemeines
+## Abschnitt 1 Allgemeines
 
 ### § 1 Geltungsbereich  <a id="p1"></a>
 
@@ -12,11 +12,11 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 1) <a id="p1-1"></a>Diese Geschäftsordnung regelt das Verfahren des Studierendenparlaments (StuPa) der Hochschule Niederrhein und seiner Ausschüsse.
 
-2) <a id="p1-2"></a>Teil 2 gilt nach [§ 31 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p23-4) der Satzung für alle Gremien der Studierendenschaft. An die Stelle des Präsidiums tritt die Leitung des jeweiligen Gremiums.
+2) <a id="p1-2"></a>Abschnitt 2 gilt nach [§ 31 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p23-4) der Satzung für alle Gremien der Studierendenschaft. An die Stelle des Präsidiums tritt die Leitung des jeweiligen Gremiums.
 
 3) <a id="p1-3"></a>Die Satzung der Studierendenschaft geht dieser Geschäftsordnung vor.
 
-## Teil 2 Regeln für alle Gremien
+## Abschnitt 2 Regeln für alle Gremien
 
 ### § 2 Umlaufverfahren  <a id="p2"></a>
 
@@ -104,7 +104,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 2) <a id="p8b-2"></a>Steht ein solches Verfahren nicht zur Verfügung, wird die Abstimmung vertagt oder unter den anwesenden Mitgliedern mit Stimmzetteln durchgeführt, wenn alle Mitglieder, die in elektronischer Kommunikation teilnehmen, zustimmen.
 
-## Teil 3 Konstituierung und Präsidium
+## Abschnitt 3 Konstituierung und Präsidium
 
 ### § 11 Konstituierende Sitzung  <a id="p9"></a>
 
@@ -128,9 +128,9 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p11-wahl-des-praesidiums.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p11-wahl-des-praesidiums.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p11-1"></a>Die erste Amtshandlung des StuPa ist die Wahl des Präsidiums. Zuvor können keine anderen Wahlen durchgeführt und keine Beschlüsse gefasst werden.
+1) <a id="p11-1"></a>Die 1. Amtshandlung des StuPa ist die Wahl des Präsidiums. Zuvor können keine anderen Wahlen durchgeführt und keine Beschlüsse gefasst werden.
 
-2) <a id="p11-2"></a>Das Präsidium besteht aus einem vorsitzenden Mitglied, einem ersten und einem zweiten stellvertretenden Mitglied.
+2) <a id="p11-2"></a>Das Präsidium besteht aus einem vorsitzenden Mitglied, einem 1. und einem 2. stellvertretenden Mitglied.
 
 ### § 14 Leitung der Sitzung  <a id="p12"></a>
 
@@ -152,7 +152,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 2) <a id="p13-2"></a>Ist kein Mitglied des Präsidiums mehr im Amt, lädt die Wahlleitung innerhalb von 14 Tagen zur Nachwahl ein und leitet die Sitzung bis zur Wahl.
 
-## Teil 4 Ordnung in der Sitzung
+## Abschnitt 4 Ordnung in der Sitzung
 
 ### § 16 Einspruch gegen Ermessensentscheidungen  <a id="p14"></a>
 
@@ -172,7 +172,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 4) <a id="p15-4"></a>Ordnungsmaßnahmen können nur auf sofortigen Einspruch nach [§ 16](#p14) zurückgenommen werden.
 
-## Teil 5 Fraktionen
+## Abschnitt 5 Fraktionen
 
 ### § 18 Fraktionswechsel  <a id="p16"></a>
 
@@ -200,7 +200,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p18-3"></a>Während einer Fraktionspause ist die Sitzung unterbrochen.
 
-## Teil 6 Ausschüsse
+## Abschnitt 6 Ausschüsse
 
 ### § 21 Einsetzung und Besetzung der Ausschüsse  <a id="p19"></a>
 
@@ -258,7 +258,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 <a id="p22-1"></a>Der Untersuchungsausschuss nach [§ 18 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p10c-2) der Satzung berichtet dem StuPa in Textform.
 
-## Teil 7 Einberufung und Tagesordnung
+## Abschnitt 7 Einberufung und Tagesordnung
 
 ### § 25 Einladung  <a id="p23"></a>
 
@@ -323,7 +323,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 5) <a id="p27-5"></a>Nach der Genehmigung kann die Tagesordnung nur auf Antrag des Präsidiums geändert werden. Über diesen Antrag wird nach Anhörung einer Gegenrede abgestimmt.
 
-## Teil 8 Sitzungsverlauf und Anträge
+## Abschnitt 8 Sitzungsverlauf und Anträge
 
 ### § 30 Gang der Sitzung  <a id="p28"></a>
 
@@ -387,7 +387,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p32-3"></a>Der Antrag auf Abwahl ist zu begründen. Die betroffene Person erhält vor der Abstimmung Gelegenheit zur Stellungnahme. Über Anträge nach Absatz 2 wird geheim abgestimmt.
 
-## Teil 9 Abstimmungen und Wahlen
+## Abschnitt 9 Abstimmungen und Wahlen
 
 ### § 35 Stimmrecht und Abstimmungen  <a id="p33"></a>
 
@@ -397,7 +397,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen in [§ 5 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p4a-2) der Satzung.
 
-3) <a id="p33-3"></a>Sind mehr als die Hälfte der abgegebenen Stimmen Enthaltungen oder ungültig, wird die Abstimmung unverzüglich wiederholt. Tritt dies erneut ein, zählen in einem unverzüglich durchzuführenden dritten Abstimmungsgang nur die Ja- und Nein-Stimmen.
+3) <a id="p33-3"></a>Sind mehr als die Hälfte der abgegebenen Stimmen Enthaltungen oder ungültig, wird die Abstimmung unverzüglich wiederholt. Tritt dies erneut ein, zählen in einem unverzüglich durchzuführenden 3. Abstimmungsgang nur die Ja- und Nein-Stimmen.
 
 4) <a id="p33-4"></a>Auf Verlangen von 5 Mitgliedern des StuPa wird namentlich, auf Verlangen eines Mitglieds geheim abgestimmt. Das Verlangen nach geheimer Abstimmung geht dem Verlangen nach namentlicher Abstimmung vor.
 
@@ -453,7 +453,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 3) <a id="p35-3"></a>Gibt es mehr als eine Kandidatur, wird in der Regel alternativ abgestimmt; Nein-Stimmen zu allen Kandidierenden sind zulässig.
 
-## Teil 10 Behandlung von Anträgen und Geschäftsordnungsanträge
+## Abschnitt 10 Behandlung von Anträgen und Geschäftsordnungsanträge
 
 ### § 38 Behandlung von Anträgen  <a id="p36"></a>
 
@@ -535,7 +535,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 10) <a id="p39-10"></a>Für Anträge nach Absatz 1 Nummer 10 gilt [§ 32 Absatz 5](#p30-5) Satz 3 entsprechend.
 
-## Teil 11 Protokoll
+## Abschnitt 11 Protokoll
 
 ### § 42 Inhalt des Protokolls  <a id="p40"></a>
 
@@ -579,7 +579,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 4) <a id="p41-4"></a>Das Protokoll der letzten Sitzung einer Wahlperiode wird unverzüglich nach Fertigstellung per E-Mail an alle ordentlichen Mitglieder des bisherigen und des neu gewählten StuPa versandt. Über die Genehmigung beschließt das neu gewählte StuPa.
 
-## Teil 12 Schlussbestimmungen
+## Abschnitt 12 Schlussbestimmungen
 
 ### § 44 Auslegung der Geschäftsordnung  <a id="p42"></a>
 

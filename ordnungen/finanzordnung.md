@@ -4,7 +4,7 @@
 
 Aufgrund des § 57 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein die folgende Finanzordnung beschlossen:
 
-## Teil 1 Allgemeines
+## Abschnitt 1 Allgemeines
 
 ### § 1 Geltungsbereich und Rechtsgrundlage <a id="p1"></a>
 
@@ -24,7 +24,7 @@ Aufgrund des § 57 des Gesetzes über die Hochschulen des Landes Nordrhein-Westf
 
 3) <a id="p2-3"></a>Verletzt ein Mitglied eines Organs der Studierendenschaft oder einer Fachschaft vorsätzlich oder grob fahrlässig die ihm nach dieser Ordnung obliegenden Pflichten, so ersetzt es der Studierendenschaft den daraus entstandenen Schaden (Haftung).
 
-## Teil 2 Der Haushaltsplan
+## Abschnitt 2 Der Haushaltsplan
 
 ### § 3 Haushaltsjahr <a id="p3"></a>
 
@@ -60,7 +60,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 7) <a id="p5-8"></a>Bis zum Inkrafttreten des Haushaltsplans gilt § 15 HWVO NRW über die vorläufige Haushaltsführung.
 
-## Teil 3 Ausführung des Haushaltsplans
+## Abschnitt 3 Ausführung des Haushaltsplans
 
 ### § 6 Das Finanzreferat <a id="p6"></a>
 
@@ -92,7 +92,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 2) <a id="p8-2"></a>Angelegenheiten von erheblicher finanzieller Bedeutung bedürfen der vorherigen Zustimmung des StuPa. Als erheblich gelten Einzelausgaben oder Verträge, die einen Wert von 2 500 Euro überschreiten.
 
-3) <a id="p8-3"></a>Verträge mit einer Laufzeit von mehr als einem Jahr bedürfen der vorherigen Zustimmung des StuPa mit der Mehrheit seiner Mitglieder.
+3) <a id="p8-3"></a>Verträge mit einer Laufzeit von mehr als 1 Jahr bedürfen der vorherigen Zustimmung des StuPa mit der Mehrheit seiner Mitglieder.
 
 ### § 9 Rücklagen <a id="p9"></a>
 
@@ -102,7 +102,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 2) <a id="p9-2"></a>Die Rücklagen sind gegen Missbrauch gesichert und verzinslich bei Kreditinstituten anzulegen.
 
-## Teil 4 Kassenwesen und Zahlungsverkehr
+## Abschnitt 4 Kassenwesen und Zahlungsverkehr
 
 ### § 10 Kassenverwaltung <a id="p10"></a>
 
@@ -122,7 +122,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 3) <a id="p11-3"></a>Unterschriftsberechtigte Personen sind unmittelbar nach Ernennung durch den AStA dem Vorsitz des Haushaltsausschusses in Textform bekannt zu geben.
 
-## Teil 5 Verwendung der Mittel
+## Abschnitt 5 Verwendung der Mittel
 
 ### § 12 Aufwandsentschädigungen <a id="p12"></a>
 
@@ -146,7 +146,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 9) <a id="p12-10"></a>Verträge mit Personen, die bereits für die Studierendenschaft tätig sind und zusätzlich eine Vergütung erhalten sollen, bedürfen der Zustimmung des StuPa (§ 2 Absatz 3 HWVO NRW).
 
-10) <a id="p12-7"></a>Ruht ein Amt nach [§ 8](../satzung/satzung-der-studierendenschaft.md#p6a) der Satzung der Studierendenschaft wegen eingeschränkter Teilhabe, wird für die Dauer des Ruhens keine Aufwandsentschädigung gezahlt. Die Person, die das Amt in dieser Zeit vertritt, kann stattdessen die Aufwandsentschädigung erhalten. Beginnt oder endet das Ruhen im Laufe eines Monats, wird die Aufwandsentschädigung anteilig berechnet.
+10) <a id="p12-7"></a>Ruht ein Amt nach [§ 8](../satzung/satzung-der-studierendenschaft.md#p6a) der Satzung der Studierendenschaft wegen eingeschränkter Teilhabe, wird für die Dauer des Ruhens keine Aufwandsentschädigung gezahlt. Die Person, die das Amt in dieser Zeit vertritt, kann stattdessen die Aufwandsentschädigung erhalten. Beginnt oder endet das Ruhen im Laufe eines Kalendermonats, wird die Aufwandsentschädigung anteilig berechnet.
 
 ### § 13 Reisekosten und Bewirtungen <a id="p13"></a>
 
@@ -166,7 +166,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 3) <a id="p13a-3"></a>Die Abrechnung mit allen Belegen ist spätestens 14 Tage nach der Bekanntgabe des Wahlergebnisses beim AStA einzureichen. Erstattet werden nur belegte Kosten.
 
-## Teil 6 Fachschaften und Initiativen
+## Abschnitt 6 Fachschaften und Initiativen
 
 ### § 15 Mittel der Fachschaften <a id="p14"></a>
 
@@ -194,13 +194,13 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 5) <a id="p15-5"></a>Das StuPa kann die Anerkennung nach Anhörung widerrufen, wenn die Voraussetzungen nicht mehr vorliegen, kein Rechenschaftsbericht vorgelegt wurde oder Mittel zweckwidrig verwendet wurden.
 
-## Teil 7 Jahresabschluss und Rechnungsprüfung
+## Abschnitt 7 Jahresabschluss und Rechnungsprüfung
 
 ### § 17 Jahresabschluss <a id="p16"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p16-rechnungsergebnis.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p16-rechnungsergebnis.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p16-1"></a>Innerhalb eines Monats nach Ende des Haushaltsjahres stellt die Kassenverwaltung gemeinsam mit der Leitung des Finanzreferats den Jahresabschluss auf; er ist das Rechnungsergebnis nach § 22 HWVO NRW. Er vergleicht die veranschlagten Ansätze mit den tatsächlichen Ist-Einnahmen und Ist-Ausgaben.
+1) <a id="p16-1"></a>Innerhalb von 1 Monat nach Ende des Haushaltsjahres stellt die Kassenverwaltung gemeinsam mit der Leitung des Finanzreferats den Jahresabschluss auf; er ist das Rechnungsergebnis nach § 22 HWVO NRW. Er vergleicht die veranschlagten Ansätze mit den tatsächlichen Ist-Einnahmen und Ist-Ausgaben.
 
 2) <a id="p16-2"></a>Der Jahresabschluss wird dem StuPa und dem Haushaltsausschuss unverzüglich übermittelt.
 
@@ -218,7 +218,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p18-entlastung-des-asta.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p18-entlastung-des-asta.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p18-1"></a>Der Jahresabschluss und der Bericht der Kassenprüfung werden dem Haushaltsausschuss des StuPa mindestens einen Monat vor der Entlastungsbeschlussfassung zur Stellungnahme vorgelegt und mindestens 2 Wochen vor dieser Beschlussfassung hochschulöffentlich bekanntgemacht.
+1) <a id="p18-1"></a>Der Jahresabschluss und der Bericht der Kassenprüfung werden dem Haushaltsausschuss des StuPa mindestens 1 Monat vor der Entlastungsbeschlussfassung zur Stellungnahme vorgelegt und mindestens 2 Wochen vor dieser Beschlussfassung hochschulöffentlich bekanntgemacht.
 
 2) <a id="p18-2"></a>Das StuPa entscheidet über die Entlastung des AStA-Vorstands und der Leitung des Finanzreferats für das abgelaufene Haushaltsjahr. Grundlage sind der Jahresabschluss, der Haushaltsplan mit allen Nachträgen und der Bericht der Kassenprüfung. Der Beschluss über die Entlastung bedarf der absoluten Mehrheit der stimmberechtigten Mitglieder des StuPa.
 
@@ -228,7 +228,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 5) <a id="p18-3"></a>Die Haushalts- und Wirtschaftsführung der Studierendenschaft unterliegt zusätzlich der Prüfung durch den Landesrechnungshof NRW.
 
-## Teil 8 Schlussbestimmungen
+## Abschnitt 8 Schlussbestimmungen
 
 ### § 20 Inkrafttreten  <a id="p20"></a>
 

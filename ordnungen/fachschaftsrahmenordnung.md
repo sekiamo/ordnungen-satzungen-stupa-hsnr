@@ -4,7 +4,7 @@
 
 Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrhein-Westfalen (Hochschulgesetz – HG) vom 16. September 2014 (GV. NRW. S. 547), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. Juli 2026 (GV. NRW. S. 552), in Verbindung mit der Satzung der Studierendenschaft der Hochschule Niederrhein vom … (Amtl. Bek. HSNR …) hat das Studierendenparlament der Hochschule Niederrhein die folgende Fachschaftsrahmenordnung beschlossen:
 
-## Teil 1 Allgemeines und Gliederung
+## Abschnitt 1 Allgemeines und Gliederung
 
 ### § 1 Fachschaften  <a id="p1"></a>
 
@@ -24,7 +24,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
    3. die Mitwirkung an der Studienreform und die Zusammenarbeit über Fächergrenzen hinweg und
    4. kulturelle Angebote für die Studierenden der Fachschaft.
 
-## Teil 2 Die Organe der Fachschaft
+## Abschnitt 2 Die Organe der Fachschaft
 
 ### § 3 Organe der Fachschaft  <a id="p3"></a>
 
@@ -48,21 +48,21 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 1) <a id="p5-1"></a>Der FSR führt die Geschäfte der Fachschaft, vertritt sie und setzt die Beschlüsse der FSVV um.
 
-2) <a id="p5-2"></a>Der FSR hat 10 Mitglieder: den Vorsitz, die Stellvertretung und 8 weitere Mitglieder. Sie werden für ein Jahr gewählt, in der Regel zusammen mit dem Studierendenparlament (StuPa). Das Wahlverfahren regelt die [Wahlordnung](wahlordnung.md).
+2) <a id="p5-2"></a>Der FSR hat 10 Mitglieder: den Vorsitz, die Stellvertretung und 8 weitere Mitglieder. Sie werden für 1 Jahr gewählt, in der Regel zusammen mit dem Studierendenparlament (StuPa). Das Wahlverfahren regelt die [Wahlordnung](wahlordnung.md).
 
 3) <a id="p5-5"></a>Der FSR benennt eine Person, die ihn als beratendes Mitglied im StuPa vertritt.
 
 4) <a id="p5-9"></a>Hat eine Fachschaft keinen FSR, nimmt der Allgemeine Studierendenausschuss (AStA) ihre Rechte wahr, bis ein FSR gewählt ist. Er verwendet das Geld der Fachschaft nur für deren Aufgaben. Verlangen die FSVV oder 5 Prozent der Mitglieder der Fachschaft eine Nachwahl, setzt der Wahlausschuss sie im laufenden Semester an.
 
-### § 6 Erste Sitzung und Wahl des Vorstands  <a id="p5a"></a>
+### § 6 Konstituierende Sitzung und Wahl des Vorstands  <a id="p5a"></a>
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p05a-konstituierung-und-vorstand.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p05a-konstituierung-und-vorstand.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p5a-1"></a>Der bisherige Vorsitz lädt mit einer Woche Frist zur ersten Sitzung des neu gewählten FSR ein und leitet sie, bis der neue Vorsitz gewählt ist. Die Sitzung findet spätestens am 25. Tag nach Bekanntgabe des Wahlergebnisses statt. Gibt es keinen bisherigen Vorsitz, übernimmt die Wahlleitung ([§ 7](wahlordnung.md#p7) der Wahlordnung) diese Aufgaben.
+1) <a id="p5a-1"></a>Der bisherige Vorsitz lädt mit einer Frist von 1 Woche zur konstituierenden Sitzung des neu gewählten FSR ein und leitet sie, bis der neue Vorsitz gewählt ist. Die Sitzung findet spätestens am 25. Tag nach Bekanntgabe des Wahlergebnisses statt. Gibt es keinen bisherigen Vorsitz, übernimmt die Wahlleitung ([§ 7](wahlordnung.md#p7) der Wahlordnung) diese Aufgaben.
 
 2) <a id="p5a-2"></a>In dieser Sitzung wählt der FSR aus seiner Mitte den Vorsitz, die Stellvertretung und die Leitung des Finanzreferats, jeweils einzeln und geheim. Vorsitz und Stellvertretung bilden den Vorstand des FSR.
 
-3) <a id="p5a-3"></a>Im ersten Wahlgang ist gewählt, wer die Stimmen von mehr als der Hälfte aller Mitglieder des FSR erhält. Im zweiten Wahlgang reicht die Mehrheit der abgegebenen Stimmen der Anwesenden; kandidieren mehrere Personen, ist gewählt, wer die meisten Stimmen erhält.
+3) <a id="p5a-3"></a>Im 1. Wahlgang ist gewählt, wer die Stimmen von mehr als der Hälfte aller Mitglieder des FSR erhält. Im 2. Wahlgang reicht die Mehrheit der abgegebenen Stimmen der Anwesenden; kandidieren mehrere Personen, ist gewählt, wer die meisten Stimmen erhält.
 
 4) <a id="p5a-4"></a>Scheidet jemand aus einem dieser Ämter aus, wählt der FSR in seiner nächsten Sitzung eine Nachfolge. Für die Übergabe des Amtes gilt [§ 7](geschaeftsordnung-stupa.md#p7) der Geschäftsordnung des StuPa.
 
@@ -78,9 +78,9 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 4) <a id="p5b-4"></a>Über jede Sitzung wird ein Beschlussprotokoll angefertigt und in der Fachschaft veröffentlicht.
 
-5) <a id="p5b-5"></a>Für digitale Sitzungen, Umlaufbeschlüsse, das Ruhen eines Amtes, Nachbesetzungen, Befangenheit und Barrierefreiheit gelten die Regeln für alle Gremien in [§ 6](../satzung/satzung-der-studierendenschaft.md#p5) bis [§ 10](../satzung/satzung-der-studierendenschaft.md#p6e) der Satzung und in Teil 2 der [Geschäftsordnung des StuPa](geschaeftsordnung-stupa.md).
+5) <a id="p5b-5"></a>Für digitale Sitzungen, Umlaufbeschlüsse, das Ruhen eines Amtes, Nachbesetzungen, Befangenheit und Barrierefreiheit gelten die Regeln für alle Gremien in [§ 6](../satzung/satzung-der-studierendenschaft.md#p5) bis [§ 10](../satzung/satzung-der-studierendenschaft.md#p6e) der Satzung und in Abschnitt 2 der [Geschäftsordnung des StuPa](geschaeftsordnung-stupa.md).
 
-## Teil 3 Fachschaftsübergreifende Zusammenarbeit
+## Abschnitt 3 Fachschaftsübergreifende Zusammenarbeit
 
 ### § 8 Fachschaftsrätekonferenz (FSRK)  <a id="p6"></a>
 
@@ -92,7 +92,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 3) <a id="p6-4"></a>Das Präsidium des StuPa lädt mindestens einmal im Jahr zur FSRK ein. Verlangen mindestens 3 Fachschaftsräte eine Sitzung, lädt es innerhalb von 14 Tagen ein.
 
-## Teil 4 Finanzen
+## Abschnitt 4 Finanzen
 
 ### § 9 Geld der Fachschaft  <a id="p7"></a>
 
@@ -124,7 +124,7 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 
 2) <a id="p9-3"></a>Das StuPa kann jederzeit Personen mit einer Kassenprüfung bei der Fachschaft beauftragen. Stellen sie schwere Mängel fest, kann das StuPa weitere Auszahlungen vorläufig sperren.
 
-## Teil 5 Schlussbestimmungen
+## Abschnitt 5 Schlussbestimmungen
 
 ### § 12 Eigene Fachschaftsordnungen  <a id="p10"></a>
 
@@ -137,33 +137,3 @@ Aufgrund des § 56 Absatz 1 des Gesetzes über die Hochschulen des Landes Nordrh
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/fachschaftsrahmenordnung/p11-inkrafttreten.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/fachschaftsrahmenordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p11-inkrafttreten.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
 Diese Fachschaftsrahmenordnung tritt am Tag nach ihrer Veröffentlichung in den Amtlichen Bekanntmachungen der Hochschule Niederrhein in Kraft.
-
-## Anhang: Übersicht für Fachschaftsräte
-
-*Arbeitshilfe für Fachschaftsräte: die wichtigsten Pflichten und Fristen auf einen Blick. Verbindlich sind die verlinkten Vorschriften.*
-
-**Nach der Wahl**
-
-- Konstituierende Sitzung spätestens am 25. Tag nach Bekanntgabe des Wahlergebnisses; Einladung durch den bisherigen Vorsitz mit einer Woche Frist ([§ 6](#p5a)).
-- Vorsitz, Stellvertretung und Leitung des Finanzreferats wählen ([§ 6](#p5a)).
-- Eine Person als beratendes Mitglied für das StuPa benennen ([§ 5](#p5)).
-- Ämter innerhalb von 4 Wochen in Textform an die Nachfolge übergeben ([§ 6](#p5a)).
-- Erklärung der Leitung des Finanzreferats zur HWVO NRW an den AStA, sonst keine Auszahlung ([§ 10](#p8)).
-
-**Laufend**
-
-- Sitzungen öffentlich; Einladung mit Tagesordnung spätestens 5 Tage vorher ([§ 7](#p5b)).
-- Beschlussprotokoll anfertigen und veröffentlichen ([§ 7](#p5b)).
-- Kassenbuch führen, keine Buchung ohne Beleg, jede Kassenanordnung mit 2 Unterschriften ([§ 10](#p8)).
-- Verträge nur schriftlich, mit 2 Unterschriften von FSR-Mitgliedern ([§ 9](#p7)).
-
-**Jährlich**
-
-- Haushaltsplan der Fachschaft für das Haushaltsjahr (1. September bis 31. August) beschließen ([§ 9](#p7)).
-- Nach Ende des Haushaltsjahres Rechenschaftsbericht an den Haushaltsausschuss und Bekanntgabe in der FSVV ([§ 11](#p9)).
-
-**Rechte der Fachschaftsräte gegenüber der Studierendenschaft**
-
-- Anträge an das StuPa stellen ([§ 33](geschaeftsordnung-stupa.md#p31) der Geschäftsordnung des StuPa).
-- Mindestens 3 Fachschaftsräte können eine Sitzung des StuPa ([§ 17 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p10b-2) der Satzung), eine Vollversammlung ([§ 25 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p17-2) der Satzung) und eine Sitzung der FSRK ([§ 8](#p6)) verlangen.
-- Mehr als die Hälfte der Fachschaftsräte kann eine Urabstimmung beantragen ([§ 24 Absatz 2](../satzung/satzung-der-studierendenschaft.md#p16-2) der Satzung).
