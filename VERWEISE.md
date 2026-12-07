@@ -2,14 +2,15 @@
 
 > **Automatisch erzeugt – bitte nicht bearbeiten.** Die Liste entsteht bei jedem Push aus `tools/check_verweise.py --write-liste`. Sie zeigt, wer auf welchen Paragraphen/Absatz verweist. Wird ein hier gelistetes Ziel geändert, schlägt die Prüfung Alarm (siehe TECHNIK.md, Abschnitt „Querverweise prüfen“).
 
-135 Verweise mit Link, 13 Verweise im Fließtext.
+150 Verweise mit Link, 13 Verweise im Fließtext.
 
 ## Verweise mit Link, nach Ziel
 
 | Ziel | Textauszug | Verwiesen von |
 |---|---|---|
+| beitragsordnung § 3 Abs. 1 (`p3-1`) | Der Semesterbeitrag beträgt ab dem Sommersemester 2026 für jedes Mitgl | semesterticketordnung § 1 |
 | fachschaftsrahmenordnung § 5 (`p5`) | ### § # Fachschaftsrat (FSR) 1) Der FSR führt die Geschäfte der Fachsc | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
-| fachschaftsrahmenordnung § 6 (`p5a`) | ### § # Konstituierende Sitzung und Wahl des Vorstands 1) Der bisherig | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md)<br>wahlordnung § 30 |
+| fachschaftsrahmenordnung § 6 (`p5a`) | ### § # Konstituierende Sitzung und Wahl des Vorstands 1) Der bisherig | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md)<br>wahlordnung § 36 |
 | fachschaftsrahmenordnung § 7 (`p5b`) | ### § # Sitzungen des FSR 1) Der FSR tagt regelmäßig. Seine Sitzungen  | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
 | fachschaftsrahmenordnung § 8 (`p6`) | ### § # Fachschaftsrätekonferenz (FSRK) 1) In der Fachschaftsrätekonfe | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
 | fachschaftsrahmenordnung § 9 (`p7`) | ### § # Geld der Fachschaft 1) Jede Fachschaft erhält jedes Jahr Geld  | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
@@ -19,6 +20,7 @@
 | finanzordnung § 12 (`p12`) | ### § # Aufwandsentschädigungen 1) Mitgliedern der Studierendenschaft, | fachschaftsrahmenordnung § 9 Abs. 4 |
 | finanzordnung § 15 (`p14`) | ### § # Mittel der Fachschaften 1) Vom Haushaltsansatz für die Zuweisu | fachschaftsrahmenordnung § 9 Abs. 1<br>fachschaftsrahmenordnung § 9 Abs. 4 |
 | geschaeftsordnung-stupa § 7 (`p7`) | ### § # Amtsübergabe 1) Wer ein Amt in einem Gremium der Studierendens | fachschaftsrahmenordnung § 6 Abs. 4 |
+| geschaeftsordnung-stupa § 10 (`p8b`) | ### § # Geheime Abstimmungen in elektronischer Kommunikation 1) Nehmen | wahlordnung § 31 Abs. 6 |
 | geschaeftsordnung-stupa § 13 Abs. 2 (`p11-2`) | Das Präsidium besteht aus einem vorsitzenden Mitglied, einem 1. und ei | wahlordnung § 28 Abs. 1 |
 | geschaeftsordnung-stupa § 14 Abs. 2 (`p12-2`) | Die Mitglieder des Präsidiums üben ihr Amt unparteiisch aus. Während i | geschaeftsordnung-stupa § 23 Abs. 1 |
 | geschaeftsordnung-stupa § 16 (`p14`) | ### § # Einspruch gegen Ermessensentscheidungen Gegen eine Ermessensen | geschaeftsordnung-stupa § 17 Abs. 4<br>geschaeftsordnung-stupa § 20 Abs. 2<br>geschaeftsordnung-stupa § 31<br>geschaeftsordnung-stupa § 36 Abs. 3 |
@@ -56,14 +58,16 @@
 | satzung-der-studierendenschaft § 17 Abs. 5 (`p10b-5`) | Das StuPa stimmt offen ab, wenn diese Satzung oder die Geschäftsordnun | geschaeftsordnung-stupa § 37 Abs. 1 |
 | satzung-der-studierendenschaft § 17 Abs. 6 (`p10b-7`) | Zu folgenden Gegenständen sind Dringlichkeitsanträge ausgeschlossen: 1 | geschaeftsordnung-stupa § 29 Abs. 2 |
 | satzung-der-studierendenschaft § 18 Abs. 2 (`p10c-2`) | Verlangt mindestens ein Fünftel der stimmberechtigten Mitglieder des S | geschaeftsordnung-stupa § 24 |
+| satzung-der-studierendenschaft § 19 Abs. 2 (`p11-2`) | Die Amtszeit des AStA verläuft parallel zu der des StuPa. | wahlordnung § 30 Abs. 1 |
 | satzung-der-studierendenschaft § 21 (`p13`) | ### § # Der AStA-Vorstand 1) Der AStA-Vorstand besteht aus einer vorsi | wahlordnung § 29 Abs. 1 |
 | satzung-der-studierendenschaft § 21 Abs. 2 (`p13-1`) | Der AStA-Vorstand wird vom StuPa mit der absoluten Mehrheit seiner sti | geschaeftsordnung-stupa § 34 Abs. 2<br>wahlordnung § 29 Abs. 2 |
 | satzung-der-studierendenschaft § 23 (`p15`) | ### § # Finanzreferat Die Leitung des Finanzreferats wird gesondert vo | geschaeftsordnung-stupa § 34 Abs. 2<br>wahlordnung § 29 Abs. 1<br>wahlordnung § 29 Abs. 2 |
-| satzung-der-studierendenschaft § 24 (`p16`) | ### § # Urabstimmung 1) Zu Angelegenheiten von grundsätzlicher Bedeutu | wahlordnung § 1 Abs. 1<br>wahlordnung § 31 Abs. 1 |
-| satzung-der-studierendenschaft § 24 Abs. 2 (`p16-2`) | Eine Urabstimmung wird unter Nennung des Abstimmungsgegenstands veranl | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md)<br>wahlordnung § 31 Abs. 2<br>wahlordnung § 31 Abs. 3 |
-| satzung-der-studierendenschaft § 24 Abs. 3 (`p16-5`) | Beschlüsse der Urabstimmung sind für das StuPa und den AStA bindend, w | wahlordnung § 31 Abs. 6 |
+| satzung-der-studierendenschaft § 24 (`p16`) | ### § # Urabstimmung 1) Zu Angelegenheiten von grundsätzlicher Bedeutu | wahlordnung § 1 Abs. 1<br>wahlordnung § 37 Abs. 1 |
+| satzung-der-studierendenschaft § 24 Abs. 2 (`p16-2`) | Eine Urabstimmung wird unter Nennung des Abstimmungsgegenstands veranl | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md)<br>wahlordnung § 37 Abs. 2<br>wahlordnung § 37 Abs. 3 |
+| satzung-der-studierendenschaft § 24 Abs. 3 (`p16-5`) | Beschlüsse der Urabstimmung sind für das StuPa und den AStA bindend, w | wahlordnung § 37 Abs. 6 |
 | satzung-der-studierendenschaft § 25 Abs. 2 (`p17-2`) | Sie wird einberufen: 1. auf Beschluss des StuPa, 2. auf Antrag von 5 P | leitfaden-fachschaftsraete (leitfaden-fachschaftsraete.md) |
-| satzung-der-studierendenschaft § 27 Abs. 3 (`p20-3`) | Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weitere | wahlordnung § 30 |
+| satzung-der-studierendenschaft § 26 Abs. 4 (`p18-4`) | Die Referierenden eines Autonomen Referats wählen die Studierenden, di | wahlordnung § 30 Abs. 1<br>wahlordnung § 35 Abs. 2 |
+| satzung-der-studierendenschaft § 27 Abs. 3 (`p20-3`) | Ein FSR besteht aus einem Vorsitz, einer Stellvertretung und 8 weitere | wahlordnung § 36 |
 | satzung-der-studierendenschaft § 27 Abs. 2 (`p20-5`) | Die FSVV ist das höchste beschlussfassende Organ der Fachschaft. Ihr g | fachschaftsrahmenordnung § 4 Abs. 3 |
 | satzung-der-studierendenschaft § 28 Abs. 1 (`p20a-1`) | Der Haushaltsplan der Studierendenschaft weist für jede Fachschaft ein | finanzordnung § 15 Abs. 1 |
 | satzung-der-studierendenschaft § 28 Abs. 2 (`p20a-2`) | Die Zuweisungen werden den Fachschaften nach § # Absatz 2 HG als Selbs | fachschaftsrahmenordnung § 10 Abs. 1 |
@@ -86,8 +90,16 @@
 | wahlordnung § 13 Abs. 3 (`p13-3`) | Nach Ablauf der Berichtigungsfrist prüft der Wahlausschuss anhand des  | wahlordnung § 14 Abs. 2 |
 | wahlordnung § 13 Abs. 5 (`p13-5`) | Gegen die Zurückweisung eines Wahlvorschlags oder die Streichung einer | wahlordnung § 11 Abs. 3<br>wahlordnung § 14 Abs. 2 |
 | wahlordnung § 16 Abs. 2 (`p16-2`) | Dem Stimmzettel muss zu entnehmen sein: 1. das Kennwort und die Kandid | wahlordnung § 15 |
+| wahlordnung § 22 (`p22`) | ### § # Wahlsicherung bei Urnenwahl 1) Die Wahlleitung trifft Vorkehru | wahlordnung § 34 Abs. 2 |
 | wahlordnung § 26 (`p27`) | ### § # Wahlprüfung 1) Gegen das Ergebnis der Wahlen kann binnen 2 Woc | wahlordnung § 13 Abs. 5 |
 | wahlordnung § 27 (`p28`) | ### § # Nachrücken 1) Scheidet ein gewähltes Mitglied des Studierenden | satzung-der-studierendenschaft § 10 Abs. 3 |
+| wahlordnung § 30 Abs. 3 (`p32a-3`) | Die Mitgliedschaft in der Studierendenschaft wird beim Eintrag in die  | wahlordnung § 34 Abs. 2 |
+| wahlordnung § 31 Abs. 3 (`p32b-2`) | Die Einladung erfolgt mindestens 14 Tage vor der Versammlung oder dem  | wahlordnung § 32 Abs. 4<br>wahlordnung § 34 Abs. 4<br>wahlordnung § 35 Abs. 3 |
+| wahlordnung § 32 (`p32c`) | ### § # Kandidatur 1) Wer kandidiert, reicht die Kandidatur bis zu der | wahlordnung § 35 Abs. 3 |
+| wahlordnung § 32 Abs. 2 (`p32c-2`) | Die Kandidatur enthält 1. Name, Fachbereich und E-Mail-Adresse der Hoc | wahlordnung § 35 Abs. 3 |
+| wahlordnung § 33 (`p32d`) | ### § # Versammlungswahl 1) Vor dem Wahlgang stellt die Leitung anhand | wahlordnung § 35 Abs. 3 |
+| wahlordnung § 33 Abs. 2 (`p32d-2`) | Gewählt wird geheim mit Stimmzetteln. Jede stimmberechtigte Person hat | wahlordnung § 34 Abs. 3 |
+| wahlordnung § 33 Abs. 5 (`p32d-5`) | Über die Versammlung wird ein Protokoll angefertigt, das die Versammlu | wahlordnung § 34 Abs. 5 |
 
 ## Verweise im Fließtext (nicht automatisch geprüft)
 
@@ -97,7 +109,7 @@ Diese Verweise sind nur Text („§ 5 Abs. 2“). Sie werden nur als Hinweis gep
 |---|---|---|
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 53 Absatz 4 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
 | satzung-der-studierendenschaft (00-eingangsformel.md) | § 56 Absatz 1 | satzung/satzung-der-studierendenschaft/00-eingangsformel.md:1 |
-| satzung-der-studierendenschaft § 26 Abs. 6 | § 7 | satzung/satzung-der-studierendenschaft/p18-autonome-referate.md:19 |
+| satzung-der-studierendenschaft § 26 Abs. 7 | § 7 | satzung/satzung-der-studierendenschaft/p18-autonome-referate.md:21 |
 | satzung-der-studierendenschaft § 28 Abs. 2 | § 7 | satzung/satzung-der-studierendenschaft/p20a-mittel-der-fachschaften.md:5 |
 | beitragsordnung (00-eingangsformel.md) | § 57 Absatz 1 | ordnungen/beitragsordnung/00-eingangsformel.md:1 |
 | fachschaftsrahmenordnung (00-eingangsformel.md) | § 56 Absatz 1 | ordnungen/fachschaftsrahmenordnung/00-eingangsformel.md:1 |

@@ -447,7 +447,7 @@ Aufgrund des [§ 11 Absatz 3](../satzung/satzung-der-studierendenschaft.md#p7-3)
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/geschaeftsordnung-stupa/p35-wahlen.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/geschaeftsordnung-stupa?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p35-wahlen.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p35-1"></a>Wahlen, insbesondere des Präsidiums, des AStA-Vorstands, der Leitung des Finanzreferats und der Referierenden der Autonomen Referate, werden mit Stimmzetteln und geheim durchgeführt ([§ 17 Absatz 5](../satzung/satzung-der-studierendenschaft.md#p10b-5) der Satzung).
+1) <a id="p35-1"></a>Wahlen, insbesondere des Präsidiums, des AStA-Vorstands und der Leitung des Finanzreferats, werden mit Stimmzetteln und geheim durchgeführt ([§ 17 Absatz 5](../satzung/satzung-der-studierendenschaft.md#p10b-5) der Satzung).
 
 2) <a id="p35-2"></a>Über andere Personalentscheidungen, insbesondere die Bestätigung von Referierenden und die Besetzung von Ausschusssitzen, wird offen abgestimmt. Auf Verlangen eines Mitglieds des StuPa wird geheim abgestimmt.
 
