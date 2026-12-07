@@ -7,3 +7,5 @@
 3) <a id="p4-3"></a>Maßgeblich ist der Eingang beim AStA. Anträge, die nicht fristgerecht, nicht vollständig oder ohne die erforderlichen Nachweise eingehen, werden abgelehnt.
 
 4) <a id="p4-4"></a>In begründeten Ausnahmefällen, etwa bei Krankheit, kann der Härtefallausschuss die Frist nach Absatz 1 verlängern. Der Antrag auf Fristverlängerung ist vor Ablauf der Frist beim AStA in Textform zu stellen und zu begründen. Der Härtefallausschuss entscheidet nach pflichtgemäßem Ermessen.
+
+5) <a id="p4-5"></a>War die antragstellende Person ohne Verschulden verhindert, eine Frist einzuhalten, kann sie den Antrag innerhalb von 2 Wochen nach Wegfall des Hindernisses nachholen; sie legt die Gründe dar und weist sie nach.

@@ -8,9 +8,11 @@
 
    3. Fachschaftsrahmenordnung,
 
-   4. Finanzordnung und
+   4. Finanzordnung,
 
-   5. Geschäftsordnungen für StuPa und AStA.
+   5. Semesterticket-Ordnung und
+
+   6. Geschäftsordnungen für StuPa und AStA.
 
 2) <a id="p23-3"></a>Die Ordnungen nach Absatz 1 werden mit der Mehrheit der Mitglieder des StuPa beschlossen und geändert. Sie werden in den Amtlichen Bekanntmachungen der Hochschule Niederrhein veröffentlicht und treten frühestens am Tag nach ihrer Veröffentlichung in Kraft.
 

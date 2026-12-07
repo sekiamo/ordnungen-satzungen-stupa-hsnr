@@ -1,4 +1,4 @@
-### § 29 Genehmigung der Tagesordnung  <a id="p27"></a>
+### § 30 Genehmigung der Tagesordnung  <a id="p27"></a>
 
 1) <a id="p27-1"></a>Unter dem Tagesordnungspunkt „Genehmigung der Tagesordnung“ stellt das Präsidium die vorläufige Tagesordnung, alle fristgerecht eingegangenen Anträge und alle nach Ablauf der Antragsfrist eingegangenen Anträge (Dringlichkeitsanträge) vor. Die antragstellende Person begründet die Dringlichkeit.
 

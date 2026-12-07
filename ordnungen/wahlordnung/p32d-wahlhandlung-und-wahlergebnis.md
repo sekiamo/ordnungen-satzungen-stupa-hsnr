@@ -1,6 +1,6 @@
 ### § 33 Versammlungswahl  <a id="p32d"></a>
 
-1) <a id="p32d-1"></a>Vor dem Wahlgang stellt die Leitung anhand der Anwesenheitsliste die Zahl der Stimmberechtigten fest. Die Kandidierenden erhalten Gelegenheit, sich vorzustellen.
+1) <a id="p32d-1"></a>Vor dem Wahlgang stellt die Leitung anhand der ausgegebenen Stimmkarten die Zahl der Stimmberechtigten fest. Die Kandidierenden erhalten Gelegenheit, sich vorzustellen.
 
 2) <a id="p32d-2"></a>Gewählt wird geheim mit Stimmzetteln. Jede stimmberechtigte Person hat so viele Stimmen, wie Referierende zu wählen sind, und kann jeder kandidierenden Person höchstens 1 Stimme geben.
 
@@ -8,7 +8,7 @@
 
 4) <a id="p32d-4"></a>Die Stimmen werden unmittelbar nach dem Wahlgang in der Versammlung öffentlich ausgezählt. Die Leitung gibt das Ergebnis bekannt und fragt die Gewählten, ob sie die Wahl annehmen.
 
-5) <a id="p32d-5"></a>Über die Versammlung wird ein Protokoll angefertigt, das die Versammlungsleitung und die protokollführende Person unterzeichnen. Es enthält
+5) <a id="p32d-5"></a>Über die Versammlung wird ein Protokoll angefertigt, das die Leitung und die protokollführende Person unterzeichnen. Es enthält
 
    1. Ort, Zeit und Leitung der Versammlung,
 
@@ -20,4 +20,4 @@
 
    5. die Gewählten und ihre Erklärung über die Annahme der Wahl.
 
-6) <a id="p32d-6"></a>Die Leitung übermittelt das Protokoll unverzüglich der Wahlleitung und dem Präsidium des StuPa. Die Anwesenheitsliste, die Kandidaturen und die Stimmzettel erhält die Wahlleitung; sie bewahrt sie bis zur Unanfechtbarkeit der Wahl auf und vernichtet sie danach.
+6) <a id="p32d-6"></a>Die Leitung übermittelt das Protokoll unverzüglich der Wahlleitung und dem Präsidium des StuPa. Die Kandidaturen und die Stimmzettel erhält die Wahlleitung; sie bewahrt sie bis zur Unanfechtbarkeit der Wahl auf und vernichtet sie danach.

@@ -12,7 +12,7 @@
 
    4. bei selbst genutztem Wohneigentum eine Kopie des Kaufvertrags und ein Nachweis über die monatliche Finanzierungsrate,
 
-   5. Kontoauszüge des laufenden und der beiden vorhergehenden Monate,
+   5. Kontoauszüge des laufenden und der beiden vorhergehenden Monate; Empfänger und Verwendungszweck einzelner Ausgaben dürfen geschwärzt werden,
 
    6. Nachweise über Unterhaltspflichten, insbesondere gegenüber eigenen oder adoptierten Kindern, und
 

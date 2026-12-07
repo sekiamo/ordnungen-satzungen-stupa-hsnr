@@ -6,11 +6,9 @@
 
    1. mit dem Ausscheiden aus dem Ausschuss,
 
-   2. durch Rücktritt, der dem Präsidium in Textform zu erklären ist,
+   2. durch Rücktritt, der dem Präsidium in Textform zu erklären ist, oder
 
-   3. durch Abwahl oder
-
-   4. durch Exmatrikulation.
+   3. durch Abwahl.
 
 3) <a id="p20-3"></a>Der Vorsitz oder die Stellvertretung lädt mit einer Frist von 5 Tagen per E-Mail zu den Sitzungen des Ausschusses ein, soweit nichts anderes bestimmt ist.
 

@@ -46,43 +46,44 @@
 - [§ 22 Vorsitz der Ausschüsse](p20-vorsitz-der-ausschuesse.md)
 - [§ 23 Verfahren in den Ausschüssen](p21-verfahren-in-den-ausschuessen.md)
 - [§ 24 Bericht des Untersuchungsausschusses](p22-bericht-des-untersuchungsausschusses.md)
+- [§ 25a Rechtsausschuss](p22a-rechtsausschuss.md)
 
 ## Abschnitt 7 Einberufung und Tagesordnung
 
-- [§ 25 Einladung](p23-einladung.md)
-- [§ 26 Tagesordnung](p24-tagesordnung.md)
-- [§ 27 Beginn der Sitzung](p25-beginn-der-sitzung.md)
-- [§ 28 Feststellung der Beschlussfähigkeit](p26-feststellung-der-beschlussfaehigkeit.md)
-- [§ 29 Genehmigung der Tagesordnung](p27-genehmigung-der-tagesordnung.md)
+- [§ 26 Einladung](p23-einladung.md)
+- [§ 27 Tagesordnung](p24-tagesordnung.md)
+- [§ 28 Beginn der Sitzung](p25-beginn-der-sitzung.md)
+- [§ 29 Feststellung der Beschlussfähigkeit](p26-feststellung-der-beschlussfaehigkeit.md)
+- [§ 30 Genehmigung der Tagesordnung](p27-genehmigung-der-tagesordnung.md)
 
 ## Abschnitt 8 Sitzungsverlauf und Anträge
 
-- [§ 30 Gang der Sitzung](p28-gang-der-sitzung.md)
-- [§ 31 Wiederaufnahme der Beratung](p29-wiederaufnahme-der-beratung.md)
-- [§ 32 Rederecht und Redeliste](p30-rederecht-und-redeliste.md)
-- [§ 33 Einbringung von Anträgen](p31-einbringung-von-antraegen.md)
-- [§ 34 Anträge auf Abwahl](p32-antraege-auf-abwahl.md)
+- [§ 31 Gang der Sitzung](p28-gang-der-sitzung.md)
+- [§ 32 Wiederaufnahme der Beratung](p29-wiederaufnahme-der-beratung.md)
+- [§ 33 Rederecht und Redeliste](p30-rederecht-und-redeliste.md)
+- [§ 34 Einbringung von Anträgen](p31-einbringung-von-antraegen.md)
+- [§ 35 Anträge auf Abwahl](p32-antraege-auf-abwahl.md)
 
 ## Abschnitt 9 Abstimmungen und Wahlen
 
-- [§ 35 Stimmrecht und Abstimmungen](p33-stimmrecht-und-abstimmungen.md)
-- [§ 36 Abstimmungsverfahren](p34-abstimmungsverfahren.md)
-- [§ 37 Wahlen](p35-wahlen.md)
+- [§ 36 Stimmrecht und Abstimmungen](p33-stimmrecht-und-abstimmungen.md)
+- [§ 37 Abstimmungsverfahren](p34-abstimmungsverfahren.md)
+- [§ 38 Wahlen](p35-wahlen.md)
 
 ## Abschnitt 10 Behandlung von Anträgen und Geschäftsordnungsanträge
 
-- [§ 38 Behandlung von Anträgen](p36-behandlung-von-antraegen.md)
-- [§ 39 Persönliche Erklärungen](p37-persoenliche-erklaerungen.md)
-- [§ 40 Grundsätze für Anträge zur Geschäftsordnung](p38-grundsaetze-fuer-antraege-zur-geschaeftsordnung.md)
-- [§ 41 Anträge zur Geschäftsordnung](p39-antraege-zur-geschaeftsordnung.md)
+- [§ 39 Behandlung von Anträgen](p36-behandlung-von-antraegen.md)
+- [§ 40 Persönliche Erklärungen](p37-persoenliche-erklaerungen.md)
+- [§ 41 Grundsätze für Anträge zur Geschäftsordnung](p38-grundsaetze-fuer-antraege-zur-geschaeftsordnung.md)
+- [§ 42 Anträge zur Geschäftsordnung](p39-antraege-zur-geschaeftsordnung.md)
 
 ## Abschnitt 11 Protokoll
 
-- [§ 42 Inhalt des Protokolls](p40-inhalt-des-protokolls.md)
-- [§ 43 Ausfertigung und Genehmigung des Protokolls](p41-ausfertigung-und-genehmigung-des-protokolls.md)
+- [§ 43 Inhalt des Protokolls](p40-inhalt-des-protokolls.md)
+- [§ 44 Ausfertigung und Genehmigung des Protokolls](p41-ausfertigung-und-genehmigung-des-protokolls.md)
 
 ## Abschnitt 12 Schlussbestimmungen
 
-- [§ 44 Auslegung der Geschäftsordnung](p42-auslegung-der-geschaeftsordnung.md)
-- [§ 45 Abweichung im Einzelfall](p43-abweichung-im-einzelfall.md)
-- [§ 46 Inkrafttreten, Außerkrafttreten](p46-inkrafttreten.md)
+- [§ 45 Auslegung der Geschäftsordnung](p42-auslegung-der-geschaeftsordnung.md)
+- [§ 46 Abweichung im Einzelfall](p43-abweichung-im-einzelfall.md)
+- [§ 47 Inkrafttreten, Außerkrafttreten](p46-inkrafttreten.md)

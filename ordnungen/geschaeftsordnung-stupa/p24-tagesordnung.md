@@ -1,4 +1,4 @@
-### § 26 Tagesordnung  <a id="p24"></a>
+### § 27 Tagesordnung  <a id="p24"></a>
 
 1) <a id="p24-1"></a>Das Präsidium stellt die Tagesordnung auf. Es nimmt alle Beratungsgegenstände auf, die fristgerecht in Textform eingereicht wurden. Über die endgültige Tagesordnung wird zu Beginn jeder Sitzung beschlossen.
 

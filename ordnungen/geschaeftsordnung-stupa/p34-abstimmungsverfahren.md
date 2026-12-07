@@ -1,4 +1,4 @@
-### § 36 Abstimmungsverfahren  <a id="p34"></a>
+### § 37 Abstimmungsverfahren  <a id="p34"></a>
 
 1) <a id="p34-1"></a>Bei offenen Abstimmungen stellt das Präsidium in der Regel nur die Mehrheitsverhältnisse fest. Ist das Ergebnis nicht eindeutig, werden die Stimmen ausgezählt. Ist eine bestimmte Mehrheit vorgeschrieben, stellt das Präsidium ausdrücklich fest, ob sie erreicht ist.
 

@@ -58,15 +58,16 @@
 - [§ 33 Versammlungswahl](p32d-wahlhandlung-und-wahlergebnis.md)
 - [§ 34 Urnenwahl](p32d2-urnenwahl.md)
 - [§ 35 Einspruch, Bestätigung und Abwahl](p32e-einspruch-bestaetigung-und-abwahl.md)
+- [§ 36a Schutz der Angaben zur Zugehörigkeit](p32g-datenschutz.md)
 
 ## Abschnitt 7 Wahlen zu den Fachschaftsräten
 
-- [§ 36 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 37 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
 ## Abschnitt 8 Urabstimmung
 
-- [§ 37 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+- [§ 38 Durchführung der Urabstimmung](p33a-urabstimmung.md)
 
 ## Abschnitt 9 Schlussbestimmungen
 
-- [§ 38 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
+- [§ 39 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)

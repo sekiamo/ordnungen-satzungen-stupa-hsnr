@@ -4,4 +4,4 @@
 
    1. das StuPa und
 
-   2. der Allgemeine Studierendenausschuss (AStA).
+   2. der AStA.
