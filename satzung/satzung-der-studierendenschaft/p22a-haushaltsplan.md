@@ -4,7 +4,7 @@
 
 2) <a id="p22a-2"></a>Der AStA legt den Entwurf spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss vor. Der Haushaltsausschuss gibt innerhalb von 3 Wochen eine Stellungnahme ab. Sondervoten seiner Mitglieder werden der Stellungnahme beigefügt.
 
-3) <a id="p22a-3"></a>Das StuPa stellt den Haushaltsplan nach Beratung der Stellungnahme des Haushaltsausschusses mit der Mehrheit seiner Mitglieder fest.
+3) <a id="p22a-3"></a>Das StuPa stellt den Haushaltsplan nach Beratung der Stellungnahme des Haushaltsausschusses mit einfacher Mehrheit fest.
 
 4) <a id="p22a-4"></a>Der AStA legt den festgestellten Haushaltsplan mit der Stellungnahme und den Sondervoten innerhalb von 2 Wochen dem Präsidium der Hochschule vor. Er macht ihn unverzüglich, frühestens 2 Wochen nach der Vorlage, hochschulöffentlich bekannt. Der Haushaltsplan tritt am Tag nach der Bekanntmachung in Kraft, frühestens mit Beginn des Haushaltsjahres.
 

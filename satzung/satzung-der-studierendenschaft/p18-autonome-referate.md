@@ -2,7 +2,7 @@
 
 1) <a id="p18-1"></a>Zur Vertretung spezifischer, anerkannter oder potenziell benachteiligter Studierendengruppen können Autonome Referate gebildet werden, um bestehende Nachteile abzubauen.
 
-2) <a id="p18-2"></a>Autonome Referate sind Mitglieder des AStA, arbeiten jedoch weisungsungebunden.
+2) <a id="p18-2"></a>Die Referierenden der Autonomen Referate gehören dem AStA an. In inhaltlichen Fragen sind sie an Weisungen nicht gebunden.
 
 3) <a id="p18-3"></a>Das StuPa richtet als ständige Autonome Referate mindestens ein:
 
@@ -12,5 +12,5 @@
 
    3. Enthinderungsreferat.
 
-4) <a id="p18-4"></a>Die Referierenden der Autonomen Referate werden vom Studierendenparlament gewählt. Das Vorschlagsrecht obliegt ausschließlich der jeweiligen Statusgruppe (zum Beispiel im Rahmen einer thematischen Vollversammlung). Autonome Referate sind nur dem von Ihnen vertretenden Personenkreis und dem StuPa Rechenschaftspflichtig.
-5) <a id="p18-5"></a>Den Autonomen Referaten sind im Haushaltsplan angemessene finanzielle Mittel zur eigenständigen Bewirtschaftung zur Verfügung zu stellen.
+4) <a id="p18-4"></a>Die Referierenden der Autonomen Referate werden vom Studierendenparlament gewählt. Das Vorschlagsrecht haben ausschließlich die Studierenden, die das jeweilige Referat vertritt; sie üben es in einer Versammlung aus, zu der das Referat hochschulöffentlich einlädt. Die Zugehörigkeit beruht auf Selbstzuordnung; Nachweise und Angaben zur Person werden nicht verlangt. Die Autonomen Referate sind nur dem Personenkreis, den sie vertreten, und dem StuPa rechenschaftspflichtig.
+5) <a id="p18-5"></a>Den Autonomen Referaten werden im Haushaltsplan eigene Haushaltstitel in angemessener Höhe zugewiesen. Über die Verwendung entscheidet das jeweilige Referat; die Bewirtschaftung richtet sich nach § 7 HWVO NRW.

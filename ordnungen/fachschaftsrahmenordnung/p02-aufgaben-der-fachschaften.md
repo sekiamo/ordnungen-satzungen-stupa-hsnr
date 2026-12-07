@@ -6,7 +6,7 @@
 
     1. die Vertretung der fachlichen und sozialen Belange ihrer Mitglieder im Fachbereich,
 
-    2. die Beratung von Studierenden und die Betreuung der Studienanfängerinnen und Studienanfänger (zum Beispiel Erstsemestereinführung),
+    2. die Beratung von Studierenden und die Betreuung der Studienanfängerinnen und Studienanfänger einschließlich der Erstsemestereinführung,
 
     3. die Mitwirkung an der Studienreform und die Förderung der interdisziplinären Zusammenarbeit und
 

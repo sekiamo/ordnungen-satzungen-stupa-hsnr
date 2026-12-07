@@ -22,4 +22,4 @@
 
 8) <a id="p5-7"></a>Über jede Sitzung ist ein Beschlussprotokoll anzufertigen.
 
-9) <a id="p5-8"></a>Eine Sitzung ist einzuberufen wenn mindestens zwei Mitglieder dies schriftlich vom Vorsitz fordern.
+9) <a id="p5-8"></a>Der Vorsitz beruft eine Sitzung ein, wenn mindestens 2 Mitglieder es in Textform verlangen.

@@ -10,7 +10,7 @@
 
    2. dem AStA oder
 
-   3. mehr als 3 Fachschaftsräten.
+   3. mindestens 3 Fachschaftsräten.
 
 4) <a id="p10b-3"></a>Das StuPa ist beschlussfähig, wenn ordnungsgemäß eingeladen wurde und mehr als die Hälfte der satzungsgemäßen stimmberechtigten Mitglieder anwesend ist. Mitglieder, die in elektronischer Kommunikation teilnehmen, gelten als anwesend. Die Beschlussfähigkeit wird zu Beginn der Sitzung festgestellt. Sie gilt als fortbestehend, bis auf Antrag eines Mitglieds das Gegenteil festgestellt wird.
 

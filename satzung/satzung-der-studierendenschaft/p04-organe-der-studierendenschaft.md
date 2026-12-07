@@ -2,6 +2,6 @@
 
 <a id="p4-1"></a>Die Organe der Studierendenschaft sind:
 
-   1. das Studierendenparlament (StuPa) und
+   1. das StuPa und
 
    2. der Allgemeine Studierendenausschuss (AStA).

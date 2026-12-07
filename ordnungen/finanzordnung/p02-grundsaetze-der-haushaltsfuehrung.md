@@ -1,6 +1,6 @@
 ### § 2 Grundsätze der Haushaltsführung <a id="p2"></a>
 
-1) <a id="p2-1"></a>Bei der Aufstellung und Ausführung des Haushaltsplans sind die Grundsätze der Wirtschaftlichkeit und Sparsamkeit strikt zu beachten.
+1) <a id="p2-1"></a>Bei der Aufstellung und Ausführung des Haushaltsplans sind die Grundsätze der Wirtschaftlichkeit und Sparsamkeit zu beachten.
 
 2) <a id="p2-2"></a>Die Gelder der Studierendenschaft sind öffentliche Mittel. Sie dürfen ausschließlich zur Erfüllung der gesetzlichen und satzungsgemäßen Aufgaben der Studierendenschaft verwendet werden.
 

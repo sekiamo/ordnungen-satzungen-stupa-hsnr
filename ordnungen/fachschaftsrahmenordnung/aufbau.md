@@ -3,6 +3,8 @@
 > Jeder Paragraph liegt hier als eigene Datei. Diese Datei legt Reihenfolge und Teil-Überschriften fest. Der lesbare Gesamttext ist [fachschaftsrahmenordnung.md](../fachschaftsrahmenordnung.md) und wird automatisch aus diesen Dateien erzeugt – bitte nur hier arbeiten.
 
 
+- [Eingangsformel](00-eingangsformel.md)
+
 ## Teil 1 Allgemeines und Gliederung
 
 - [§ 1 Begriffsbestimmung und Stellung der Fachschaften](p01-begriffsbestimmung-und-stellung-der-fachschaften.md)

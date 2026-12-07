@@ -16,7 +16,7 @@
 - [§ 4 Organe der Studierendenschaft](p04-organe-der-studierendenschaft.md)
 - [§ 5 Mehrheiten](p04a-mehrheiten.md)
 - [§ 6 Digitale Sitzungen](p05-digitale-sitzungen.md)
-- [§ 7 Bekanntgabe von Beschlüssen](p06-bekanntgabe-von-beschluessen.md)
+- [§ 7 Bekanntgaben](p06-bekanntgabe-von-beschluessen.md)
 - [§ 8 Ruhen von Mandat und Amt bei eingeschränkter Teilhabe](p06a-ruhen-von-mandat-und-amt-bei-eingeschraenkter-teilhabe.md)
 - [§ 9 Kooptation](p06b-kooptation.md)
 - [§ 10 Barrierefreiheit der Sitzungen](p06c-barrierefreiheit-der-sitzungen.md)
@@ -24,9 +24,9 @@
 
 ## Teil 2 Das Studierendenparlament
 
-- [§ 12 Rechtsstellung und Aufgaben](p07-rechtsstellung-und-aufgaben.md)
-- [§ 13 Zusammensetzung und Wahl](p08-zusammensetzung-und-wahl.md)
-- [§ 14 Unvereinbarkeit von Amt und Mandat (Ruhen des Mandats)](p09-unvereinbarkeit-von-amt-und-mandat-ruhen-des-mandats.md)
+- [§ 12 Rechtsstellung und Aufgaben des StuPa](p07-rechtsstellung-und-aufgaben.md)
+- [§ 13 Zusammensetzung und Wahl des StuPa](p08-zusammensetzung-und-wahl.md)
+- [§ 14 Unvereinbarkeit von Amt und Mandat](p09-unvereinbarkeit-von-amt-und-mandat-ruhen-des-mandats.md)
 - [§ 15 Vertretung in einzelnen Sitzungen](p09a-vertretung-in-einzelnen-sitzungen.md)
 - [§ 16 Das Präsidium](p10-das-praesidium.md)
 - [§ 17 Ausschüsse](p10a-ausschuesse.md)
@@ -35,8 +35,8 @@
 
 ## Teil 3 Allgemeiner Studierendenausschuss (AStA)
 
-- [§ 20 Rechtsstellung, Aufgaben und Beschlussfassung](p11-rechtsstellung-aufgaben-und-beschlussfassung.md)
-- [§ 21 Zusammensetzung](p12-zusammensetzung.md)
+- [§ 20 Rechtsstellung, Aufgaben und Beschlussfassung des AStA](p11-rechtsstellung-aufgaben-und-beschlussfassung.md)
+- [§ 21 Zusammensetzung des AStA](p12-zusammensetzung.md)
 - [§ 22 Der AStA-Vorstand](p13-der-asta-vorstand.md)
 - [§ 23 Referierende](p14-referierende.md)
 - [§ 24 Finanzreferat](p15-finanzreferat.md)
@@ -70,4 +70,5 @@
 - [§ 34 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
 - [§ 35 Satzungsänderung](p24-satzungsaenderung.md)
 - [§ 36 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
-- [§ 37 Inkrafttreten und Außerkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
+- [§ 37 Außerkrafttreten](p24c-ausserkrafttreten.md)
+- [§ 38 Inkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
