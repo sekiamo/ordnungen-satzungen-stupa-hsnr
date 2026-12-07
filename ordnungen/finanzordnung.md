@@ -82,7 +82,7 @@ Das Haushaltsjahr der Studierendenschaft richtet sich nach dem Studienjahr (vom 
 
 <sub>[✏️ Diesen Paragraphen bearbeiten](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/edit/main/ordnungen/finanzordnung/p08-zustimmungsvorbehalte-des-studierendenparlaments.md) · [➕ Neuen Paragraphen danach einfügen](https://github.com/sekiamo/ordnungen-satzungen-stupa-hsnr/new/main/ordnungen/finanzordnung?filename=neu.md&value=%3C%21--%20einfuegen-nach%3A%20p08-zustimmungsvorbehalte-des-studierendenparlaments.md%20--%3E%0A%23%23%23%20%C2%A7%20N%20Titel%20%20%3Ca%20id%3D%22pN%22%3E%3C%2Fa%3E%0A%0A1%29%20%3Ca%20id%3D%22pN-1%22%3E%3C%2Fa%3EText%20des%20ersten%20Absatzes.%0A)</sub>
 
-1) <a id="p8-1"></a>Ausgaben, die über den Haushaltsplan hinausgehen (über- oder außerplanmäßige Ausgaben), bedürfen eines Nachtragshaushalts, es sei denn, sie sind unabweisbar und können an anderer Stelle eingespart werden.
+1) <a id="p8-1"></a>Ausgaben, die über den Haushaltsplan hinausgehen (über- oder außerplanmäßige Ausgaben), bedürfen eines vorhergehenden Nachtragshaushalts, es sei denn, sie sind unabweisbar und können an anderer Stelle eingespart werden.
 
 2) <a id="p8-2"></a>Angelegenheiten von erheblicher finanzieller Bedeutung bedürfen der vorherigen Zustimmung des StuPa. Als erheblich gelten Einzelausgaben oder Verträge, die einen Wert von 2 500 Euro überschreiten.
 
