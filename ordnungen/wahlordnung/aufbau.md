@@ -46,18 +46,19 @@
 
 - [§ 28 Wahl des Präsidiums](p30-wahl-des-praesidiums.md)
 
-## Abschnitt 5 Wahl des AStA-Vorstands und der Leitung des Finanzreferats
+## Abschnitt 5 Wahlen zum AStA
 
 - [§ 29 Wahl des AStA-Vorstands und der Leitung des Finanzreferats](p32-wahl-des-vorstands.md)
+- [§ 30 Wahl der Referierenden der Autonomen Referate](p32a-wahl-der-referierenden-der-autonomen-referate.md)
 
 ## Abschnitt 6 Wahlen zu den Fachschaftsräten
 
-- [§ 30 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
+- [§ 31 Wahl der Fachschaftsräte](p33-wahl-der-fachschaftsraete.md)
 
 ## Abschnitt 7 Urabstimmung
 
-- [§ 31 Durchführung der Urabstimmung](p33a-urabstimmung.md)
+- [§ 32 Durchführung der Urabstimmung](p33a-urabstimmung.md)
 
 ## Abschnitt 8 Schlussbestimmungen
 
-- [§ 32 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
+- [§ 33 Inkrafttreten, Außerkrafttreten](p34-inkrafttreten-ausserkrafttreten.md)
