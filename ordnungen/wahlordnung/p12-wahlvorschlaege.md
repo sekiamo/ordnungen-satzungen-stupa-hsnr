@@ -1,22 +1,22 @@
 ### § 12 Wahlvorschläge  <a id="p12"></a>
 
-1) <a id="p12-1"></a>Wahlvorschläge werden auf Vordrucken eingereicht, die die Wahlleitung rechtzeitig zur Verfügung stellt. Die Vordrucke können beim Allgemeinen Studierendenausschuss sowie an vom Wahlausschuss bestimmten Orten in Empfang genommen werden.
+1) <a id="p12-1"></a>Wahlvorschläge (Listen) werden auf Vordrucken eingereicht, die die Wahlleitung rechtzeitig zur Verfügung stellt. Die Vordrucke können beim Allgemeinen Studierendenausschuss sowie an vom Wahlausschuss bestimmten Orten in Empfang genommen werden.
 
 2) <a id="p12-2"></a>Jeder Wahlvorschlag muss mindestens enthalten:
 
-   1. einen oder mehrere Kandidatinnen oder Kandidaten;
+   1. einen oder mehrere Kandidatinnen oder Kandidaten,
 
-   2. Name, Fachbereich, E-Mail-Adresse der Hochschule und Angabe des Geschlechts der Kandidatinnen und Kandidaten;
+   2. Name, Fachbereich, E-Mail-Adresse der Hochschule und Angabe des Geschlechts der Kandidatinnen und Kandidaten,
 
-   3. die Nummerierung, nach der die Kandidatinnen und Kandidaten benannt werden und ins Studierendenparlament einziehen sollen (Listenplatz);
+   3. die Nummerierung, nach der die Kandidatinnen und Kandidaten benannt werden und ins Studierendenparlament einziehen sollen (Listenplatz),
 
-   4. die unterschriebene Erklärung der Kandidatin oder des Kandidaten, dass sie oder er der Aufnahme in den Wahlvorschlag zugestimmt hat und im Falle ihrer oder seiner Wahl diese annimmt;
+   4. die unterschriebene Erklärung der Kandidatin oder des Kandidaten, dass sie oder er der Aufnahme in den Wahlvorschlag zugestimmt hat und im Falle ihrer oder seiner Wahl diese annimmt,
 
-   5. das Gremium, für welches der Wahlvorschlag gelten soll;
+   5. das Gremium, für welches der Wahlvorschlag gelten soll,
 
    6. eine Vertreterin oder einen Vertreter, die oder der zur Entgegennahme von Erklärungen und Entscheidungen berechtigt ist (Listenvertreterin oder Listenvertreter) und
 
-   7. ein Kennwort, durch das die jeweilige Wahlliste eindeutig erkennbar ist.
+   7. ein Kennwort, durch das die jeweilige Liste eindeutig erkennbar ist.
 
 3) <a id="p12-3"></a>Eine Kandidatin oder ein Kandidat darf für die jeweilige Wahl nicht in mehrere Wahlvorschläge aufgenommen werden. Wenn eine Kandidatin oder ein Kandidat für mehr als einen Wahlvorschlag vorgeschlagen wird, so ist sie oder er auf dem zuerst eingegangenen Wahlvorschlag zu belassen und von der oder den anderen Vorschlägen zu streichen.
 

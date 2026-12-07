@@ -12,4 +12,4 @@
 
 3) <a id="p7-3"></a>Die Übergabe findet innerhalb von 4 Wochen nach der Wahl der Nachfolge statt. Gibt es noch keine Nachfolge, wird die Übergabe bei der Leitung des Gremiums hinterlegt.
 
-4) <a id="p7-4"></a>Wechseln Mitglieder des AStA, erhält das Präsidium der Hochschule unverzüglich eine Kopie der Übergabe nach § 2 Absatz 5 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW.
+4) <a id="p7-4"></a>Wechseln Mitglieder des Allgemeinen Studierendenausschusses (AStA), erhält das Präsidium der Hochschule unverzüglich eine Kopie der Übergabe nach § 2 Absatz 5 der Haushalts- und Wirtschaftsführungs-Verordnung der Studierendenschaften NRW.

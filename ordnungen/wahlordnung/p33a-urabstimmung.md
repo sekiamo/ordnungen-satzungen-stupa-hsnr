@@ -6,7 +6,7 @@
 
 3) <a id="p33a-6"></a>Mitglieder der Studierendenschaft unterstützen einen Antrag nach [§ 24 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p16-2) Nummer 2 der Satzung mit Name, Fachbereich und handschriftlicher oder digitaler Unterschrift auf einer Unterstützungsliste oder mit einer eigenen E-Mail von ihrem E-Mail-Konto der Hochschule an die Wahlleitung; eine Nennung in Kopie (CC) genügt nicht. Die Liste und die E-Mail nennen die Abstimmungsfrage. Die Wahlleitung prüft die Zahl der Unterstützenden anhand des Wählerverzeichnisses.
 
-4) <a id="p33a-3"></a>Die Stimmabgabe kann als Urnenwahl, als Briefwahl oder als Elektronische Wahl stattfinden. Für die digitale Stimmabgabe gelten § 54 Absatz 3 HG und die dazu erlassene Rechtsverordnung.
+4) <a id="p33a-3"></a>Die Stimmabgabe kann als Urnenwahl, als Briefwahl oder als elektronische Wahl stattfinden. Für die digitale Stimmabgabe gelten § 54 Absatz 3 HG und die dazu erlassene Rechtsverordnung.
 
 5) <a id="p33a-4"></a>Im Übrigen gelten die Vorschriften über die Wahl zum Studierendenparlament entsprechend, insbesondere über Wahlberechtigung, Wählerverzeichnis, Stimmabgabe, Auszählung und Wahlprüfung. An die Stelle der Wahlvorschläge tritt die Abstimmungsfrage.
 

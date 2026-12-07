@@ -64,5 +64,4 @@
 - [§ 31 Ergänzende Ordnungen](p23-ergaenzende-ordnungen.md)
 - [§ 32 Satzungsänderung](p24-satzungsaenderung.md)
 - [§ 33 Übergangsbestimmungen](p24a-uebergangsbestimmungen.md)
-- [§ 34 Außerkrafttreten](p24c-ausserkrafttreten.md)
-- [§ 35 Inkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)
+- [§ 34 Inkrafttreten, Außerkrafttreten](p25-inkrafttreten-und-ausserkrafttreten.md)

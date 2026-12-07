@@ -85,5 +85,4 @@
 
 - [§ 44 Auslegung der Geschäftsordnung](p42-auslegung-der-geschaeftsordnung.md)
 - [§ 45 Abweichung im Einzelfall](p43-abweichung-im-einzelfall.md)
-- [§ 46 Außerkrafttreten](p45-ausserkrafttreten.md)
-- [§ 47 Inkrafttreten](p46-inkrafttreten.md)
+- [§ 46 Inkrafttreten, Außerkrafttreten](p46-inkrafttreten.md)
