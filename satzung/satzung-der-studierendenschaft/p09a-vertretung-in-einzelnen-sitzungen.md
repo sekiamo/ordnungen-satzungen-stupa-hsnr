@@ -1,4 +1,4 @@
-### § 16 Vertretung in einzelnen Sitzungen  <a id="p9a"></a>
+### § 14 Vertretung in einzelnen Sitzungen  <a id="p9a"></a>
 
 1) <a id="p9a-1"></a>Ist ein stimmberechtigtes Mitglied des StuPa an der Teilnahme an einer Sitzung verhindert, kann es sich für diese Sitzung vertreten lassen. Es vertritt die nächste Person der Wahlliste, über die das Mitglied gewählt wurde, die noch kein Mandat hat und an der Sitzung teilnehmen kann.
 

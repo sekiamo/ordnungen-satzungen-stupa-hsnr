@@ -1,4 +1,4 @@
-### § 39 Anträge zur Geschäftsordnung  <a id="p39"></a>
+### § 41 Anträge zur Geschäftsordnung  <a id="p39"></a>
 
 1) <a id="p39-1"></a>Anträge zur Geschäftsordnung sind insbesondere
 
@@ -18,7 +18,7 @@
 
    8. der Antrag auf Schluss der Redeliste,
 
-   9. der Antrag auf Beschränkung des Rederechts nach [§ 30 Absatz 1](p30-rederecht-und-redeliste.md#p30-1) und
+   9. der Antrag auf Beschränkung des Rederechts nach [§ 32 Absatz 1](p30-rederecht-und-redeliste.md#p30-1) und
 
    10. der Antrag auf Begrenzung der Redezeit auf 1 Minute oder deren Aufhebung.
 
@@ -38,4 +38,4 @@
 
 9) <a id="p39-9"></a>Wird ein Antrag nach Absatz 1 Nummer 8 angenommen, ist die Redeliste geschlossen. Bis zur Abstimmung können sich weitere Personen auf die Redeliste setzen lassen.
 
-10) <a id="p39-10"></a>Für Anträge nach Absatz 1 Nummer 10 gilt [§ 30 Absatz 5](p30-rederecht-und-redeliste.md#p30-5) Satz 3 entsprechend.
+10) <a id="p39-10"></a>Für Anträge nach Absatz 1 Nummer 10 gilt [§ 32 Absatz 5](p30-rederecht-und-redeliste.md#p30-5) Satz 3 entsprechend.

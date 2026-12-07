@@ -1,6 +1,6 @@
-### § 33 Stimmrecht und Abstimmungen  <a id="p33"></a>
+### § 35 Stimmrecht und Abstimmungen  <a id="p33"></a>
 
-1) <a id="p33-1"></a>Stimmberechtigt sind die Mitglieder des StuPa. Jedes Mitglied hat eine Stimme; sie ist nicht übertragbar. Abgestimmt wird offen durch Handzeichen, soweit nichts anderes bestimmt ist.
+1) <a id="p33-1"></a>Stimmberechtigt sind die ordentlichen Mitglieder des StuPa, deren Mandat nicht ruht, und Personen, die ein Mitglied nach [§ 14](../../satzung/satzung-der-studierendenschaft.md#p9a) der Satzung vertreten. Jedes Mitglied hat eine Stimme; sie ist nicht übertragbar. Abgestimmt wird offen durch Handzeichen, soweit nichts anderes bestimmt ist.
 
 2) <a id="p33-2"></a>Für Beschlüsse genügt die einfache Mehrheit, soweit nichts anderes bestimmt ist. Die Mehrheiten richten sich nach den Begriffsbestimmungen in [§ 5 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p4a-2) der Satzung.
 

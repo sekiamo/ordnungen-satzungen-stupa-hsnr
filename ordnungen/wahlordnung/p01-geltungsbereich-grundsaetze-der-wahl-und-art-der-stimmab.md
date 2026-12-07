@@ -1,6 +1,6 @@
 ### § 1 Geltungsbereich, Grundsätze der Wahl und Art der Stimmabgabe  <a id="p1"></a>
 
-1) <a id="p1-1"></a>Diese Wahlordnung gilt für die Wahl zum Studierendenparlament, die Wahl des Präsidiums des Studierendenparlaments, die Wahl des AStA-Vorstands und der Leitung des Finanzreferats, die Wahlen zu den Fachschaftsräten sowie die Wahl des Vorsitzes, der Stellvertretung und der Leitung des Finanzreferats der Fachschaftsräte der Studierendenschaft der Hochschule Niederrhein.
+1) <a id="p1-1"></a>Diese Wahlordnung gilt für die Wahl zum Studierendenparlament, die Wahl des Präsidiums des Studierendenparlaments, die Wahl des AStA-Vorstands und der Leitung des Finanzreferats, die Wahlen zu den Fachschaftsräten der Studierendenschaft der Hochschule Niederrhein sowie für Urabstimmungen nach [§ 24](../../satzung/satzung-der-studierendenschaft.md#p16) der Satzung.
 
 2) <a id="p1-2"></a>Das Studierendenparlament wird von den Mitgliedern der Studierendenschaft, die Fachschaftsräte werden von den Mitgliedern der jeweiligen Fachschaft in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt. Die Wahlen zum Studierendenparlament und zu den Fachschaftsräten richten sich nach den Grundsätzen der Verhältniswahl.
 

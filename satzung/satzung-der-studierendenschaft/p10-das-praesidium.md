@@ -1,8 +1,8 @@
-### § 17 Das Präsidium des StuPa  <a id="p10"></a>
+### § 15 Das Präsidium des StuPa  <a id="p10"></a>
 
 1) <a id="p10-1"></a>Das StuPa wählt auf seiner konstituierenden Sitzung aus seiner Mitte ein Präsidium, das die Sitzungen leitet.
 
-2) <a id="p10-2"></a>Das Präsidium des StuPa besteht in der Regel aus 3 Personen. Das Nähere regelt die [Geschäftsordnung des StuPa](../../ordnungen/geschaeftsordnung-stupa.md).
+2) <a id="p10-2"></a>Das Präsidium des StuPa besteht aus einem vorsitzenden Mitglied und 2 stellvertretenden Mitgliedern.
 
 3) <a id="p10-3"></a>Mitglieder des Präsidiums des StuPa dürfen nicht dem AStA angehören.
 

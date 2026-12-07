@@ -1,6 +1,6 @@
 ### § 5 Verabschiedung und Inkrafttreten <a id="p5"></a>
 
-1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
+1) <a id="p5-1"></a>Der Entwurf des Haushaltsplans, den der AStA nach [§ 30 Absatz 1](../../satzung/satzung-der-studierendenschaft.md#p22a-1) der Satzung aufstellt, ist spätestens 6 Wochen vor Beginn des Haushaltsjahres dem Haushaltsausschuss des Studierendenparlaments (StuPa) zur Prüfung und Stellungnahme vorzulegen.
 
 2) <a id="p5-3"></a>Dem Beschluss über den Haushaltsplan geht mindestens eine Lesung im StuPa voraus.
 

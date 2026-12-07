@@ -1,6 +1,6 @@
 ### § 2 Umlaufverfahren  <a id="p2"></a>
 
-1) <a id="p2-1"></a>Das Umlaufverfahren leitet die Leitung des Gremiums ein und führt es durch. Die Frist beträgt 7 Tage ab Versand.
+1) <a id="p2-1"></a>Das Umlaufverfahren nach [§ 6 Absatz 2](../../satzung/satzung-der-studierendenschaft.md#p5-2) der Satzung leitet die Leitung des Gremiums ein und führt es durch. Die Frist beträgt 7 Tage ab Versand.
 
 2) <a id="p2-2"></a>Ein Umlaufbeschluss ist angenommen, wenn nach Ablauf der Frist die absolute Mehrheit zugestimmt hat. Ist eine höhere Mehrheit vorgeschrieben, gilt diese.
 

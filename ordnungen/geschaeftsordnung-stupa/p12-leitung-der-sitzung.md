@@ -1,4 +1,4 @@
-### § 12 Leitung der Sitzung  <a id="p12"></a>
+### § 14 Leitung der Sitzung  <a id="p12"></a>
 
 1) <a id="p12-1"></a>Das Präsidium leitet die Sitzungen des StuPa nach dieser Geschäftsordnung. Es sorgt für den ordnungsgemäßen Ablauf und übt das Hausrecht aus. Es bestimmt aus seiner Mitte die Redeleitung und die Protokollführung. In der Regel übernimmt das vorsitzende Mitglied die Redeleitung.
 
