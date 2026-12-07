@@ -433,7 +433,7 @@ Der AStA besteht aus dem Vorstand, der Leitung des Finanzreferats, den Referiere
 
 2) <a id="p18-2"></a>Die Referierenden der Autonomen Referate gehören dem AStA an. In inhaltlichen Fragen sind sie an Weisungen nicht gebunden.
 
-3) <a id="p18-3"></a>Das StuPa richtet als ständige Autonome Referate mindestens ein:
+3) <a id="p18-3"></a>Das StuPa richtet als ständige Autonome Referate ein:
 
    1. Referat für ausländische und internationale Studierende,
 
